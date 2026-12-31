@@ -14,8 +14,8 @@ rouge, et chaque jeu ou compagnon s'installe séparément depuis le catalogue.
 
 ## État actuel
 
-Version `0.1.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
-quatre applications installables, chacune hors connexion :
+Version `0.2.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+cinq applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
   (https://github.com/Miala-python/motsinfiltres). Civils au même mot secret,
@@ -23,6 +23,13 @@ quatre applications installables, chacune hors connexion :
   Quatorze listes de mots reprises et fusionnables, pseudos sauvegardés,
   passage du téléphone joueur par joueur, ordre de parole, éliminations,
   devinette de M.∅ et manches suivantes avec les mêmes joueurs.
+- **Double Agent** (jeu) : repris du dossier `ag3` du même dépôt d'origine
+  (Agent Deck). De 5 à 9 agents, Service contre VIRUS, actions publiques
+  donnant des indices (Confession, Informateur secret, Anciennes
+  photographies, Renseignements danois, Info anonyme) et dossiers secrets
+  changeant la condition de victoire (Rancune, Adoration, Bouc émissaire,
+  Agent dormant), débat puis vote secret d'emprisonnement. Secrets lus en
+  maintenant l'empreinte, identité visuelle « retro spy » d'origine.
 - **Compteur de points** (compagnon) : scores pour n'importe quel jeu,
   joueurs ajoutables, manches archivées, classement en direct et objectif
   de points optionnel.

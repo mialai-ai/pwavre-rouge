@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Double Agent — Pwavre Rouge</title>
+  <meta name="description" content="Jeu d'espionnage et de déduction : agents du Service contre agents du VIRUS, actions publiques et dossiers secrets, sur un seul téléphone.">
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./icon-192.png" alt="">
+    <h1>Double Agent
+      <span class="sous-titre">Agent Deck · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+
+  <main class="contenu">
+    <!-- Inscription -->
+    <section id="ecran-inscription" class="ecran actif">
+      <div class="carte dossier">
+        <h2>Enregistrez 5 à 9 agents</h2>
+        <div id="liste-agents"></div>
+        <form id="form-agent" class="ajout">
+          <input type="text" id="nouvel-agent" placeholder="NOM D'AGENT" autocomplete="off" maxlength="20">
+          <button class="btn" type="submit">Recruter</button>
+        </form>
+        <div class="compteur-reglage" style="margin-top:16px">
+          <span class="libelle">Agents du VIRUS</span>
+          <button class="btn-rond" type="button" id="virus-moins" aria-label="Moins d'agents du VIRUS">−</button>
+          <span class="valeur" id="val-virus">2</span>
+          <button class="btn-rond" type="button" id="virus-plus" aria-label="Plus d'agents du VIRUS">+</button>
+        </div>
+        <p class="doux" id="aide-inscription"></p>
+        <button class="btn secondaire" id="btn-actions-config" type="button">Actions en jeu</button>
+        <button class="btn" id="btn-lancer" type="button">Lancer la mission</button>
+        <button class="btn gris" id="btn-installer" type="button" hidden>Installer le jeu</button>
+      </div>
+
+      <div class="carte dossier">
+        <h2>Règles du jeu</h2>
+        <p>Chaque agent travaille en secret pour <strong>le Service</strong> ou pour
+        <strong>le VIRUS</strong> — les agents du VIRUS se connaissent entre eux.</p>
+        <p>Chacun reçoit ensuite une <strong>action</strong> : la plupart sont publiques
+        (Confession, Informateur secret, Anciennes photographies…) et donnent des indices,
+        mais un <strong>Dossier secret</strong> peut changer votre condition de victoire :
+        rancune, adoration, bouc émissaire, agent dormant qui change de camp…</p>
+        <p>Après les actions, débattez, puis votez en secret pour emprisonner un agent.
+        Si c'est un agent du VIRUS, le Service gagne ; sinon, le VIRUS gagne.
+        En cas d'égalité des votes, personne n'est emprisonné et le VIRUS gagne —
+        sauf victoire en solo d'un dossier secret.</p>
+        <p class="doux">Pour lire un secret, maintenez le doigt sur l'empreinte :
+        il se re-floute dès que vous relâchez.</p>
+      </div>
+    </section>
+
+    <!-- Configuration des actions -->
+    <section id="ecran-actions-config" class="ecran">
+      <div class="carte dossier">
+        <h2>Actions en jeu</h2>
+        <h3>Actions publiques</h3>
+        <div id="config-visibles"></div>
+        <h3>Dossiers secrets</h3>
+        <div id="config-secretes"></div>
+        <button class="btn" id="btn-actions-ok" type="button">Confirmer</button>
+      </div>
+    </section>
+
+    <!-- Passage secret : rôle ou action privée -->
+    <section id="ecran-secret" class="ecran">
+      <div class="carte dossier">
+        <p class="doux" id="progression-secret"></p>
+        <h2 id="titre-secret"></h2>
+        <div class="enveloppe" id="enveloppe"></div>
+        <div id="zone-choix" hidden></div>
+        <button class="empreinte" id="empreinte" type="button"
+          aria-label="Maintenir pour décrypter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 009 11a13.92 13.92 0 012.348-7.558M12 11c0-1.88-.317-3.685-.904-5.364M4.2 16c.342.92.83 1.776 1.44 2.536M18 10a13.9 13.9 0 01-5.044 10.74M21 16.001a13.904 13.904 0 01-2.28 2.817M12 3a13.904 13.904 0 016.904 1.817M12 3v3.315" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Maintenir pour décrypter</span>
+        </button>
+        <button class="btn" id="btn-secret-suivant" type="button" disabled>Passer au suivant</button>
+      </div>
+    </section>
+
+    <!-- Annonce publique d'action -->
+    <section id="ecran-annonce" class="ecran">
+      <div class="carte dossier annonce">
+        <p class="doux" id="progression-annonce"></p>
+        <h2 id="titre-annonce"></h2>
+        <div id="texte-annonce"></div>
+        <button class="btn" id="btn-annonce-ok" type="button">À l'agent de jouer</button>
+      </div>
+    </section>
+
+    <!-- Débat -->
+    <section id="ecran-debat" class="ecran">
+      <div class="carte dossier">
+        <h2>Débat</h2>
+        <p>Voici les actions publiques de chacun. Discutez, accusez, bluffez —
+        puis passez au vote secret.</p>
+        <div id="recap-actions"></div>
+        <button class="btn" id="btn-vote" type="button">Passer au vote</button>
+      </div>
+    </section>
+
+    <!-- Vote -->
+    <section id="ecran-vote" class="ecran">
+      <div class="carte dossier">
+        <p class="doux" id="progression-vote"></p>
+        <h2 id="titre-vote"></h2>
+        <p>Désignez en secret l'agent à emprisonner. Vous ne pouvez pas voter pour vous-même.</p>
+        <div id="recap-vote"></div>
+        <div id="choix-vote"></div>
+        <button class="btn" id="btn-vote-ok" type="button" disabled>Confirmer mon vote</button>
+      </div>
+    </section>
+
+    <!-- Résultats -->
+    <section id="ecran-resultats" class="ecran">
+      <div class="carte dossier">
+        <h2>Verdict</h2>
+        <div id="explication-resultat"></div>
+        <h3>Gagnants</h3>
+        <div id="gagnants"></div>
+        <h3>Perdants</h3>
+        <div id="perdants"></div>
+        <button class="btn" id="btn-rejouer" type="button">Nouvelle mission, mêmes agents</button>
+        <button class="btn secondaire" id="btn-modifier-agents" type="button">Modifier les agents</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    Double Agent · Pwavre Rouge <span class="version" data-version></span> ·
+    Attention : Code généré par IA
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

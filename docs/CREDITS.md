@@ -20,6 +20,24 @@ règles affichées du jeu : la victoire des infiltrés quand ils sont aussi
 nombreux que les civils (condition présente mais désactivée dans l'original)
 et le refus des configurations sans aucun civil.
 
+## Double Agent
+
+Le jeu **Double Agent** (Agent Deck) est repris du dossier `ag3` du même
+dépôt d'origine, où il vivait en bêta 0.1.13 à côté de Mots Infiltrés, avec
+ses maquettes « retro spy » (`cssbase*.html`, guide `cssbase2.md`). Repris :
+le principe Service contre VIRUS, les actions publiques et les dossiers
+secrets, les règles de vote et de victoire, l'empreinte à maintenir pour
+décrypter un secret et l'identité visuelle papier/contours noirs/cartes
+inclinées.
+
+Réécrit et terminé pour Pwavre Rouge : le code d'origine était un prototype
+(agents fictifs pré-remplis, réglages décoratifs, configuration des actions en
+codes cryptiques). Corrections au passage : minimum de 2 agents du VIRUS
+effectivement imposé, cibles de Rancune/Adoration/Info anonyme jamais soi-même,
+Anciennes photographies fidèles aux agences de début de partie, boucles de
+tirage de paires remplacées par un tirage parmi les paires vraies, résultats
+détaillés avec agences et dossiers révélés, aucun suivi statistique.
+
 ## Logo
 
 Le poivron rouge est dérivé du logo Pwavron (poivron orange en orbite),

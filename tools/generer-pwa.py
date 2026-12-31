@@ -23,6 +23,13 @@ APPLIS = [
         + [f"data/{f}" for f in sorted(os.listdir(os.path.join(RACINE, "apps/mots-infiltres/data")))],
     },
     {
+        "slug": "double-agent",
+        "nom": "Double Agent",
+        "nom_court": "Double Agent",
+        "description": "Jeu d'espionnage et de déduction : Service contre VIRUS, actions publiques et dossiers secrets.",
+        "fichiers": ["index.html", "app.js", "logique.js", "styles.css", "icon-192.png", "icon-512.png"],
+    },
+    {
         "slug": "compteur-points",
         "nom": "Compteur de points",
         "nom_court": "Points",
