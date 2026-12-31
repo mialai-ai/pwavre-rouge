@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Mots Infiltrés — Pwavre Rouge</title>
+  <meta name="description" content="Jeu social de déduction : civils, infiltrés au mot voisin et M.∅ sans mot, sur un seul téléphone que l'on se passe.">
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./icon-192.png" alt="">
+    <h1>Mots Infiltrés
+      <span class="sous-titre">Jeu de déduction · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+
+  <main class="contenu">
+    <!-- Réglages -->
+    <section id="ecran-reglages" class="ecran actif">
+      <div class="carte">
+        <h2>Nouvelle partie</h2>
+        <div class="compteur-reglage">
+          <span class="libelle">Joueurs</span>
+          <button class="btn-rond" type="button" data-reglage="joueurs" data-pas="-1" aria-label="Moins de joueurs">−</button>
+          <span class="valeur" id="val-joueurs">4</span>
+          <button class="btn-rond" type="button" data-reglage="joueurs" data-pas="1" aria-label="Plus de joueurs">+</button>
+        </div>
+        <div class="compteur-reglage">
+          <span class="libelle">Infiltrés <span class="doux">(mot voisin)</span></span>
+          <button class="btn-rond" type="button" data-reglage="infiltres" data-pas="-1" aria-label="Moins d'infiltrés">−</button>
+          <span class="valeur" id="val-infiltres">1</span>
+          <button class="btn-rond" type="button" data-reglage="infiltres" data-pas="1" aria-label="Plus d'infiltrés">+</button>
+        </div>
+        <div class="compteur-reglage">
+          <span class="libelle">M.∅ <span class="doux">(sans mot)</span></span>
+          <button class="btn-rond" type="button" data-reglage="vides" data-pas="-1" aria-label="Moins de M.∅">−</button>
+          <span class="valeur" id="val-vides">1</span>
+          <button class="btn-rond" type="button" data-reglage="vides" data-pas="1" aria-label="Plus de M.∅">+</button>
+        </div>
+        <p class="doux" id="resume-roles"></p>
+        <p class="message defaite" id="erreur-reglages" hidden></p>
+        <button class="btn secondaire" id="btn-listes" type="button">Listes de mots</button>
+        <button class="btn" id="btn-commencer" type="button">Commencer</button>
+        <button class="btn gris" id="btn-installer" type="button" hidden>Installer le jeu</button>
+      </div>
+
+      <div class="carte">
+        <h2>Règles du jeu</h2>
+        <p><strong>Le but :</strong> démasquer les infiltrés et M.∅ sans se faire éliminer.</p>
+        <ul class="regles">
+          <li><strong>Civils :</strong> vous avez tous le même mot secret.</li>
+          <li><strong>Infiltrés :</strong> vous avez un mot légèrement différent.</li>
+          <li><strong>M.∅ :</strong> vous n'avez pas de mot, à vous de deviner celui des civils.</li>
+        </ul>
+        <p>À chaque tour, évoquez <strong>un seul mot proche</strong> du vôtre, différent à chaque fois.
+        Votez ensuite pour éliminer le joueur le plus suspect.</p>
+        <p>Les civils gagnent quand tous les intrus sont éliminés. Les infiltrés gagnent dès
+        qu'ils sont aussi nombreux que les civils restants. M.∅, une fois démasqué, gagne
+        s'il devine le mot des civils.</p>
+      </div>
+    </section>
+
+    <!-- Listes de mots -->
+    <section id="ecran-listes" class="ecran">
+      <div class="carte">
+        <h2>Listes de mots</h2>
+        <p class="doux">Cochez une ou plusieurs listes : leurs mots sont fusionnés pour la partie.</p>
+        <div id="listes-mots"></div>
+        <button class="btn" id="btn-listes-ok" type="button">Confirmer la sélection</button>
+      </div>
+    </section>
+
+    <!-- Passage du téléphone -->
+    <section id="ecran-passage" class="ecran">
+      <div class="carte">
+        <p class="doux" id="progression-passage"></p>
+        <h2 id="titre-passage">Joueur 1</h2>
+        <div class="champ" id="zone-pseudo">
+          <label for="pseudo">Ton pseudo</label>
+          <input type="text" id="pseudo" placeholder="Entre ton nom" autocomplete="off" maxlength="30">
+          <button class="btn" id="btn-pseudo" type="button">Valider mon nom</button>
+        </div>
+        <div id="zone-mot" hidden>
+          <button class="boite-secrete" id="boite-secrete" type="button">Touche pour voir ton mot</button>
+          <button class="btn" id="btn-suivant" type="button" hidden>J'ai vu, passer au suivant</button>
+        </div>
+        <button class="btn gris" id="btn-abandonner-passage" type="button">Modifier les réglages</button>
+      </div>
+    </section>
+
+    <!-- Partie -->
+    <section id="ecran-partie" class="ecran">
+      <div class="carte">
+        <h2>Partie en cours</h2>
+        <div id="statut-partie"></div>
+        <p>Premier à parler : <strong id="premier-parler">-</strong></p>
+        <p class="doux" id="ordre-parole"></p>
+        <div id="liste-joueurs"></div>
+
+        <div id="zone-devinette" hidden>
+          <p><strong>M.∅ a été découvert !</strong> Il doit tenter de deviner le mot des civils :</p>
+          <div class="champ">
+            <input type="text" id="devinette" placeholder="Le mot est…" autocomplete="off">
+          </div>
+          <button class="btn" id="btn-devinette" type="button">Valider la tentative</button>
+        </div>
+
+        <button class="btn" id="btn-manche-suivante" type="button" hidden>Manche suivante, mêmes joueurs</button>
+        <button class="btn secondaire" id="btn-nouvelle-partie" type="button">Nouvelle partie</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    Mots Infiltrés · Pwavre Rouge <span class="version" data-version></span> ·
+    Attention : Code généré par IA
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

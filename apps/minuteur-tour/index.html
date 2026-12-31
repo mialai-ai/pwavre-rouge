@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Minuteur de tour — Pwavre Rouge</title>
+  <meta name="description" content="Compagnon de jeux : sablier de tour avec rotation des joueurs, son et vibration, hors connexion.">
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./icon-192.png" alt="">
+    <h1>Minuteur de tour
+      <span class="sous-titre">Compagnon de jeux · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+
+  <main class="contenu">
+    <section class="carte">
+      <div class="anneau-zone">
+        <svg class="anneau" viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="anneau-fond" cx="100" cy="100" r="88"></circle>
+          <circle class="anneau-progres" id="anneau-progres" cx="100" cy="100" r="88"></circle>
+        </svg>
+        <div class="anneau-centre">
+          <div class="temps" id="temps">1:00</div>
+          <div class="joueur-actuel" id="joueur-actuel"></div>
+        </div>
+      </div>
+
+      <div class="durees" id="durees" role="group" aria-label="Durée du tour"></div>
+      <div class="champ">
+        <label for="duree-perso">Ou durée en secondes</label>
+        <input type="number" id="duree-perso" min="5" max="3600" step="5" placeholder="Ex. : 90">
+      </div>
+
+      <div class="rangee">
+        <button class="btn" id="btn-demarrer" type="button">Démarrer</button>
+        <button class="btn gris" id="btn-reinitialiser" type="button">Réinitialiser</button>
+      </div>
+      <button class="btn secondaire" id="btn-suivant" type="button" hidden>Joueur suivant</button>
+    </section>
+
+    <section class="carte">
+      <h2>Rotation des joueurs <span class="doux">(optionnel)</span></h2>
+      <div class="champ">
+        <label for="joueurs">Joueurs, un par ligne, dans l'ordre de jeu</label>
+        <textarea id="joueurs" rows="4" placeholder="Alice&#10;Bob&#10;Chloé"></textarea>
+      </div>
+      <p class="doux">À la fin du temps, le minuteur sonne et vibre, puis passe
+      automatiquement au joueur suivant si la rotation est remplie.</p>
+      <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le compagnon</button>
+    </section>
+  </main>
+
+  <footer class="pied">
+    Minuteur de tour · Pwavre Rouge <span class="version" data-version></span> ·
+    Attention : Code généré par IA
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

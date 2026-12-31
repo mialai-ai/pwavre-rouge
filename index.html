@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Pwavre Rouge — Jeux et compagnons de jeux</title>
+  <meta name="description" content="Bibliothèque de jeux et de compagnons de jeux en PWA open source : sans serveur, sans compte, sans publicité, hors connexion.">
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <img class="logo" src="./assets/icon-192.png" alt="">
+    <h1>Pwavre Rouge
+      <span class="sous-titre">Jeux et compagnons de jeux</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+
+  <main class="contenu">
+    <section class="hero">
+      <img src="./assets/logo-pwavre-rouge.png" alt="Poivron rouge de Pwavre Rouge">
+      <p>Une bibliothèque de <strong>jeux</strong> et de <strong>compagnons de jeux</strong>,
+      installables un par un, sans serveur, sans compte et sans publicité.
+      Tout fonctionne hors connexion, les données restent sur l'appareil.</p>
+      <button class="btn" id="btn-installer" type="button" hidden>Installer la bibliothèque</button>
+    </section>
+
+    <div class="champ recherche">
+      <label for="recherche" class="doux">Chercher un jeu ou un compagnon</label>
+      <input type="text" id="recherche" placeholder="Ex. : infiltré, dés, points…" autocomplete="off">
+    </div>
+
+    <nav class="filtres" aria-label="Filtrer le catalogue">
+      <button type="button" data-filtre="tous" class="actif">Tous</button>
+      <button type="button" data-filtre="jeu">Jeux</button>
+      <button type="button" data-filtre="compagnon">Compagnons</button>
+    </nav>
+
+    <section id="catalogue" aria-live="polite"></section>
+    <p id="aucun-resultat" class="doux" hidden>Rien ne correspond à cette recherche.</p>
+  </main>
+
+  <footer class="pied">
+    Pwavre Rouge <span class="version" data-version></span> ·
+    Attention : Code généré par IA<br>
+    Projet frère de Pwavron, la suite d'applications.
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

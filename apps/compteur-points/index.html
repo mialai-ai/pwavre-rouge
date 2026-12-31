@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Compteur de points — Pwavre Rouge</title>
+  <meta name="description" content="Compagnon de jeux : scores, manches et classement pour n'importe quelle partie, hors connexion.">
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./icon-192.png" alt="">
+    <h1>Compteur de points
+      <span class="sous-titre">Compagnon de jeux · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+
+  <main class="contenu">
+    <div id="statut"></div>
+
+    <section class="carte">
+      <h2>Scores <span class="doux" id="numero-manche"></span></h2>
+      <div id="joueurs"></div>
+      <form id="form-ajout" class="ajout">
+        <input type="text" id="nouveau-joueur" placeholder="Nom du joueur" autocomplete="off" maxlength="30">
+        <button class="btn" type="submit">Ajouter</button>
+      </form>
+    </section>
+
+    <section class="carte">
+      <h2>Partie</h2>
+      <div class="champ">
+        <label for="objectif">Objectif de points (0 = aucun)</label>
+        <input type="number" id="objectif" min="0" step="1" value="0">
+      </div>
+      <button class="btn" id="btn-manche" type="button">Manche suivante</button>
+      <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le compagnon</button>
+      <button class="btn gris" id="btn-reinitialiser" type="button">Tout réinitialiser</button>
+      <div id="historique"></div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    Compteur de points · Pwavre Rouge <span class="version" data-version></span> ·
+    Attention : Code généré par IA
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

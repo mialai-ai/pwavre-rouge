@@ -1,0 +1,84 @@
+:root{
+  --rouge:#d92323; --rouge-fonce:#a81212; --rouge-clair:#ffe3e3;
+  --fond:#fff8f6; --carte:#ffffff; --texte:#2b1416; --texte-doux:#7a5a5e;
+  --bord:#f0d9d7; --succes:#15803d; --succes-fond:#dcfce7;
+  --danger-fond:#fee2e2; --ombre:0 10px 30px rgba(120,20,20,.12);
+  --rayon:20px;
+}
+html[data-theme="dark"]{
+  --fond:#170d0f; --carte:#241417; --texte:#fdf1f0; --texte-doux:#c9a3a6;
+  --bord:#43272b; --rouge-clair:#4a1618; --succes-fond:#14532d;
+  --danger-fond:#5b1a1a; --ombre:0 10px 30px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--fond); color:var(--texte); min-height:100dvh;
+}
+a{color:inherit}
+button{font:inherit; cursor:pointer}
+input,select,textarea{font:inherit; color:inherit}
+.barre{
+  position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:10px;
+  padding:10px 14px; background:color-mix(in srgb, var(--fond) 88%, transparent);
+  backdrop-filter:blur(10px); border-bottom:1px solid var(--bord);
+}
+.barre .logo{width:40px;height:40px;border-radius:11px}
+.barre h1{font-size:1.15rem;margin:0;flex:1;min-width:0}
+.barre .sous-titre{display:block;font-size:.78rem;color:var(--texte-doux);font-weight:400}
+.btn-icone{
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--bord);
+  background:var(--carte);color:var(--texte);display:grid;place-items:center;
+  font-size:1.05rem;text-decoration:none;flex:none;
+}
+.btn-icone:active{transform:scale(.94)}
+.contenu{max-width:680px;margin:0 auto;padding:16px 14px 48px}
+.carte{
+  background:var(--carte);border:1px solid var(--bord);border-radius:var(--rayon);
+  padding:18px;box-shadow:var(--ombre);margin-bottom:14px;
+}
+.carte h2{margin:0 0 10px;font-size:1.25rem}
+.doux{color:var(--texte-doux)}
+.btn{
+  display:block;width:100%;border:none;border-radius:14px;padding:15px 16px;
+  background:var(--rouge);color:#fff;font-weight:700;font-size:1.02rem;margin-top:10px;
+}
+.btn:active{background:var(--rouge-fonce);transform:scale(.99)}
+.btn.secondaire{background:var(--rouge-clair);color:var(--rouge-fonce)}
+html[data-theme="dark"] .btn.secondaire{color:#ffb4b4}
+.btn.gris{background:transparent;border:1px solid var(--bord);color:var(--texte-doux)}
+.btn:disabled{opacity:.45;cursor:default}
+.rangee{display:flex;gap:10px}
+.rangee>.btn{flex:1}
+.champ{margin-bottom:14px}
+.champ label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+.champ input[type="text"],.champ input[type="number"],.champ select,.champ textarea{
+  width:100%;padding:13px;border:2px solid var(--bord);border-radius:12px;
+  background:transparent;font-size:16px;
+}
+.champ input:focus,.champ select:focus,.champ textarea:focus{outline:none;border-color:var(--rouge)}
+.pastille{
+  display:inline-block;padding:3px 10px;border-radius:999px;font-size:.78rem;
+  font-weight:700;background:var(--rouge-clair);color:var(--rouge-fonce);
+}
+html[data-theme="dark"] .pastille{color:#ffb4b4}
+.pied{text-align:center;color:var(--texte-doux);font-size:.85rem;padding:8px 14px 28px}
+.pied .version{font-weight:700}
+.ecran{display:none}
+.ecran.actif{display:block;animation:arrivee .25s ease}
+@keyframes arrivee{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.message{padding:13px;border-radius:14px;font-weight:700;text-align:center;margin-bottom:14px}
+.message.victoire{background:var(--succes-fond);color:var(--succes)}
+html[data-theme="dark"] .message.victoire{color:#86efac}
+.message.defaite{background:var(--danger-fond);color:var(--rouge-fonce)}
+html[data-theme="dark"] .message.defaite{color:#fca5a5}
+.compteur-reglage{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.compteur-reglage .libelle{flex:1;font-weight:600}
+.compteur-reglage .valeur{min-width:2.2em;text-align:center;font-size:1.3rem;font-weight:800}
+.btn-rond{
+  width:46px;height:46px;border-radius:50%;border:2px solid var(--bord);
+  background:var(--carte);color:var(--rouge);font-size:1.4rem;font-weight:800;line-height:1;
+}
+.btn-rond:active{background:var(--rouge-clair)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
