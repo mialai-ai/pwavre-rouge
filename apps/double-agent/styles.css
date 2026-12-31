@@ -1,10 +1,11 @@
-/* Identité « retro spy pop » : contours noirs et cartes inclinées du dossier
-   ag3, mais palette vive et joyeuse (retour de Miai le 2026-12-31 :
-   « les couleurs sont moins fun »). Rouge Pwavre Rouge, turquoise du
-   Service, rose-rouge du VIRUS, violet des secrets, jaune soleil.
-   Contrastes texte/fond vérifiés ≥ 4,5:1 en clair et en sombre. */
+/* Identité « retro spy pop » inspirée de la capture du design original
+   envoyée par Miai le 2026-12-31 : fond orange-brun vif, bandes crème
+   inclinées à bord noir, emblème œil et empreinte dessinés en SVG/CSS
+   originaux (aucun asset copié), typographie affiche. Accents vifs :
+   turquoise du Service, rose-rouge du VIRUS, violet des secrets, jaune
+   soleil. Texte encre sur crème, contraste élevé en clair et en sombre. */
 :root{
-  --encre:#1d1430; --papier:#fff6e5;
+  --encre:#1d1430; --papier:#f7ecd2; --orange-brun:#b44a12;
   --rouge:#d81b3a; --orange:#ff7a1a; --jaune:#ffc61a;
   --turquoise:#00a8a8; --turquoise-fonce:#064e4e; --turquoise-clair:#b8f1ea;
   --violet:#5b21b6; --violet-clair:#efe9ff; --rose:#c2183f;
@@ -12,30 +13,32 @@
 }
 body{
   background:
-    radial-gradient(circle at 12% 0%, rgba(255,198,26,.45), transparent 42%),
-    radial-gradient(circle at 88% 8%, rgba(0,168,168,.35), transparent 45%),
-    linear-gradient(160deg,#fff3d6,#ffe3ec 55%,#dff6f1);
+    repeating-linear-gradient(-2deg, transparent 0 340px, rgba(247,236,210,.16) 340px 356px, transparent 356px 700px),
+    radial-gradient(circle at 12% 0%, rgba(255,198,26,.35), transparent 42%),
+    linear-gradient(160deg,#c8551a,var(--orange-brun) 55%,#9a3c0e);
 }
 html[data-theme="dark"] body{
   background:
-    radial-gradient(circle at 12% 0%, rgba(255,122,26,.28), transparent 42%),
-    radial-gradient(circle at 88% 8%, rgba(0,168,168,.30), transparent 45%),
-    linear-gradient(160deg,#1d1030,#2a1030 55%,#0d2b33);
+    repeating-linear-gradient(-2deg, transparent 0 340px, rgba(247,236,210,.10) 340px 356px, transparent 356px 700px),
+    radial-gradient(circle at 12% 0%, rgba(255,122,26,.25), transparent 42%),
+    linear-gradient(160deg,#7a320c,#5e2608 55%,#471c06);
 }
-.barre{background:color-mix(in srgb, var(--papier) 82%, transparent)}
-html[data-theme="dark"] .barre{background:rgba(29,16,48,.85)}
+.barre{background:var(--papier);color:var(--encre);border-bottom:3.5px solid var(--encre);box-shadow:0 4px 0 rgba(29,20,48,.35)}
+html[data-theme="dark"] .barre{background:#f2e3c2;color:var(--encre)}
 .dossier{
-  background:var(--papier);color:var(--encre);border:3px solid var(--encre);
-  box-shadow:6px 6px 0 var(--violet);border-radius:14px;
+  background:var(--papier);color:var(--encre);border:3.5px solid var(--encre);
+  box-shadow:7px 7px 0 var(--encre);border-radius:6px;
+  transform:rotate(-.35deg);
 }
+.ecran .dossier + .dossier{transform:rotate(.3deg)}
 html[data-theme="dark"] .dossier{
-  background:#241a3d;color:var(--papier);border-color:#0d0819;
-  box-shadow:6px 6px 0 var(--turquoise);
+  background:#f2e3c2;color:var(--encre);border-color:#0d0819;
+  box-shadow:7px 7px 0 #0d0819;
 }
 .dossier .doux{color:#5b4a68}
-html[data-theme="dark"] .dossier .doux{color:#d8c9f5}
-.dossier h2{text-transform:uppercase;letter-spacing:.04em;color:var(--violet)}
-html[data-theme="dark"] .dossier h2{color:var(--jaune)}
+html[data-theme="dark"] .dossier .doux{color:#5b4a68}
+.dossier h2{text-transform:uppercase;letter-spacing:.05em;color:var(--violet);font-weight:900}
+html[data-theme="dark"] .dossier h2{color:var(--violet)}
 .dossier .btn{
   background:linear-gradient(135deg,var(--rose),var(--rouge));
   border:3px solid var(--encre);box-shadow:3px 3px 0 var(--encre);color:#fff;
@@ -122,8 +125,9 @@ html[data-theme="dark"] .dossier .btn-rond{color:var(--encre)}
 .action-config input{width:20px;height:20px;accent-color:var(--rose)}
 .action-config .nom{font-weight:700}
 .enveloppe{
-  padding:20px 16px;margin:14px 0;border:3px dashed var(--violet);border-radius:14px;
-  background:linear-gradient(150deg,var(--violet-clair),#d9f6ef);
+  padding:20px 16px;margin:14px 0;border:3.5px solid var(--encre);border-radius:6px;
+  background:linear-gradient(150deg,var(--papier),#efe0bd);
+  box-shadow:5px 5px 0 var(--encre);transform:rotate(.3deg);
   color:var(--encre);font-size:1.08rem;line-height:1.55;
   filter:blur(9px);opacity:.35;user-select:none;min-height:120px;
   transition:filter .15s ease,opacity .15s ease;
@@ -133,12 +137,14 @@ html[data-theme="dark"] .dossier .btn-rond{color:var(--encre)}
 .enveloppe .virus{color:var(--rose)}
 .empreinte{
   width:100%;display:flex;align-items:center;justify-content:center;gap:12px;
-  padding:16px;border:3px solid var(--encre);border-radius:999px;
-  background:linear-gradient(135deg,var(--violet),#9333ea);color:var(--jaune);
-  font-weight:800;touch-action:none;user-select:none;-webkit-user-select:none;
+  padding:16px;border:3.5px solid var(--encre);border-radius:8px;
+  background:var(--papier);color:var(--encre);
+  box-shadow:5px 5px 0 var(--encre);transform:rotate(-.8deg);
+  text-transform:uppercase;letter-spacing:.04em;
+  font-weight:900;touch-action:none;user-select:none;-webkit-user-select:none;
 }
 .empreinte svg{width:34px;height:34px}
-.empreinte:active{background:linear-gradient(135deg,var(--rose),var(--rouge));color:#fff}
+.empreinte:active{background:var(--jaune);color:var(--encre);transform:rotate(-.8deg) translate(2px,2px);box-shadow:2px 2px 0 var(--encre)}
 .annonce{text-align:center}
 .annonce h2{font-size:1.7rem;color:var(--rose)}
 html[data-theme="dark"] .annonce h2{color:#ff8fab}
@@ -147,6 +153,9 @@ html[data-theme="dark"] .annonce h2{color:#ff8fab}
   font-weight:800;text-transform:uppercase;
 }
 .choix-agent.choisi{background:var(--jaune);color:var(--encre);box-shadow:3px 3px 0 var(--encre)}
+.choix-agent:disabled{opacity:.5;cursor:not-allowed}
+.choix-agent.choisi:disabled{opacity:1}
+.etat-choix{font-weight:700;margin:10px 0}
 .recap-ligne{
   display:flex;justify-content:space-between;gap:10px;padding:9px 12px;margin:6px 0;
 }
@@ -163,3 +172,46 @@ html[data-theme="dark"] .resultat-ligne .detail{color:#e9defc}
 html[data-theme="dark"] .message.victoire{background:#0f3d3a;color:#7ef0dd}
 html[data-theme="dark"] .message.defaite{background:#4a1630;color:#ff8fab}
 .pastille{background:var(--jaune);color:var(--encre)}
+
+/* Emblème œil original et pied lisible sur fond orange-brun. */
+.embleme{text-align:center;margin:2px 0 8px}
+.embleme svg{width:132px;height:132px;max-width:55vw}
+.embleme.petit svg{width:92px;height:92px}
+.pied{color:#fff6e5;font-weight:700;text-shadow:0 1px 2px rgba(29,20,48,.55)}
+.barre .sous-titre{color:#5b4a68}
+.barre .btn-icone{background:#fff6e5;color:var(--encre);border:2.5px solid var(--encre)}
+/* Cartes pastel lisibles aussi en sombre, sur les bandes crème. */
+html[data-theme="dark"] .agent-item,html[data-theme="dark"] .action-config,
+html[data-theme="dark"] .choix-agent,html[data-theme="dark"] .recap-ligne,
+html[data-theme="dark"] .resultat-ligne{color:var(--encre)}
+html[data-theme="dark"] .agent-item:nth-child(6n+1),
+html[data-theme="dark"] .action-config:nth-child(6n+1),
+html[data-theme="dark"] .choix-agent:nth-child(6n+1),
+html[data-theme="dark"] .recap-ligne:nth-child(6n+1),
+html[data-theme="dark"] .resultat-ligne:nth-child(6n+1){background:#ffe1e8}
+html[data-theme="dark"] .agent-item:nth-child(6n+2),
+html[data-theme="dark"] .action-config:nth-child(6n+2),
+html[data-theme="dark"] .choix-agent:nth-child(6n+2),
+html[data-theme="dark"] .recap-ligne:nth-child(6n+2),
+html[data-theme="dark"] .resultat-ligne:nth-child(6n+2){background:#d9f6ef}
+html[data-theme="dark"] .agent-item:nth-child(6n+3),
+html[data-theme="dark"] .action-config:nth-child(6n+3),
+html[data-theme="dark"] .choix-agent:nth-child(6n+3),
+html[data-theme="dark"] .recap-ligne:nth-child(6n+3),
+html[data-theme="dark"] .resultat-ligne:nth-child(6n+3){background:#fff0b8}
+html[data-theme="dark"] .agent-item:nth-child(6n+4),
+html[data-theme="dark"] .action-config:nth-child(6n+4),
+html[data-theme="dark"] .choix-agent:nth-child(6n+4),
+html[data-theme="dark"] .recap-ligne:nth-child(6n+4),
+html[data-theme="dark"] .resultat-ligne:nth-child(6n+4){background:#e4ddff}
+html[data-theme="dark"] .agent-item:nth-child(6n+5),
+html[data-theme="dark"] .action-config:nth-child(6n+5),
+html[data-theme="dark"] .choix-agent:nth-child(6n+5),
+html[data-theme="dark"] .recap-ligne:nth-child(6n+5),
+html[data-theme="dark"] .resultat-ligne:nth-child(6n+5){background:#dbeafe}
+html[data-theme="dark"] .agent-item:nth-child(6n),
+html[data-theme="dark"] .action-config:nth-child(6n),
+html[data-theme="dark"] .choix-agent:nth-child(6n),
+html[data-theme="dark"] .recap-ligne:nth-child(6n),
+html[data-theme="dark"] .resultat-ligne:nth-child(6n){background:#ffe5cc}
+html[data-theme="dark"] .resultat-ligne .detail{color:#5b4a68}

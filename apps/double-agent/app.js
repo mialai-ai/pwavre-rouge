@@ -5,6 +5,7 @@ import {
 import {
   ACTIONS_VISIBLES, ACTIONS_SECRETES, nomAction, tirerActions,
   paireMemeAgence, paireCampsOpposes, cibleAleatoire, calculerResultats,
+  creerChoixInformateur,
 } from "./logique.js";
 
 brancherTheme();
@@ -34,7 +35,7 @@ let votes = [];
 let voteChoisi = null;
 let surSuivantSecret = null;
 let secretLu = false;
-let choixInformateur = [];
+let choixInformateur = null;
 
 function montrerEcran(id) {
   document.querySelectorAll(".ecran").forEach((e) => e.classList.toggle("actif", e.id === id));
@@ -330,31 +331,40 @@ function etapeActionPrivee(index) {
   const fait = joueurs.length - file.length;
   const surSuivant = () => { file.shift(); etapeAnnonce(); };
   if (joueur.effective === "its") {
-    choixInformateur = [];
+    choixInformateur = creerChoixInformateur();
     montrerSecret({
       progression: `Action ${fait + 1} sur ${joueurs.length} · pour ${joueur.nom} seulement`,
       titre: `${joueur.nom} — Informateur secret`,
       html: `<p id="resultat-informateur">Choisissez deux agents, puis maintenez l'empreinte.</p>`,
       choix: {
-        html: joueurs.map((autre, i) => i === index ? "" :
-          `<button type="button" class="choix-agent" data-choix="${i}">${echapperHtml(autre.nom)}</button>`).join(""),
-        peutLire: () => choixInformateur.length === 2,
+        html: `<p id="etat-informateur" class="etat-choix" role="status">Choisissez deux agents : dès la paire complète, le choix est définitif.</p>`
+          + joueurs.map((autre, i) => i === index ? "" :
+            `<button type="button" class="choix-agent" data-choix="${i}" aria-pressed="false">${echapperHtml(autre.nom)}</button>`).join(""),
+        peutLire: () => choixInformateur.peutLire(),
         brancher: () => {
           document.querySelectorAll("[data-choix]").forEach((bouton) => {
             bouton.addEventListener("click", () => {
               const i = Number(bouton.dataset.choix);
-              if (choixInformateur.includes(i)) {
-                choixInformateur = choixInformateur.filter((c) => c !== i);
-                bouton.classList.remove("choisi");
-              } else if (choixInformateur.length < 2) {
-                choixInformateur.push(i);
-                bouton.classList.add("choisi");
-              }
-              if (choixInformateur.length === 2) {
-                const virus = choixInformateur.some((c) => joueurs[c].agence === "virus");
+              if (!choixInformateur.choisir(i)) return;
+              const choix = choixInformateur.choix;
+              document.querySelectorAll("[data-choix]").forEach((b) => {
+                const selectionne = choix.includes(Number(b.dataset.choix));
+                b.classList.toggle("choisi", selectionne);
+                b.setAttribute("aria-pressed", String(selectionne));
+                if (choixInformateur.verrouille) b.disabled = true;
+              });
+              if (choixInformateur.verrouille) {
+                const noms = choix.map((c) => joueurs[c].nom).join(" et ");
+                $("etat-informateur").textContent =
+                  `🔒 Choix verrouillé : ${noms}. Maintenez l'empreinte pour lire la réponse.`;
+                const virus = choix.some((c) => joueurs[c].agence === "virus");
                 $("resultat-informateur").innerHTML = virus
                   ? `☣️ <strong>ALERTE :</strong> l'un de ces deux agents est du VIRUS !`
                   : `👁️ <strong>RAS :</strong> ces deux agents sont sains, aucun n'est du VIRUS.`;
+              } else {
+                $("etat-informateur").textContent = choix.length === 1
+                  ? "Plus qu'un agent à choisir : dès la paire complète, le choix est définitif."
+                  : "Choisissez deux agents : dès la paire complète, le choix est définitif.";
               }
             });
           });

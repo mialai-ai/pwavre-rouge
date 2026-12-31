@@ -1,5 +1,5 @@
 // Généré par tools/generer-pwa.py — ne pas modifier à la main.
-const CACHE = "pwavre-rouge-des-tirage-0.2.2";
+const CACHE = "pwavre-rouge-des-tirage-0.2.3";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",

@@ -79,6 +79,32 @@ export function paireCampsOpposes(agences, alea = Math.random) {
   return paires.length ? paires[Math.floor(alea() * paires.length)] : null;
 }
 
+// Informateur secret : on peut ajuster sa sélection tant qu'un seul agent
+// est choisi, mais dès que la paire est complète le choix est définitif et
+// verrouillé — impossible de désélectionner ou de changer de paire, même
+// après avoir lu la réponse, jusqu'à la mission suivante.
+export function creerChoixInformateur() {
+  let choix = [];
+  let verrouille = false;
+  return {
+    get choix() { return [...choix]; },
+    get verrouille() { return verrouille; },
+    peutLire: () => verrouille,
+    choisir(index) {
+      if (verrouille) return false;
+      if (choix.includes(index)) {
+        choix = choix.filter((c) => c !== index);
+      } else if (choix.length < 2) {
+        choix.push(index);
+      } else {
+        return false;
+      }
+      if (choix.length === 2) verrouille = true;
+      return true;
+    },
+  };
+}
+
 export function cibleAleatoire(nombreJoueurs, exclure, alea = Math.random) {
   const candidats = Array.from({ length: nombreJoueurs }, (_, i) => i)
     .filter((i) => i !== exclure);
