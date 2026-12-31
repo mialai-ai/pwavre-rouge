@@ -40,6 +40,8 @@ détaillés avec agences et dossiers révélés, aucun suivi statistique.
 
 ## Logo
 
-Le poivron rouge est dérivé du logo Pwavron (poivron orange en orbite),
-recoloré en rouge pour Pwavre Rouge. Les icônes des applications y ajoutent
-un badge : point d'interrogation, plus, dés ou horloge.
+Le logo est un moulin à poivre rouge entouré de grains de poivre (du poivre,
+pas un poivron), généré par IA et choisi par Miai le 2026-12-31 parmi quatre
+propositions. Les icônes des applications y ajoutent un badge crème :
+point d'interrogation, œil, plus, dé ou horloge. Génération des icônes :
+`tools/generer-logos.py`.

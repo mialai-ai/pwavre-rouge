@@ -1,5 +1,5 @@
 // Généré par tools/generer-pwa.py — ne pas modifier à la main.
-const CACHE = "pwavre-rouge-portail-0.2.0";
+const CACHE = "pwavre-rouge-portail-0.2.1";
 const PRECACHE = [
   "./index.html",
   "./app.js",

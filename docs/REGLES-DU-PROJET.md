@@ -42,7 +42,7 @@ README ni dans la documentation utilisateur.
 
 ## Interface
 
-- Simple, jolie, personnalisable, arrondie. Rouge poivron comme couleur du
+- Simple, jolie, personnalisable, arrondie. Rouge poivre comme couleur du
   projet, interface et logo assortis.
 - Icônes vectorielles plutôt qu'emojis dans l'interface.
 - Français pour les nouvelles chaînes.

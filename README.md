@@ -9,12 +9,12 @@ serveur, hors connexion, sur PC et sur téléphone.
 Site : https://mialai-ai.github.io/pwavre-rouge/
 
 C'est le projet frère de **Pwavron**, la suite d'applications : même esprit
-(sans publicité, sans compte, données locales), mais côté jeux. Le poivron est
-rouge, et chaque jeu ou compagnon s'installe séparément depuis le catalogue.
+(sans publicité, sans compte, données locales), mais côté jeux. Le poivre est
+rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'installe séparément depuis le catalogue.
 
 ## État actuel
 
-Version `0.2.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+Version `0.2.1` : portail catalogue cherchable (filtres Jeux / Compagnons) et
 cinq applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
