@@ -215,3 +215,58 @@ html[data-theme="dark"] .choix-agent:nth-child(6n),
 html[data-theme="dark"] .recap-ligne:nth-child(6n),
 html[data-theme="dark"] .resultat-ligne:nth-child(6n){background:#ffe5cc}
 html[data-theme="dark"] .resultat-ligne .detail{color:#5b4a68}
+
+/* Sans la grande case crème par-dessus le fond (retour de Miai le
+   2026-12-31) : le contenu vit directement sur le fond orange-brun, traversé
+   de plusieurs lignes crème inclinées à bord encre, comme l'original. Chaque
+   titre et paragraphe devient une bande de papier inclinée, pas une carte. */
+body{
+  background:
+    repeating-linear-gradient(-7deg,
+      transparent 0 58px,
+      var(--papier) 58px 72px,
+      var(--encre) 72px 76px,
+      transparent 76px 148px,
+      rgba(247,236,210,.55) 148px 158px,
+      transparent 158px 236px),
+    radial-gradient(circle at 12% 0%, rgba(255,198,26,.35), transparent 42%),
+    linear-gradient(160deg,#c8551a,var(--orange-brun) 55%,#9a3c0e);
+}
+html[data-theme="dark"] body{
+  background:
+    repeating-linear-gradient(-7deg,
+      transparent 0 58px,
+      rgba(242,227,194,.85) 58px 72px,
+      #0d0819 72px 76px,
+      transparent 76px 148px,
+      rgba(242,227,194,.4) 148px 158px,
+      transparent 158px 236px),
+    radial-gradient(circle at 12% 0%, rgba(255,122,26,.25), transparent 42%),
+    linear-gradient(160deg,#7a320c,#5e2608 55%,#471c06);
+}
+.dossier,html[data-theme="dark"] .dossier{
+  background:transparent;border:none;box-shadow:none;border-radius:0;
+  transform:none;padding:4px 2px 10px;
+}
+.ecran .dossier + .dossier{transform:none}
+.dossier > h2,.dossier > h3,.dossier > p,.dossier .compteur-reglage,.dossier .etat-choix{
+  background:var(--papier);color:var(--encre);
+  border:3px solid var(--encre);box-shadow:4px 4px 0 var(--encre);
+  padding:10px 14px;margin:12px 0;border-radius:4px;
+}
+.dossier > h2{transform:rotate(-.6deg)}
+.dossier > h3{transform:rotate(.5deg);text-transform:uppercase;letter-spacing:.04em}
+.dossier > p{transform:rotate(-.35deg);line-height:1.55}
+.dossier > p:nth-of-type(even){transform:rotate(.4deg)}
+.dossier > p.doux{color:#5b4a68;font-weight:700}
+.dossier .compteur-reglage{transform:rotate(.4deg)}
+.dossier .etat-choix{transform:rotate(-.4deg)}
+/* Le secret flouté n'est plus une case non plus : texte crème directement sur
+   le fond, encadré de pointillés comme un dossier scellé. */
+.enveloppe{
+  background:transparent;border:3px dashed var(--papier);box-shadow:none;
+  color:#fff6e5;transform:rotate(-.4deg);text-shadow:0 1px 3px rgba(29,20,48,.6);
+}
+.enveloppe .agence{color:var(--turquoise-clair)}
+.enveloppe .virus{color:#ffb3c2}
+.annonce h2{background:var(--papier)}
