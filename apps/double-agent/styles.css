@@ -146,3 +146,60 @@ html[data-theme="dark"] body{background:#8a3a18}
 .message.victoire{background:var(--spy-yellow);color:var(--spy-black);border:3px solid var(--spy-black);box-shadow:3px 3px 0 var(--spy-black)}
 .message.defaite{background:var(--spy-paper-red);color:var(--spy-red-dark);border:3px solid var(--spy-black);box-shadow:3px 3px 0 var(--spy-black)}
 .pastille{background:var(--spy-yellow);color:var(--spy-black);border:2px solid var(--spy-black)}
+
+/* Compact et sans défilement de page, comme l'ag3 d'origine (100vh,
+   no-scroll) : retour de Miai le 2026-12-31, contenu trop grand et page qui
+   défile pas maniable. Pied de page retiré en jeu, barre resserrée, lignes
+   et boutons réduits ; seules les listes longues défilent dans leur zone. */
+html,body{height:100dvh;overflow:hidden}
+body{display:flex;flex-direction:column}
+.pied{display:none}
+.barre{padding:6px 10px;gap:8px;flex:none}
+.barre .logo{width:32px;height:32px}
+.barre h1{font-size:1rem;line-height:1.15}
+.barre .sous-titre{font-size:.7rem}
+.barre .btn-icone{width:36px;height:36px}
+.contenu{
+  flex:1;min-height:0;width:100%;padding:8px 12px 12px;
+  display:flex;flex-direction:column;
+}
+.ecran.actif{display:flex;flex-direction:column;flex:1;min-height:0}
+.dossier{overflow-y:auto;min-height:0;scrollbar-width:thin}
+.dossier > h2{font-size:1.12rem;padding:5px 12px;margin:7px 0}
+.dossier > h3{padding:4px 12px;margin:8px 0 6px;font-size:.95rem}
+.dossier > p,#texte-annonce > p,#explication-resultat > p{
+  padding:6px 12px;margin:7px 0;font-size:.96rem;line-height:1.35;
+}
+.dossier > p.doux{font-size:.78rem;padding:4px 12px}
+.dossier .btn{padding:11px 14px;margin-top:8px;font-size:.98rem}
+.dossier .compteur-reglage{padding:4px 12px;margin:8px 0}
+.dossier .btn-rond{width:38px;height:38px}
+.embleme{margin:2px 0 6px}
+.embleme svg{width:72px;height:72px;padding:4px}
+.embleme.petit svg{width:60px;height:60px}
+.enveloppe{margin:8px 0}
+.enveloppe > p{padding:7px 12px;margin:7px 0;font-size:.98rem;line-height:1.4}
+.empreinte{padding:12px;margin-top:4px}
+.empreinte svg{width:28px;height:28px}
+.agent-item{padding:5px 12px;margin:6px 0}
+.action-config{padding:6px 12px;margin:6px 0}
+.choix-agent{padding:9px;margin:6px 0}
+.recap-ligne{padding:5px 12px;margin:5px 0}
+.resultat-ligne{padding:6px 12px;margin:6px 0}
+.ajout{margin-top:10px}
+.ajout input{padding:8px}
+/* Règles repliées : une ligne de papier à toucher, pas un pavé. */
+.regles{flex:none;overflow:visible}
+.regles summary{
+  background:var(--spy-paper);color:var(--spy-black);cursor:pointer;
+  border:3px solid var(--spy-black);box-shadow:3px 3px 0 var(--spy-black);
+  padding:6px 14px;margin:8px 0;text-align:center;list-style:none;
+  text-transform:uppercase;letter-spacing:.05em;font-size:1.05rem;
+  transform:rotate(.5deg);
+}
+.regles summary::-webkit-details-marker{display:none}
+.regles[open]{overflow-y:auto}
+/* Empreinte et bouton suivant toujours sous le pouce, même si le secret
+   est long : ils restent collés en bas de leur zone. */
+#ecran-secret .empreinte{position:sticky;bottom:52px;z-index:2}
+#ecran-secret #btn-secret-suivant{position:sticky;bottom:0;z-index:2}
