@@ -14,7 +14,7 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.4.2` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+Version `0.5.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
 six applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
@@ -32,7 +32,7 @@ six applications installables, chacune hors connexion :
   maintenant l'empreinte, identité visuelle « retro spy pop » aux couleurs vives.
 - **Histoires** (jeu) : histoires interactives façon messagerie, moteur
   StoryMi de MialaProg repris et amélioré (variables, conditions, import de
-  fichiers `.mi.md`, sauvegarde de lecture). Histoire 1 incluse, plus la démo « Le phare de brume ». Prompt de génération d'histoires pour DeepSeek dans
+  fichiers `.mi.md`, sauvegarde de lecture). Histoires 2, 3 et 4 incluses, plus la démo « Le phare de brume ». Prompt de génération d'histoires pour DeepSeek dans
   `docs/PROMPT-DEEPSEEK-HISTOIRE.md`.
 - **Compteur de points** (compagnon) : scores pour n'importe quel jeu,
   joueurs ajoutables, manches archivées, classement en direct et objectif

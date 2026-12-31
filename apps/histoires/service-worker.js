@@ -4,7 +4,7 @@
 // jour ne se voyait qu'au chargement suivant. Le réseau est forcé en
 // revalidation (no-cache) pour ne pas être servi par le cache HTTP, avec un
 // délai maximal pour ne pas attendre indéfiniment hors connexion.
-const CACHE = "pwavre-rouge-histoires-0.4.2";
+const CACHE = "pwavre-rouge-histoires-0.5.0";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",
@@ -15,7 +15,9 @@ const PRECACHE = [
   "./icon-512.png",
   "./logo.png",
   "./histoires/demo.mi.md",
-  "./histoires/histoire1.mi.md",
+  "./histoires/histoire2.mi.md",
+  "./histoires/histoire3.mi.md",
+  "./histoires/histoire4.mi.md",
   "../../shared/base.css",
   "../../shared/base.js"
 ];

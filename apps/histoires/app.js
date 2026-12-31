@@ -171,6 +171,12 @@ $("fichier-histoire").addEventListener("change", async (e) => {
 });
 
 async function init() {
+  // Histoire 1 archivée le 2026-12-31 à la demande de Miai : ne pas la
+  // reprendre depuis l'ancienne sauvegarde de lecture.
+  if (!localStorage.getItem("pwavre-histoire-archives-1")) {
+    localStorage.removeItem(CLE_SAUVEGARDE);
+    localStorage.setItem("pwavre-histoire-archives-1", "1");
+  }
   try {
     const sauvegarde = JSON.parse(localStorage.getItem(CLE_SAUVEGARDE));
     if (sauvegarde?.texte) {
@@ -178,7 +184,7 @@ async function init() {
       return;
     }
   } catch { /* sauvegarde illisible : on repart sur la démo */ }
-  const reponse = await fetch("./histoires/histoire1.mi.md");
+  const reponse = await fetch("./histoires/histoire2.mi.md");
   demarrer(await reponse.text());
 }
 

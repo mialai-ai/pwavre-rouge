@@ -87,6 +87,43 @@ Bonjour
   assert.equal(boucle.evenements.at(-1).type, "erreur");
 });
 
+test("formes tolérées des histoires générées", () => {
+  // Branche par défaut sans étiquette après les :if, seuils :si sans
+  // opérateur et forme compacte variable>=valeur.
+  const texte = `:definir:confiance:2
+!
+Début
+!!a
+Un
+Deux
+Trois
+!!
+:if:a:1:branche-un
+:if:a:2:branche-deux
+:if:a:3:branche-trois-sans-etiquette
+Branche trois par défaut.
+:goto:suite
+.branche-un
+Branche un.
+:goto:suite
+.branche-deux
+Branche deux.
+.suite
+:si:confiance:2:seuil-atteint
+Seuil manqué.
+:fin
+.seuil-atteint
+:si:confiance>=2:compact
+Compact manqué.
+:fin
+.compact
+Compact atteint.`;
+  const trois = jouer(texte, [3]);
+  assert.ok(trois.evenements.some((e) => e.texte === "Branche trois par défaut."));
+  assert.ok(trois.evenements.some((e) => e.texte === "Compact atteint."));
+  assert.equal(trois.evenements.at(-1).type, "fin");
+});
+
 test("markdown sûr : HTML échappé, gras et italique gardés", () => {
   assert.equal(markdownSur("<script>alert(1)</script> **gras** *ital*"),
     "&lt;script&gt;alert(1)&lt;/script&gt; <strong>gras</strong> <em>ital</em>");

@@ -145,18 +145,40 @@ export function avancer(histoire, etat) {
       if (commande === "goto" || commande === "aller") {
         const erreur = sauter(parties[1]);
         if (erreur) return erreur;
-      } else if (commande === "if") {
-        // Format d'origine : :if:choix:valeur:etiquette
-        if (String(etat.choix[parties[1]?.toLowerCase()] ?? "") === parties[2]) {
-          const erreur = sauter(parties[3]);
-          if (erreur) return erreur;
-        }
-      } else if (commande === "si") {
+      } else if (commande === "if" || commande === "si") {
+        // Formes acceptées :
+        // :if:choix:valeur:etiquette            (format d'origine)
         // :si:variable:operateur:valeur:etiquette
-        const valeur = etat.variables[parties[1]?.toLowerCase()] ?? etat.choix[parties[1]?.toLowerCase()] ?? "";
-        if (comparer(valeur, parties[2], parties[3])) {
-          const erreur = sauter(parties[4]);
-          if (erreur) return erreur;
+        // :si:variable:valeur:etiquette         (seuil, lu >=)
+        // :si:variable>=valeur:etiquette        (compact, aussi en :if)
+        // Étiquette absente sur un saut conditionnel : on continue à la
+        // ligne suivante. C'est le comportement du moteur d'origine, et
+        // les histoires générées s'en servent pour la branche par défaut
+        // placée juste après les :if. Un :goto vers le vide reste une erreur.
+        const compact = /^([a-zA-Z0-9_-]+)(>=|<=|!=|==|=|>|<)(.+)$/.exec(parties[1] || "");
+        let condition = false;
+        let etiquette = null;
+        if (compact) {
+          const valeur = etat.variables[compact[1].toLowerCase()]
+            ?? etat.choix[compact[1].toLowerCase()] ?? "";
+          condition = comparer(valeur, compact[2], compact[3]);
+          etiquette = parties[2];
+        } else if (commande === "si" && parties.length >= 5) {
+          const valeur = etat.variables[parties[1]?.toLowerCase()]
+            ?? etat.choix[parties[1]?.toLowerCase()] ?? "";
+          condition = comparer(valeur, parties[2], parties[3]);
+          etiquette = parties[4];
+        } else if (commande === "si") {
+          const valeur = etat.variables[parties[1]?.toLowerCase()] ?? "";
+          condition = comparer(valeur, ">=", parties[2]);
+          etiquette = parties[3];
+        } else {
+          condition = String(etat.choix[parties[1]?.toLowerCase()] ?? "") === parties[2];
+          etiquette = parties[3];
+        }
+        if (condition && etiquette
+            && histoire.etiquettes[etiquette.toLowerCase()] !== undefined) {
+          etat.i = histoire.etiquettes[etiquette.toLowerCase()];
         }
       } else if (commande === "definir" || commande === "set") {
         const valeur = parties.slice(2).join(":");
