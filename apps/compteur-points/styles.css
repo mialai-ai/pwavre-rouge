@@ -1,5 +1,5 @@
 .joueur-score{
-  display:grid;align-items:center;gap:6px 8px;padding:10px 4px;
+  display:grid;align-items:center;gap:6px;padding:10px 4px;
   border-bottom:1px solid var(--bord);
   grid-template-columns:repeat(6,minmax(0,1fr));
   grid-template-areas:
@@ -30,7 +30,7 @@
 .joueur-score .manche{color:var(--texte-doux);font-size:.85rem;margin-left:8px;white-space:nowrap}
 .btn-pas{
   border:2px solid var(--bord);background:var(--carte);color:var(--rouge);
-  border-radius:12px;padding:10px 2px;font-weight:800;min-width:0;white-space:nowrap;
+  border-radius:12px;padding:10px 1px;font-weight:800;font-size:.92rem;min-width:0;white-space:nowrap;
 }
 .btn-pas:active{background:var(--rouge-clair)}
 .btn-retirer{
