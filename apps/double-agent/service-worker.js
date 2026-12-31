@@ -4,7 +4,7 @@
 // jour ne se voyait qu'au chargement suivant. Le réseau est forcé en
 // revalidation (no-cache) pour ne pas être servi par le cache HTTP, avec un
 // délai maximal pour ne pas attendre indéfiniment hors connexion.
-const CACHE = "pwavre-rouge-double-agent-0.2.9";
+const CACHE = "pwavre-rouge-double-agent-0.2.10";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",

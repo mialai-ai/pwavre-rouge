@@ -14,7 +14,7 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.2.9` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+Version `0.2.10` : portail catalogue cherchable (filtres Jeux / Compagnons) et
 cinq applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai

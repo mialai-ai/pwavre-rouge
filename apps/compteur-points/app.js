@@ -18,6 +18,10 @@ if (etat.joueurs.length === 0) {
   ];
 }
 let confirmationReinitialisation = false;
+// Cumul des appuis rapprochés par joueur : affiche « +34 » le temps de la
+// rafale, puis s'efface après une courte pause sans appui.
+const ajoutsEnCours = new Map();
+const DELAI_AJOUT_MS = 1400;
 
 const $ = (id) => document.getElementById(id);
 const sauvegarder = () => localStorage.setItem(CLE, JSON.stringify(etat));
@@ -37,12 +41,17 @@ function afficher() {
       <span class="rang">${rang + 1}</span>
       <span class="nom">${echapperHtml(joueur.nom)}
         <span class="manche">manche : ${joueur.manche > 0 ? "+" : ""}${joueur.manche}</span>
+        ${ajoutsEnCours.get(joueur.index)?.somme
+          ? `<span class="ajout-en-cours${ajoutsEnCours.get(joueur.index).somme < 0 ? " negatif" : ""}">${ajoutsEnCours.get(joueur.index).somme > 0 ? "+" : "−"}${Math.abs(ajoutsEnCours.get(joueur.index).somme)}</span>`
+          : ""}
       </span>
+      <button class="btn-pas" type="button" data-pas="-10" data-index="${joueur.index}">−10</button>
       <button class="btn-pas" type="button" data-pas="-5" data-index="${joueur.index}">−5</button>
       <button class="btn-pas" type="button" data-pas="-1" data-index="${joueur.index}">−1</button>
       <span class="total">${joueur.total}</span>
       <button class="btn-pas" type="button" data-pas="1" data-index="${joueur.index}">+1</button>
       <button class="btn-pas" type="button" data-pas="5" data-index="${joueur.index}">+5</button>
+      <button class="btn-pas" type="button" data-pas="10" data-index="${joueur.index}">+10</button>
       <button class="btn-retirer" type="button" data-retirer="${joueur.index}"
         aria-label="Retirer ${echapperHtml(joueur.nom)}">✕</button>
     </div>`).join("");
@@ -53,6 +62,15 @@ function afficher() {
       const pas = Number(bouton.dataset.pas);
       joueur.total += pas;
       joueur.manche += pas;
+      const index = Number(bouton.dataset.index);
+      const enCours = ajoutsEnCours.get(index) || { somme: 0, minuteur: null };
+      enCours.somme += pas;
+      clearTimeout(enCours.minuteur);
+      enCours.minuteur = setTimeout(() => {
+        ajoutsEnCours.delete(index);
+        afficher();
+      }, DELAI_AJOUT_MS);
+      ajoutsEnCours.set(index, enCours);
       sauvegarder();
       afficher();
     });
