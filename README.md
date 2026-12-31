@@ -14,8 +14,8 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.3.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
-cinq applications installables, chacune hors connexion :
+Version `0.4.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+six applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
   (https://github.com/Miala-python/motsinfiltres). Civils au même mot secret,
@@ -30,6 +30,11 @@ cinq applications installables, chacune hors connexion :
   changeant la condition de victoire (Rancune, Adoration, Bouc émissaire,
   Agent dormant), débat puis vote secret d'emprisonnement. Secrets lus en
   maintenant l'empreinte, identité visuelle « retro spy pop » aux couleurs vives.
+- **Histoires** (jeu) : histoires interactives façon messagerie, moteur
+  StoryMi de MialaProg repris et amélioré (variables, conditions, import de
+  fichiers `.mi.md`, sauvegarde de lecture). Démo incluse, « Le phare de
+  brume ». Prompt de génération d'histoires pour DeepSeek dans
+  `docs/PROMPT-DEEPSEEK-HISTOIRE.md`.
 - **Compteur de points** (compagnon) : scores pour n'importe quel jeu,
   joueurs ajoutables, manches archivées, classement en direct et objectif
   de points optionnel.
@@ -37,7 +42,8 @@ cinq applications installables, chacune hors connexion :
   ou face, tirage au sort de noms avec ou sans remise.
 - **Minuteur de tour** (compagnon) : sablier de tour de 30 secondes à
   10 minutes (ou durée libre), anneau de progression, son et vibration à la
-  fin, rotation des joueurs optionnelle.
+  fin, rotation des joueurs optionnelle ; mode horloge d'échecs face à face
+  avec incrément Fischer.
 
 ## Principes
 

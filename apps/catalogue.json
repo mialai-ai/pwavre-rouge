@@ -18,6 +18,15 @@
     "motsCles": "espion agent double virus service déduction bluff vote secret"
   },
   {
+    "slug": "histoires",
+    "nom": "Histoires",
+    "type": "jeu",
+    "description": "Histoires interactives façon messagerie, à choix et embranchements. Démo incluse, import de fichiers .mi.md.",
+    "joueurs": "1 joueur",
+    "duree": "5 à 20 min",
+    "motsCles": "histoire interactive fiction choix narration storymi livre jeu texte"
+  },
+  {
     "description": "Scores de partie pour n'importe quel jeu : joueurs, manches, classement en direct et objectif à atteindre.",
     "duree": "toute la partie",
     "joueurs": "2 joueurs et plus",

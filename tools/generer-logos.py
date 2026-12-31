@@ -93,6 +93,16 @@ def badge(base, symbole):
             p = 13 * u
             d.ellipse([cx + dx * u - p, cy + dy * u - p, cx + dx * u + p, cy + dy * u + p],
                       fill=ROUGE + (255,))
+    elif symbole == "livre":
+        # Livre ouvert : deux pages et la reliure.
+        d.polygon([(cx, cy - 48 * u), (cx - 62 * u, cy - 62 * u),
+                   (cx - 62 * u, cy + 48 * u), (cx, cy + 34 * u)],
+                  fill=ENCRE + (255,))
+        d.polygon([(cx, cy - 48 * u), (cx + 62 * u, cy - 62 * u),
+                   (cx + 62 * u, cy + 48 * u), (cx, cy + 34 * u)],
+                  fill=ROUGE + (255,))
+        d.line([cx, cy - 48 * u, cx, cy + 34 * u], fill=CREME + (255,),
+               width=max(3, int(8 * u)))
     elif symbole == "horloge":
         d.ellipse([cx - 62 * u, cy - 62 * u, cx + 62 * u, cy + 62 * u],
                   outline=ENCRE + (255,), width=max(3, int(13 * u)))
@@ -106,6 +116,7 @@ def badge(base, symbole):
 APPLIS = {
     "mots-infiltres": "?",
     "double-agent": "oeil",
+    "histoires": "livre",
     "compteur-points": "+",
     "des-tirage": "de",
     "minuteur-tour": "horloge",

@@ -43,5 +43,22 @@ détaillés avec agences et dossiers révélés, aucun suivi statistique.
 Le logo est un moulin à poivre rouge entouré de grains de poivre (du poivre,
 pas un poivron), généré par IA et choisi par Miai le 2026-12-31 parmi quatre
 propositions. Les icônes des applications y ajoutent un badge crème :
-point d'interrogation, œil, plus, dé ou horloge. Génération des icônes :
+point d'interrogation, œil, livre, plus, dé ou horloge. Génération des icônes :
 `tools/generer-logos.py`.
+
+## Histoires — moteur StoryMi
+
+Le moteur d'histoires interactives est repris de **StoryMi** de **MialaProg**
+(dépôt `MialaProg/StoryMi`), dont le README autorise la réutilisation des
+fichiers hors dossier `data` avec mention dans les crédits. Les histoires du
+dossier `data` d'origine, propriété exclusive de MialaProg, n'ont pas été
+copiées ; la démo « Le phare de brume » est originale.
+
+Améliorations au passage : commentaires et lignes vides ignorés, personnage
+inconnu toléré, étiquette manquante et boucles signalées au lieu de bloquer,
+variables et conditions (`:definir`, `:ajouter`, `:si`, `{variable}`),
+en-tête déclaratif (`::titre`, `::perso`, `::utilisateur`, `::chapitre`)
+pour des histoires en un seul fichier importable, markdown échappé (l'original
+injectait le HTML brut), avatars en initiales locales au lieu de photos
+externes, rythme de messagerie avec toucher pour accélérer, sauvegarde de
+lecture locale.

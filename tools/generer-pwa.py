@@ -30,6 +30,13 @@ APPLIS = [
         "fichiers": ["index.html", "app.js", "logique.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
     {
+        "slug": "histoires",
+        "nom": "Histoires",
+        "nom_court": "Histoires",
+        "description": "Histoires interactives façon messagerie, à choix et embranchements, hors connexion.",
+        "fichiers": ["index.html", "app.js", "logique-histoire.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png", "histoires/demo.mi.md"],
+    },
+    {
         "slug": "compteur-points",
         "nom": "Compteur de points",
         "nom_court": "Points",

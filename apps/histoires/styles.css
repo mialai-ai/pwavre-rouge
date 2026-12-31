@@ -1,0 +1,32 @@
+.histoire-barre{display:flex;gap:8px;margin-bottom:10px}
+.histoire-barre .btn{flex:1;min-width:0;margin-top:0;padding:10px 6px;white-space:nowrap}
+.chat{display:flex;flex-direction:column;gap:8px;min-height:40dvh}
+.msg{display:flex;gap:8px;max-width:88%;animation:arrivee .25s ease}
+.msg.droite{align-self:flex-end;flex-direction:row-reverse}
+.msg.gauche{align-self:flex-start}
+.avatar{
+  flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-weight:800;background:var(--rouge);
+}
+.bulle{
+  padding:9px 13px;border-radius:18px;background:var(--carte);
+  border:1px solid var(--bord);line-height:1.45;overflow-wrap:anywhere;
+}
+.msg.droite .bulle{background:var(--rouge);color:#fff;border-color:var(--rouge)}
+.bulle .nom{display:block;font-weight:800;font-size:.82rem;margin-bottom:2px}
+.msg-systeme{
+  align-self:center;text-align:center;color:var(--texte-doux);font-style:italic;
+  max-width:92%;line-height:1.45;animation:arrivee .25s ease;
+}
+.chapitre{
+  align-self:center;font-weight:800;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--rouge);margin:8px 0 2px;text-align:center;
+}
+.frappe{align-self:flex-start;color:var(--texte-doux);font-weight:700;padding:4px 10px}
+.choix-zone{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.choix-zone button{
+  padding:13px;border-radius:14px;border:2px solid var(--rouge);
+  background:transparent;color:var(--rouge);font:inherit;font-weight:800;cursor:pointer;
+}
+.choix-zone button:active{background:var(--rouge);color:#fff}
+.credit{margin-top:16px;font-size:.85rem}

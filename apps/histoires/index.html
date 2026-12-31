@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Histoires — Pwavre Rouge</title>
+  <meta name="description" content="Histoires interactives façon messagerie, à choix, hors connexion. Moteur StoryMi de MialaProg, amélioré.">
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./logo.png" alt="">
+    <h1>Histoires
+      <span class="sous-titre" id="sous-titre">Compagnon de jeux · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+
+  <main class="contenu">
+    <div class="histoire-barre">
+      <button class="btn gris" id="btn-recommencer" type="button">Recommencer</button>
+      <button class="btn gris" id="btn-importer" type="button">Importer une histoire</button>
+      <input type="file" id="fichier-histoire" accept=".md,.txt,text/plain" hidden>
+    </div>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="choix-zone" id="choix-zone"></div>
+    <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le compagnon</button>
+    <p class="doux credit">Moteur StoryMi de MialaProg, repris et amélioré.
+    Importez un fichier <code>.mi.md</code> pour lire une autre histoire.</p>
+  </main>
+
+  <footer class="pied">
+    Histoires · Pwavre Rouge <span class="version" data-version></span> ·
+    Attention : Code généré par IA
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
