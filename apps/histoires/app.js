@@ -29,16 +29,14 @@ function couleurPersonnage(id) {
   return COULEURS[somme % COULEURS.length];
 }
 
-function defiler() {
-  window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
-}
+// Pas de défilement automatique : Miai veut avoir le temps de lire
+// (signalé le 2026-12-31). La page ne bouge que sous le doigt du lecteur.
 
 function ajouterSysteme(texte, classe = "msg-systeme") {
   const div = document.createElement("div");
   div.className = classe;
   div.innerHTML = markdownSur(texte);
   $("chat").appendChild(div);
-  defiler();
 }
 
 function ajouterMessage(evenement) {
@@ -58,7 +56,6 @@ function ajouterMessage(evenement) {
     <span class="avatar" style="background:${couleurPersonnage(id)}" aria-hidden="true">${echapperHtml(initiale)}</span>
     <span class="bulle"><span class="nom">${echapperHtml(perso.nom)}</span>${markdownSur(evenement.texte)}</span>`;
   $("chat").appendChild(bloc);
-  defiler();
 }
 
 function sauvegarder() {
@@ -92,7 +89,6 @@ function afficherChoix(evenement) {
     });
     zone.appendChild(bouton);
   });
-  defiler();
 }
 
 // Les messages arrivent avec un rythme de messagerie ; toucher l'écran
@@ -104,8 +100,7 @@ function suite() {
     frappe.className = "frappe";
     frappe.textContent = "…";
     $("chat").appendChild(frappe);
-    defiler();
-    enAttenteDelai = true;
+      enAttenteDelai = true;
     const delai = Math.min(1400, 350 + evenement.texte.length * 12);
     minuteur = setTimeout(() => {
       frappe.remove();
