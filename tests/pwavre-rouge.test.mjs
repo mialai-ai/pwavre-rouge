@@ -104,3 +104,81 @@ test("chaque page affiche la version et la mention code IA", () => {
     assert.ok(html.includes('lang="fr"'), page);
   }
 });
+
+// Décodeur PNG minimal (8 bits, RGB/RGBA) pour vérifier le canal alpha.
+import { inflateSync } from "node:zlib";
+function pixelsPng(chemin) {
+  const buf = readFileSync(join(racine, chemin));
+  assert.equal(buf.subarray(1, 4).toString(), "PNG", chemin);
+  let pos = 8, largeur, hauteur, typeCouleur;
+  const idat = [];
+  while (pos < buf.length) {
+    const longueur = buf.readUInt32BE(pos);
+    const type = buf.subarray(pos + 4, pos + 8).toString();
+    const donnees = buf.subarray(pos + 8, pos + 8 + longueur);
+    if (type === "IHDR") {
+      largeur = donnees.readUInt32BE(0); hauteur = donnees.readUInt32BE(4);
+      assert.equal(donnees[8], 8, `${chemin} : profondeur`);
+      typeCouleur = donnees[9];
+    } else if (type === "IDAT") idat.push(donnees);
+    pos += 12 + longueur;
+  }
+  const canaux = { 2: 3, 6: 4 }[typeCouleur];
+  assert.ok(canaux, `${chemin} : type de couleur ${typeCouleur}`);
+  const brut = inflateSync(Buffer.concat(idat));
+  const pas = largeur * canaux;
+  const pixels = Buffer.alloc(hauteur * pas);
+  for (let y = 0; y < hauteur; y++) {
+    const filtre = brut[y * (pas + 1)];
+    const ligne = brut.subarray(y * (pas + 1) + 1, (y + 1) * (pas + 1));
+    const sortie = pixels.subarray(y * pas, (y + 1) * pas);
+    const dessus = y ? pixels.subarray((y - 1) * pas, y * pas) : null;
+    for (let x = 0; x < pas; x++) {
+      const a = x >= canaux ? sortie[x - canaux] : 0;
+      const b = dessus ? dessus[x] : 0;
+      const c = dessus && x >= canaux ? dessus[x - canaux] : 0;
+      let v = ligne[x];
+      if (filtre === 1) v += a;
+      else if (filtre === 2) v += b;
+      else if (filtre === 3) v += (a + b) >> 1;
+      else if (filtre === 4) {
+        const p = a + b - c, pa = Math.abs(p - a), pb = Math.abs(p - b), pc = Math.abs(p - c);
+        v += pa <= pb && pa <= pc ? a : pb <= pc ? b : c;
+      }
+      sortie[x] = v & 0xff;
+    }
+  }
+  return { largeur, hauteur, canaux, pixels };
+}
+function alphaPixel(img, x, y) {
+  return img.canaux === 4 ? img.pixels[(y * img.largeur + x) * 4 + 3] : 255;
+}
+
+test("logos affichés transparents, icônes installées opaques", () => {
+  const affiches = ["assets/logo-pwavre-rouge.png",
+    ...catalogue.map((a) => `apps/${a.slug}/logo.png`)];
+  for (const chemin of affiches) {
+    const img = pixelsPng(chemin);
+    assert.equal(img.canaux, 4, `${chemin} : canal alpha présent`);
+    for (const [x, y] of [[0, 0], [img.largeur - 1, 0],
+      [0, img.hauteur - 1], [img.largeur - 1, img.hauteur - 1]]) {
+      assert.equal(alphaPixel(img, x, y), 0, `${chemin} : coin (${x},${y}) transparent`);
+    }
+    // Le moulin lui-même reste opaque au centre.
+    assert.equal(alphaPixel(img, img.largeur >> 1, img.hauteur >> 1), 255,
+      `${chemin} : moulin opaque`);
+  }
+  const icones = ["assets/icon-192.png", "assets/icon-512.png",
+    ...catalogue.flatMap((a) => [`apps/${a.slug}/icon-192.png`, `apps/${a.slug}/icon-512.png`])];
+  for (const chemin of icones) {
+    const img = pixelsPng(chemin);
+    assert.equal(alphaPixel(img, 0, 0), 255, `${chemin} : fond d'icône opaque (masquage)`);
+  }
+  // Les pages affichent le logo transparent, pas l'icône opaque.
+  assert.ok(lire("index.html").includes('class="logo" src="./assets/logo-pwavre-rouge.png"'));
+  assert.ok(lire("app.js").includes("/logo.png"));
+  for (const appli of catalogue) {
+    assert.ok(lire(`apps/${appli.slug}/index.html`).includes('class="logo" src="./logo.png"'),
+      appli.slug);
+  }
+});

@@ -2,8 +2,12 @@
 """Génère les icônes Pwavre Rouge depuis le logo source.
 
 Le logo est un moulin à poivre rouge (du poivre, pas un poivron — choix de
-Miai le 2026-12-31). Le portail utilise le logo tel quel ; chaque application
-reçoit le même moulin avec un badge crème en bas à droite qui dit sa fonction.
+Miai le 2026-12-31), sur fond transparent (demande de Miai le 2026-12-31 :
+« Le logo n'est pas sur fond transparent... »). Le logo affiché (portail,
+en-têtes, catalogue) est transparent ; seules les icônes installées 192/512
+et le favicon gardent un fond sombre, pour le masquage Android. Chaque
+application reçoit le même moulin avec un badge crème en bas à droite qui
+dit sa fonction.
 Relancer après remplacement de assets/logo-pwavre-rouge.png :
     python3 tools/generer-logos.py
 """
@@ -16,9 +20,46 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = os.path.join(RACINE, "assets/logo-pwavre-rouge.png")
 POLICE = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
+FOND_ICONE = (35, 35, 35)  # fond des seules icônes installées (masquage)
 CREME = (246, 234, 214)
 ENCRE = (43, 20, 22)
 ROUGE = (217, 35, 35)
+
+
+def detourer(source):
+    """Rend le fond transparent.
+
+    Le fond d'origine est un gris neutre (~34) et le moulin est rouge :
+    l'alpha suit la « rougeur » R - max(V, B), et la couleur est
+    dé-mélangée du fond pour ne pas laisser de halo gris sur les bords.
+    Si la source a déjà un canal alpha, elle est utilisée telle quelle.
+    """
+    if source.mode == "RGBA" and source.getchannel("A").getextrema()[0] < 255:
+        return source
+    rgb = source.convert("RGB")
+    fond = 34
+    pixels = []
+    for r, g, b in rgb.getdata():
+        rougeur = r - max(g, b)
+        alpha = max(0, min(255, int((rougeur - 4) / 70 * 255)))
+        if alpha == 0:
+            pixels.append((0, 0, 0, 0))
+        else:
+            f = alpha / 255
+            avant = tuple(
+                max(0, min(255, int((c - (1 - f) * fond) / f))) for c in (r, g, b))
+            pixels.append(avant + (alpha,))
+    img = Image.new("RGBA", rgb.size)
+    img.putdata(pixels)
+    return img
+
+
+def sur_fond(logo, taille):
+    """Logo transparent composé sur le fond sombre des icônes installées."""
+    img = Image.new("RGBA", (taille, taille), FOND_ICONE + (255,))
+    redim = logo.resize((taille, taille), Image.LANCZOS)
+    img.alpha_composite(redim)
+    return img
 
 
 def badge(base, symbole):
@@ -72,22 +113,30 @@ APPLIS = {
 
 
 def main():
-    source = Image.open(SOURCE).convert("RGB")
+    source = Image.open(SOURCE)
     if source.width != source.height:
         cote = min(source.size)
         x = (source.width - cote) // 2
         y = (source.height - cote) // 2
         source = source.crop((x, y, x + cote, y + cote))
 
+    logo = detourer(source)
+    # Le logo affiché du portail, transparent, remplace la source opaque.
+    logo.save(SOURCE)
+    print("écrit", "assets/logo-pwavre-rouge.png (transparent)")
+
     for taille in (512, 192):
-        icone = source.resize((taille, taille), Image.LANCZOS)
-        icone.save(os.path.join(RACINE, f"assets/icon-{taille}.png"))
+        sur_fond(logo, taille).save(os.path.join(RACINE, f"assets/icon-{taille}.png"))
         print("écrit", f"assets/icon-{taille}.png")
 
     for slug, symbole in APPLIS.items():
+        # Logo affiché de l'application : transparent, badge compris.
+        affiche = badge(logo.resize((512, 512), Image.LANCZOS), symbole)
+        affiche.save(os.path.join(RACINE, f"apps/{slug}/logo.png"))
+        print("écrit", f"apps/{slug}/logo.png (transparent)")
         for taille in (512, 192):
-            base = source.resize((taille, taille), Image.LANCZOS)
-            badge(base, symbole).save(os.path.join(RACINE, f"apps/{slug}/icon-{taille}.png"))
+            badge(sur_fond(logo, taille), symbole).save(
+                os.path.join(RACINE, f"apps/{slug}/icon-{taille}.png"))
             print("écrit", f"apps/{slug}/icon-{taille}.png")
 
 

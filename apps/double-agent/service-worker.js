@@ -1,5 +1,5 @@
 // Généré par tools/generer-pwa.py — ne pas modifier à la main.
-const CACHE = "pwavre-rouge-double-agent-0.2.3";
+const CACHE = "pwavre-rouge-double-agent-0.2.4";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",
@@ -8,6 +8,7 @@ const PRECACHE = [
   "./styles.css",
   "./icon-192.png",
   "./icon-512.png",
+  "./logo.png",
   "../../shared/base.css",
   "../../shared/base.js"
 ];

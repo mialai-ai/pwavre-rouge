@@ -30,7 +30,7 @@ function afficher() {
   zone.innerHTML = `<div class="grille">${visibles.map((appli) => `
     <a class="appli" href="./apps/${appli.slug}/">
       <span class="entete">
-        <img src="./apps/${appli.slug}/icon-192.png" alt="">
+        <img src="./apps/${appli.slug}/logo.png" alt="">
         <span>
           <h2>${echapperHtml(appli.nom)}</h2>
           <span class="pastille">${appli.type === "jeu" ? "Jeu" : "Compagnon"}</span>

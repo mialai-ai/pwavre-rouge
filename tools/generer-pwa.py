@@ -19,7 +19,7 @@ APPLIS = [
         "nom": "Mots Infiltrés",
         "nom_court": "Infiltrés",
         "description": "Jeu social de déduction : civils, infiltrés et M.∅, sur un seul téléphone que l'on se passe.",
-        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png"]
+        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"]
         + [f"data/{f}" for f in sorted(os.listdir(os.path.join(RACINE, "apps/mots-infiltres/data")))],
     },
     {
@@ -27,28 +27,28 @@ APPLIS = [
         "nom": "Double Agent",
         "nom_court": "Double Agent",
         "description": "Jeu d'espionnage et de déduction : Service contre VIRUS, actions publiques et dossiers secrets.",
-        "fichiers": ["index.html", "app.js", "logique.js", "styles.css", "icon-192.png", "icon-512.png"],
+        "fichiers": ["index.html", "app.js", "logique.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
     {
         "slug": "compteur-points",
         "nom": "Compteur de points",
         "nom_court": "Points",
         "description": "Compagnon de jeux : scores, manches et classement pour n'importe quelle partie.",
-        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png"],
+        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
     {
         "slug": "des-tirage",
         "nom": "Dés et tirage",
         "nom_court": "Dés",
         "description": "Compagnon de jeux : dés de toutes les faces, pièce et tirage au sort de noms.",
-        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png"],
+        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
     {
         "slug": "minuteur-tour",
         "nom": "Minuteur de tour",
         "nom_court": "Minuteur",
         "description": "Compagnon de jeux : sablier de tour avec rotation des joueurs, son et vibration.",
-        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png"],
+        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
 ]
 
@@ -151,7 +151,7 @@ ecrire("service-worker.js", service_worker("pwavre-rouge-portail", [
     "./shared/base.css", "./shared/base.js",
     "./assets/icon-192.png", "./assets/icon-512.png", "./assets/logo-pwavre-rouge.png",
     "./apps/catalogue.json",
-] + [f"./apps/{a['slug']}/icon-192.png" for a in APPLIS]))
+] + [f"./apps/{a['slug']}/logo.png" for a in APPLIS]))
 
 # Applications
 for appli in APPLIS:

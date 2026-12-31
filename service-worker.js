@@ -1,5 +1,5 @@
 // Généré par tools/generer-pwa.py — ne pas modifier à la main.
-const CACHE = "pwavre-rouge-portail-0.2.3";
+const CACHE = "pwavre-rouge-portail-0.2.4";
 const PRECACHE = [
   "./index.html",
   "./app.js",
@@ -11,11 +11,11 @@ const PRECACHE = [
   "./assets/icon-512.png",
   "./assets/logo-pwavre-rouge.png",
   "./apps/catalogue.json",
-  "./apps/mots-infiltres/icon-192.png",
-  "./apps/double-agent/icon-192.png",
-  "./apps/compteur-points/icon-192.png",
-  "./apps/des-tirage/icon-192.png",
-  "./apps/minuteur-tour/icon-192.png"
+  "./apps/mots-infiltres/logo.png",
+  "./apps/double-agent/logo.png",
+  "./apps/compteur-points/logo.png",
+  "./apps/des-tirage/logo.png",
+  "./apps/minuteur-tour/logo.png"
 ];
 
 self.addEventListener("install", (event) => {
