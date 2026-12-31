@@ -18,3 +18,35 @@
   border:2px solid var(--bord);background:var(--carte);color:var(--texte-doux);
 }
 .durees button.actif{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.modes{display:flex;gap:8px;margin-bottom:12px}
+.modes button{
+  flex:1;min-width:0;padding:12px 4px;border-radius:12px;font-weight:800;
+  border:2px solid var(--bord);background:var(--carte);color:var(--texte-doux);
+  white-space:nowrap;
+}
+.modes button.actif{background:var(--rouge);border-color:var(--rouge);color:#fff}
+/* Horloge d'échecs : deux grandes pendules face à face, celle des Noirs
+   tournée vers le joueur d'en face, comme une vraie horloge posée entre
+   les deux joueurs. Tout tient dans l'écran, sans défilement. */
+.pendule{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:2px;width:100%;height:32dvh;border-radius:20px;cursor:pointer;
+  border:3px solid var(--bord);background:var(--carte);color:var(--texte);
+  font-family:inherit;touch-action:manipulation;user-select:none;
+  -webkit-user-select:none;
+}
+.pendule-noirs{transform:rotate(180deg)}
+.pendule.actif{border-color:var(--rouge);background:var(--rouge-clair)}
+.pendule.urgent .pendule-temps{color:#f59e0b}
+.pendule.drapeau{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.pendule-nom{font-size:1.15rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.pendule-temps{font-size:4.2rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.pendule-coups{color:var(--texte-doux);font-weight:700;min-height:1.2em}
+.pendule.drapeau .pendule-coups{color:#fff}
+.echecs-barre{display:flex;gap:8px;align-items:stretch;margin:10px 0 4px}
+.echecs-barre select{
+  flex:1;min-width:0;padding:11px;border:2px solid var(--bord);border-radius:12px;
+  background:var(--carte);color:var(--texte);font:inherit;font-weight:700;
+}
+.echecs-barre .btn{width:auto;margin-top:0;padding:11px 14px;white-space:nowrap}
+.echecs-etat{text-align:center;color:var(--texte-doux);font-weight:700;margin:6px 0 10px;min-height:1.3em}

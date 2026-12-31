@@ -36,10 +36,10 @@
     "type": "compagnon"
   },
   {
-    "description": "Sablier de tour de jeu avec rotation des joueurs, son et vibration à la fin du temps imparti.",
+    "description": "Sablier de tour avec rotation des joueurs, et horloge d'échecs face à face avec incrément. Son et vibration.",
     "duree": "30 s à 10 min",
     "joueurs": "1 joueur et plus",
-    "motsCles": "minuteur sablier temps tour chronomètre",
+    "motsCles": "minuteur sablier temps tour chronomètre horloge échecs pendule cadence blitz",
     "nom": "Minuteur de tour",
     "slug": "minuteur-tour",
     "type": "compagnon"

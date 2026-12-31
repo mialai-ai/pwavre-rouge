@@ -4,11 +4,12 @@
 // jour ne se voyait qu'au chargement suivant. Le réseau est forcé en
 // revalidation (no-cache) pour ne pas être servi par le cache HTTP, avec un
 // délai maximal pour ne pas attendre indéfiniment hors connexion.
-const CACHE = "pwavre-rouge-minuteur-tour-0.2.12";
+const CACHE = "pwavre-rouge-minuteur-tour-0.3.0";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",
   "./app.js",
+  "./logique-echecs.js",
   "./styles.css",
   "./icon-192.png",
   "./icon-512.png",

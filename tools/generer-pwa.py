@@ -47,8 +47,8 @@ APPLIS = [
         "slug": "minuteur-tour",
         "nom": "Minuteur de tour",
         "nom_court": "Minuteur",
-        "description": "Compagnon de jeux : sablier de tour avec rotation des joueurs, son et vibration.",
-        "fichiers": ["index.html", "app.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
+        "description": "Compagnon de jeux : sablier de tour avec rotation des joueurs et horloge d'échecs, son et vibration.",
+        "fichiers": ["index.html", "app.js", "logique-echecs.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
 ]
 

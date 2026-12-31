@@ -137,3 +137,143 @@ $("btn-suivant").addEventListener("click", () => {
 
 restant = duree;
 afficher();
+
+// --- Mode horloge d'échecs ---
+import {
+  nouvelEtatEchecs, lancerPartie, jouerCoup, restantAffiche,
+  verifierDrapeau, basculerPause,
+} from "./logique-echecs.js";
+
+let mode = localStorage.getItem("pwavre-minuteur-mode") || "sablier";
+let etatEchecs = null;
+let ticEchecs = null;
+
+function cadenceChoisie() {
+  const [secondes, increment] = $("cadence").value.split(",").map(Number);
+  return { secondes, increment };
+}
+
+function nomsEchecs() {
+  const joueurs = joueursRotation();
+  return [joueurs[0] || "Blancs", joueurs[1] || "Noirs"];
+}
+
+function formaterEchecs(ms) {
+  const totalSecondes = ms / 1000;
+  if (totalSecondes < 20) {
+    // Sous 20 secondes, les dixièmes comptent.
+    const s = Math.floor(totalSecondes);
+    const dixieme = Math.floor((totalSecondes - s) * 10);
+    return `${s}.${dixieme}`;
+  }
+  return formater(totalSecondes);
+}
+
+function afficherEchecs() {
+  const maintenant = Date.now();
+  const noms = nomsEchecs();
+  for (const joueur of [0, 1]) {
+    const restant = restantAffiche(etatEchecs, joueur, maintenant);
+    $(`nom-${joueur}`).textContent = noms[joueur];
+    $(`temps-${joueur}`).textContent = formaterEchecs(restant);
+    $(`coups-${joueur}`).textContent = etatEchecs.coups[joueur]
+      ? `${etatEchecs.coups[joueur]} coup${etatEchecs.coups[joueur] > 1 ? "s" : ""}` : "";
+    const pendule = $(`pendule-${joueur}`);
+    pendule.classList.toggle("actif", etatEchecs.actif === joueur);
+    pendule.classList.toggle("urgent",
+      etatEchecs.actif === joueur && restant <= 10000 && etatEchecs.drapeau === null);
+    pendule.classList.toggle("drapeau", etatEchecs.drapeau === joueur);
+  }
+  const etat = $("echecs-etat");
+  if (etatEchecs.drapeau !== null) {
+    etat.textContent = `Drapeau tombé pour ${noms[etatEchecs.drapeau]} : ${noms[1 - etatEchecs.drapeau]} gagne au temps.`;
+  } else if (etatEchecs.enPause) {
+    etat.textContent = "Pause. Appuyez sur Reprendre pour continuer.";
+  } else if (etatEchecs.actif === null) {
+    etat.textContent = "Les Noirs appuient sur leur pendule pour lancer celle des Blancs.";
+  } else {
+    etat.textContent = `Au trait : ${noms[etatEchecs.actif]}. Appuyez sur votre pendule après votre coup.`;
+  }
+  $("btn-echecs-pause").textContent = etatEchecs.enPause ? "Reprendre" : "Pause";
+}
+
+function arreterTicEchecs() {
+  if (ticEchecs) clearInterval(ticEchecs);
+  ticEchecs = null;
+}
+
+function demarrerTicEchecs() {
+  arreterTicEchecs();
+  ticEchecs = setInterval(() => {
+    if (verifierDrapeau(etatEchecs, Date.now()) !== null) {
+      arreterTicEchecs();
+      sonner();
+    }
+    afficherEchecs();
+  }, 100);
+}
+
+function reinitialiserEchecs() {
+  arreterTicEchecs();
+  const { secondes, increment } = cadenceChoisie();
+  etatEchecs = nouvelEtatEchecs(secondes, increment);
+  afficherEchecs();
+}
+
+for (const joueur of [0, 1]) {
+  $(`pendule-${joueur}`).addEventListener("click", () => {
+    const maintenant = Date.now();
+    if (etatEchecs.actif === null && !etatEchecs.enPause && etatEchecs.drapeau === null) {
+      // Seuls les Noirs lancent la partie, comme sur une vraie horloge.
+      if (joueur === 1 && lancerPartie(etatEchecs, maintenant)) demarrerTicEchecs();
+    } else if (jouerCoup(etatEchecs, joueur, maintenant)) {
+      if (navigator.vibrate) navigator.vibrate(30);
+    } else if (etatEchecs.drapeau !== null) {
+      arreterTicEchecs();
+      sonner();
+    }
+    afficherEchecs();
+  });
+}
+
+$("cadence").addEventListener("change", () => {
+  localStorage.setItem("pwavre-minuteur-cadence", $("cadence").value);
+  reinitialiserEchecs();
+});
+$("btn-echecs-pause").addEventListener("click", () => {
+  if (basculerPause(etatEchecs, Date.now())) {
+    if (etatEchecs.enPause) arreterTicEchecs(); else demarrerTicEchecs();
+  }
+  afficherEchecs();
+});
+$("btn-echecs-reset").addEventListener("click", reinitialiserEchecs);
+
+function appliquerMode() {
+  const echecs = mode === "echecs";
+  $("mode-echecs").hidden = !echecs;
+  $("mode-sablier").hidden = echecs;
+  $("carte-rotation").hidden = echecs;
+  document.querySelectorAll("[data-mode]").forEach((b) =>
+    b.classList.toggle("actif", b.dataset.mode === mode));
+  if (echecs) {
+    arreter();
+    if (!etatEchecs) reinitialiserEchecs(); else afficherEchecs();
+  } else {
+    arreterTicEchecs();
+    afficher();
+  }
+}
+
+document.querySelectorAll("[data-mode]").forEach((bouton) => {
+  bouton.addEventListener("click", () => {
+    mode = bouton.dataset.mode;
+    localStorage.setItem("pwavre-minuteur-mode", mode);
+    appliquerMode();
+  });
+});
+
+const cadenceSauvee = localStorage.getItem("pwavre-minuteur-cadence");
+if (cadenceSauvee && [...$("cadence").options].some((o) => o.value === cadenceSauvee)) {
+  $("cadence").value = cadenceSauvee;
+}
+appliquerMode();

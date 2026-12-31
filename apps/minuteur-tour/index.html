@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Minuteur de tour — Pwavre Rouge</title>
-  <meta name="description" content="Compagnon de jeux : sablier de tour avec rotation des joueurs, son et vibration, hors connexion.">
+  <meta name="description" content="Compagnon de jeux : sablier de tour avec rotation des joueurs et horloge d'échecs, son et vibration, hors connexion.">
   <meta name="theme-color" content="#fff8f6">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/png" href="./icon-192.png">
@@ -23,7 +23,39 @@
   </header>
 
   <main class="contenu">
-    <section class="carte">
+    <div class="modes" role="group" aria-label="Mode du minuteur">
+      <button type="button" data-mode="sablier">Sablier de tour</button>
+      <button type="button" data-mode="echecs">Horloge d'échecs</button>
+    </div>
+
+    <section id="mode-echecs" hidden>
+      <button class="pendule pendule-noirs" id="pendule-1" type="button">
+        <span class="pendule-nom" id="nom-1">Noirs</span>
+        <span class="pendule-temps" id="temps-1">5:00</span>
+        <span class="pendule-coups" id="coups-1"></span>
+      </button>
+      <div class="echecs-barre">
+        <select id="cadence" aria-label="Cadence">
+          <option value="60,0">1 min</option>
+          <option value="180,2">3 min + 2 s</option>
+          <option value="300,0" selected>5 min</option>
+          <option value="300,3">5 min + 3 s</option>
+          <option value="600,0">10 min</option>
+          <option value="900,10">15 min + 10 s</option>
+          <option value="1800,0">30 min</option>
+        </select>
+        <button class="btn gris" id="btn-echecs-pause" type="button">Pause</button>
+        <button class="btn gris" id="btn-echecs-reset" type="button">Réinitialiser</button>
+      </div>
+      <p class="echecs-etat" id="echecs-etat">Les Noirs appuient sur leur pendule pour lancer celle des Blancs.</p>
+      <button class="pendule pendule-blancs" id="pendule-0" type="button">
+        <span class="pendule-nom" id="nom-0">Blancs</span>
+        <span class="pendule-temps" id="temps-0">5:00</span>
+        <span class="pendule-coups" id="coups-0"></span>
+      </button>
+    </section>
+
+    <section class="carte" id="mode-sablier">
       <div class="anneau-zone">
         <svg class="anneau" viewBox="0 0 200 200" aria-hidden="true">
           <circle class="anneau-fond" cx="100" cy="100" r="88"></circle>
@@ -48,7 +80,7 @@
       <button class="btn secondaire" id="btn-suivant" type="button" hidden>Joueur suivant</button>
     </section>
 
-    <section class="carte">
+    <section class="carte" id="carte-rotation">
       <h2>Rotation des joueurs <span class="doux">(optionnel)</span></h2>
       <div class="champ">
         <label for="joueurs">Joueurs, un par ligne, dans l'ordre de jeu</label>

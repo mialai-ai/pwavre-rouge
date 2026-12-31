@@ -1,7 +1,7 @@
 {
   "name": "Minuteur de tour",
   "short_name": "Minuteur",
-  "description": "Compagnon de jeux : sablier de tour avec rotation des joueurs, son et vibration.",
+  "description": "Compagnon de jeux : sablier de tour avec rotation des joueurs et horloge d'échecs, son et vibration.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
