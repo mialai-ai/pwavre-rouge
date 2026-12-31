@@ -10,6 +10,26 @@ html[data-theme="dark"]{
   --bord:#43272b; --rouge-clair:#4a1618; --succes-fond:#14532d;
   --danger-fond:#5b1a1a; --ombre:0 10px 30px rgba(0,0,0,.45);
 }
+/* Fond noir OLED pur (demande de Miai le 2026-12-31), sauf Double Agent qui
+   garde son fond rouille ag3. Réglable dans le menu trois points. */
+html[data-theme="dark"][data-oled="1"]{
+  --fond:#000000; --carte:#120d0e; --bord:#2e1d1f;
+  --ombre:0 10px 30px rgba(0,0,0,.8);
+}
+.menu-points{position:relative;flex:none}
+.menu-points .panneau{
+  position:absolute;right:0;top:calc(100% + 8px);z-index:30;min-width:230px;
+  background:var(--carte);color:var(--texte);border:1px solid var(--bord);
+  border-radius:14px;box-shadow:var(--ombre);padding:8px;
+}
+.menu-points .panneau[hidden]{display:none}
+.menu-points .panneau button{
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  width:100%;padding:11px 12px;border:none;border-radius:10px;
+  background:transparent;color:inherit;font:inherit;font-weight:600;text-align:left;
+}
+.menu-points .panneau button:active{background:var(--rouge-clair)}
+.menu-points .etat{color:var(--rouge);font-weight:800}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{
