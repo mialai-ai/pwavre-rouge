@@ -5,6 +5,7 @@
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
+  "id": "./",
   "display": "standalone",
   "background_color": "#170d0f",
   "theme_color": "#d92323",

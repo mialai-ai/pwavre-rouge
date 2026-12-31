@@ -40,6 +40,17 @@ test("manifestes valides, icônes présentes", () => {
   }
 });
 
+test("portée du portail réduite, applis installables séparément", () => {
+  const portail = JSON.parse(lire("manifest.webmanifest"));
+  assert.equal(portail.scope, "./index.html");
+  assert.equal(portail.id, "./index.html");
+  for (const appli of catalogue) {
+    const m = JSON.parse(lire(`apps/${appli.slug}/manifest.webmanifest`));
+    assert.equal(m.scope, "./", appli.slug);
+    assert.equal(m.id, "./", appli.slug);
+  }
+});
+
 test("précaches hors-ligne dédupliqués et fichiers présents", () => {
   const workers = ["service-worker.js",
     ...catalogue.map((a) => `apps/${a.slug}/service-worker.js`)];

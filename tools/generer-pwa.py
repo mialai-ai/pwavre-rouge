@@ -55,14 +55,18 @@ APPLIS = [
 PARTAGES = ["../../shared/base.css", "../../shared/base.js"]
 
 
-def manifeste(nom, nom_court, description, icone_prefixe):
+def manifeste(nom, nom_court, description, icone_prefixe, portee="./", identifiant="./"):
+    # Portail : portée réduite à ./index.html, sinon son installation couvre
+    # tout le domaine, applis comprises, et Chrome les croit déjà installées
+    # (signalé par Miai le 2026-12-31, même leçon que Pwavron).
     return {
         "name": nom,
         "short_name": nom_court,
         "description": description,
         "lang": "fr",
         "start_url": "./index.html",
-        "scope": "./",
+        "scope": portee,
+        "id": identifiant,
         "display": "standalone",
         "background_color": "#170d0f",
         "theme_color": "#d92323",
@@ -152,7 +156,7 @@ def ecrire(chemin, contenu):
 ecrire("manifest.webmanifest", json.dumps(
     manifeste("Pwavre Rouge — Jeux et compagnons de jeux", "Pwavre Rouge",
               "Bibliothèque de jeux et de compagnons de jeux, hors connexion, sans serveur ni publicité.",
-              "./assets/"),
+              "./assets/", portee="./index.html", identifiant="./index.html"),
     ensure_ascii=False, indent=2) + "\n")
 ecrire("service-worker.js", service_worker("pwavre-rouge-portail", [
     "./index.html", "./app.js", "./styles.css", "./manifest.webmanifest",
