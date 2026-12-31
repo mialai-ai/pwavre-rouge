@@ -1,10 +1,10 @@
 .joueur-score{
   display:grid;align-items:center;gap:6px 8px;padding:10px 4px;
   border-bottom:1px solid var(--bord);
-  grid-template-columns:2em 1fr 1fr 1fr 1fr 1fr 1fr auto 2em;
+  grid-template-columns:repeat(6,minmax(0,1fr));
   grid-template-areas:
-    "rang nom nom nom nom nom nom total retirer"
-    ". m10 m5 m1 p1 p5 p10 . .";
+    "rang nom nom nom total retirer"
+    "m10 m5 m1 p1 p5 p10";
 }
 .joueur-score .rang{grid-area:rang}
 .joueur-score .nom{grid-area:nom}
@@ -26,11 +26,11 @@
 .joueur-score:last-child{border-bottom:none}
 .joueur-score .rang{font-weight:800;color:var(--rouge);min-width:1.6em;text-align:center}
 .joueur-score .nom{flex:1;font-weight:600;min-width:0;overflow-wrap:anywhere}
-.joueur-score .total{font-size:1.45rem;font-weight:800;min-width:2.4em;text-align:right}
+.joueur-score .total{font-size:1.45rem;font-weight:800;text-align:right;min-width:0}
 .joueur-score .manche{color:var(--texte-doux);font-size:.85rem;margin-left:8px;white-space:nowrap}
 .btn-pas{
   border:2px solid var(--bord);background:var(--carte);color:var(--rouge);
-  border-radius:12px;padding:9px 6px;font-weight:800;min-width:0;
+  border-radius:12px;padding:10px 2px;font-weight:800;min-width:0;white-space:nowrap;
 }
 .btn-pas:active{background:var(--rouge-clair)}
 .btn-retirer{

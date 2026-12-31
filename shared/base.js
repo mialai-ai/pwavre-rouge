@@ -1,5 +1,5 @@
 // Socle commun Pwavre Rouge : thème, installation, service worker, version.
-export const VERSION = "0.2.10";
+export const VERSION = "0.2.11";
 
 const CLE_THEME = "pwavre-rouge-theme";
 const CLE_OLED = "pwavre-rouge-oled";
