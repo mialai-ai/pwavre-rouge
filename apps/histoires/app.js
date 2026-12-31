@@ -161,10 +161,16 @@ function demarrer(texte, reprise = null) {
 }
 
 $("btn-recommencer").addEventListener("click", () => demarrer(texteHistoire));
+$("choix-histoire").addEventListener("change", async (e) => {
+  if (e.target.value === "importee") return;
+  const reponse = await fetch(`./histoires/${e.target.value}`);
+  demarrer(await reponse.text());
+});
 $("btn-importer").addEventListener("click", () => $("fichier-histoire").click());
 $("fichier-histoire").addEventListener("change", async (e) => {
   const fichier = e.target.files[0];
   if (!fichier) return;
+  $("choix-histoire").value = "importee";
   demarrer(await fichier.text());
   e.target.value = "";
 });
@@ -177,7 +183,7 @@ async function init() {
       return;
     }
   } catch { /* sauvegarde illisible : on repart sur la démo */ }
-  const reponse = await fetch("./histoires/demo.mi.md");
+  const reponse = await fetch("./histoires/histoire1.mi.md");
   demarrer(await reponse.text());
 }
 

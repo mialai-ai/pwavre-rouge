@@ -24,6 +24,11 @@
 
   <main class="contenu">
     <div class="histoire-barre">
+      <select id="choix-histoire" aria-label="Choisir une histoire">
+        <option value="histoire1.mi.md" selected>Histoire 1</option>
+        <option value="demo.mi.md">Démo : Le phare de brume</option>
+        <option value="importee" hidden>Histoire importée</option>
+      </select>
       <button class="btn gris" id="btn-recommencer" type="button">Recommencer</button>
       <button class="btn gris" id="btn-importer" type="button">Importer une histoire</button>
       <input type="file" id="fichier-histoire" accept=".md,.txt,text/plain" hidden>

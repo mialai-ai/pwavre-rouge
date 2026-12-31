@@ -34,7 +34,7 @@ APPLIS = [
         "nom": "Histoires",
         "nom_court": "Histoires",
         "description": "Histoires interactives façon messagerie, à choix et embranchements, hors connexion.",
-        "fichiers": ["index.html", "app.js", "logique-histoire.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png", "histoires/demo.mi.md"],
+        "fichiers": ["index.html", "app.js", "logique-histoire.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png", "histoires/demo.mi.md", "histoires/histoire1.mi.md"],
     },
     {
         "slug": "compteur-points",
