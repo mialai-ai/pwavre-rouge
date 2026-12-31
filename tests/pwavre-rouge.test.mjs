@@ -57,6 +57,19 @@ test("précaches hors-ligne dédupliqués et fichiers présents", () => {
   }
 });
 
+test("service workers en réseau d'abord, jamais cache d'abord", () => {
+  const workers = ["service-worker.js",
+    ...catalogue.map((a) => `apps/${a.slug}/service-worker.js`)];
+  for (const chemin of workers) {
+    const code = lire(chemin);
+    assert.ok(code.includes("reseauDabord"), `${chemin} : réseau d'abord absent`);
+    assert.ok(code.includes('cache: "no-cache"'),
+      `${chemin} : revalidation forcée absente`);
+    assert.ok(!code.includes("enCache || reseau"),
+      `${chemin} : encore du cache d'abord`);
+  }
+});
+
 test("version cohérente entre package.json et le socle commun", () => {
   assert.ok(lire("shared/base.js").includes(`VERSION = "${paquet.version}"`));
 });

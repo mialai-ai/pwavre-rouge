@@ -1,5 +1,5 @@
 // Socle commun Pwavre Rouge : thème, installation, service worker, version.
-export const VERSION = "0.2.4";
+export const VERSION = "0.2.5";
 
 const CLE_THEME = "pwavre-rouge-theme";
 
@@ -47,8 +47,27 @@ export function brancherInstallation() {
 
 export function enregistrerServiceWorker(chemin = "./service-worker.js") {
   if (!("serviceWorker" in navigator)) return;
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register(chemin).catch(() => {});
+  // Mise à jour vérifiée à l'ouverture et au retour au premier plan ; quand un
+  // nouveau service worker prend le contrôle, on recharge une seule fois pour
+  // ne pas mélanger ancienne page et nouveau code. Pas de rechargement à la
+  // première installation (aucun contrôleur précédent).
+  const avaitControleur = Boolean(navigator.serviceWorker.controller);
+  let recharge = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!avaitControleur || recharge) return;
+    recharge = true;
+    window.location.reload();
+  });
+  window.addEventListener("load", async () => {
+    try {
+      const enregistrement = await navigator.serviceWorker.register(chemin);
+      enregistrement.update().catch(() => {});
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") {
+          enregistrement.update().catch(() => {});
+        }
+      });
+    } catch { /* hors connexion ou navigateur sans service worker */ }
   });
 }
 
