@@ -14,7 +14,7 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.2.1` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+Version `0.2.2` : portail catalogue cherchable (filtres Jeux / Compagnons) et
 cinq applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
@@ -29,7 +29,7 @@ cinq applications installables, chacune hors connexion :
   photographies, Renseignements danois, Info anonyme) et dossiers secrets
   changeant la condition de victoire (Rancune, Adoration, Bouc émissaire,
   Agent dormant), débat puis vote secret d'emprisonnement. Secrets lus en
-  maintenant l'empreinte, identité visuelle « retro spy » d'origine.
+  maintenant l'empreinte, identité visuelle « retro spy pop » aux couleurs vives.
 - **Compteur de points** (compagnon) : scores pour n'importe quel jeu,
   joueurs ajoutables, manches archivées, classement en direct et objectif
   de points optionnel.
