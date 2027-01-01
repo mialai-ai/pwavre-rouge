@@ -124,6 +124,32 @@ Compact atteint.`;
   assert.equal(trois.evenements.at(-1).type, "fin");
 });
 
+test("reprise sur un choix en cours : position du bloc", () => {
+  const texte = `!
+Début
+!!porte
+Ouvrir
+Écouter
+!!
+:if:porte:1:ouvert
+Tu écoutes.
+:fin
+.ouvert
+Tu ouvres.`;
+  const histoire = analyserHistoire(texte);
+  const etat = nouvelEtatHistoire();
+  avancer(histoire, etat); // message
+  const choix = avancer(histoire, etat);
+  assert.equal(choix.type, "choix");
+  assert.equal(texte.split("\n")[choix.debut], "!!porte");
+  // Reprise : repartir juste avant le bloc redonne le même choix,
+  // pas un choix fantôme fait des lignes suivantes.
+  const reprise = { ...etat, i: choix.debut - 1, enAttenteChoix: null };
+  const rechoix = avancer(histoire, reprise);
+  assert.equal(rechoix.type, "choix");
+  assert.deepEqual(rechoix.options, ["Ouvrir", "Écouter"]);
+});
+
 test("markdown sûr : HTML échappé, gras et italique gardés", () => {
   assert.equal(markdownSur("<script>alert(1)</script> **gras** *ital*"),
     "&lt;script&gt;alert(1)&lt;/script&gt; <strong>gras</strong> <em>ital</em>");

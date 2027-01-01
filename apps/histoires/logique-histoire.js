@@ -99,6 +99,7 @@ export function avancer(histoire, etat) {
     if (!ligne || ligne.startsWith("//")) continue;
 
     if (ligne.startsWith("!!")) {
+      const debutChoix = etat.i;
       const id = ligne.slice(2).trim().toLowerCase() || `choix-${etat.i}`;
       const options = [];
       while (etat.i + 1 < histoire.lignes.length) {
@@ -109,7 +110,8 @@ export function avancer(histoire, etat) {
       }
       if (options.length === 0) continue;
       etat.enAttenteChoix = id;
-      return { type: "choix", id, options };
+      etat.debutChoix = debutChoix;
+      return { type: "choix", id, options, debut: debutChoix };
     }
 
     if (ligne.startsWith("::")) {

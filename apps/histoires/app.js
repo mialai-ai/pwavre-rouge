@@ -144,8 +144,23 @@ function demarrer(texte, reprise = null) {
     etat = { ...nouvelEtatHistoire(), ...reprise.etat };
     $("chat").innerHTML = reprise.html || "";
     if (etat.fini) return;
-    // Reprendre juste avant le choix en cours, s'il y en avait un.
-    if (reprise.choixEnCours) etat.i = Math.max(-1, etat.i - 1);
+    // Reprendre juste avant le bloc du choix en cours, s'il y en avait un.
+    // L'ancien code reculait d'une seule ligne : la reprise retombait sur
+    // le !! fermant, relu comme un nouveau choix dont les options étaient
+    // les lignes suivantes, directives comprises (signalé par Miai le
+    // 2027-01-01, capture à l'appui). On retrouve donc la ligne !!<id>
+    // qui ouvre le bloc, ce qui répare aussi les anciennes sauvegardes.
+    if (reprise.choixEnCours) {
+      const ouverture = `!!${reprise.choixEnCours.id}`;
+      let debut = typeof etat.debutChoix === "number" ? etat.debutChoix : -1;
+      if (debut < 0 || histoire.lignes[debut]?.trim().toLowerCase() !== ouverture) {
+        debut = -1;
+        for (let i = Math.min(etat.i, histoire.lignes.length - 1); i >= 0; i--) {
+          if (histoire.lignes[i].trim().toLowerCase() === ouverture) { debut = i; break; }
+        }
+      }
+      if (debut >= 0) etat.i = debut - 1;
+    }
     suite();
   } else {
     etat = nouvelEtatHistoire();
