@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mialai-ai.github.io/pwavre-rouge/sitemap.xml

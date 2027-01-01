@@ -90,7 +90,11 @@ test("aucune ressource externe dans le code des applications", () => {
   for (const dossier of dossiers) {
     for (const fichier of readdirSync(join(racine, dossier))) {
       if (!/\.(html|js|css)$/.test(fichier)) continue;
-      const code = lire(join(dossier, fichier));
+      const code = lire(join(dossier, fichier))
+        // Métadonnées SEO seulement (canonical, Open Graph, JSON-LD) :
+        // adresses du site lui-même et contexte schema.org, jamais chargées.
+        .replaceAll("https://mialai-ai.github.io/pwavre-rouge", "")
+        .replaceAll("https://schema.org", "");
       assert.ok(!/https?:\/\//.test(code),
         `${dossier}/${fichier} référence une ressource externe`);
       assert.ok(!/goatcounter|analytics/i.test(code),

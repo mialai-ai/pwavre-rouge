@@ -1,8 +1,19 @@
-# Pwavre Rouge
+# Pwavre Rouge — jeux de soirée et compagnons de jeux gratuits
 
-Pwavre Rouge est une bibliothèque de **jeux** et de **compagnons de jeux** en
-applications web progressives (PWA) open source, pensées pour fonctionner sans
-serveur, hors connexion, sur PC et sur téléphone.
+Pwavre Rouge est une bibliothèque de **jeux de société numériques** et de
+**compagnons de jeux** gratuits, en applications web progressives (PWA) open
+source : sans serveur, sans compte, sans publicité, hors connexion, sur PC et
+sur téléphone. Jeu d'imposteur, jeu d'espionnage, histoires interactives à
+choix, compteur de points, dés en ligne, horloge d'échecs et minuteur de tour.
+
+**Jouer maintenant : https://mialai-ai.github.io/pwavre-rouge/**
+
+- [Mots Infiltrés](https://mialai-ai.github.io/pwavre-rouge/apps/mots-infiltres/) — jeu de déduction et d'imposteur, un seul téléphone
+- [Double Agent](https://mialai-ai.github.io/pwavre-rouge/apps/double-agent/) — espionnage et bluff, 5 à 9 joueurs
+- [Histoires](https://mialai-ai.github.io/pwavre-rouge/apps/histoires/) — histoires interactives à choix façon messagerie
+- [Compteur de points](https://mialai-ai.github.io/pwavre-rouge/apps/compteur-points/) — scores et classement de vos parties
+- [Dés et tirage](https://mialai-ai.github.io/pwavre-rouge/apps/des-tirage/) — dés d4 à d100, pile ou face, tirage au sort
+- [Minuteur de tour](https://mialai-ai.github.io/pwavre-rouge/apps/minuteur-tour/) — horloge d'échecs et sablier de tour
 
 > **Attention : Code généré par IA**
 
@@ -14,7 +25,7 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.5.1` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+Version `0.6.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
 six applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai

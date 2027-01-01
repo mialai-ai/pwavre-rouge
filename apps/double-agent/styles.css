@@ -203,3 +203,9 @@ body{display:flex;flex-direction:column}
    est long : ils restent collés en bas de leur zone. */
 #ecran-secret .empreinte{position:sticky;bottom:52px;z-index:2}
 #ecran-secret #btn-secret-suivant{position:sticky;bottom:0;z-index:2}
+/* Présentation dans le dossier règles : lignes de papier ag3, pas de carte. */
+.regles .seo{margin-top:10px;color:var(--spy-black);font-family:inherit}
+.regles .seo h2,.regles .seo h3{background:var(--spy-paper);border:3px solid var(--spy-black);box-shadow:3px 3px 0 var(--spy-black);padding:6px 12px;text-transform:uppercase}
+.regles .seo p,.regles .seo li{background:var(--spy-paper);border:3px solid var(--spy-black);box-shadow:3px 3px 0 var(--spy-black);padding:6px 12px;margin:8px 0;text-align:left}
+.regles .seo ul{list-style:none;padding:0}
+.regles .seo a{color:var(--spy-red-dark)}

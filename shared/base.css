@@ -102,3 +102,8 @@ html[data-theme="dark"] .message.defaite{color:#fca5a5}
 }
 .btn-rond:active{background:var(--rouge-clair)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Contenu descriptif pré-rendu (référencement) : discret, sous l'outil. */
+.seo{margin-top:28px;color:var(--texte-doux);line-height:1.55;font-size:.95rem}
+.seo h2{color:var(--texte);font-size:1.15rem}
+.seo h3{color:var(--texte);font-size:1rem;margin-top:18px}
+.seo a{color:var(--rouge);font-weight:700}
