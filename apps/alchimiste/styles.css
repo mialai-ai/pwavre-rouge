@@ -30,3 +30,6 @@
 
 #panneau-inconnues{margin-top:12px}
 #liste-inconnues{width:100%;box-sizing:border-box;padding:10px;border:2px solid var(--bord);border-radius:12px;background:var(--carte);color:var(--texte);font:inherit}
+
+.element.terminale{border-color:#d4a017;background:linear-gradient(160deg,#fff3c4,#f7d774);color:#5a4300}
+.element.terminale.choisi{border-color:var(--rouge)}

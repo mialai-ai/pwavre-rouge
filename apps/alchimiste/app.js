@@ -37,8 +37,11 @@ function afficher() {
     .map((id) => pack.elements.get(id)).filter(Boolean)
     .filter((e) => !requete || e.nom.toLowerCase().includes(requete));
   if (triAlphabetique) liste.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+  // Élément au bout d'une chaîne : ingrédient d'aucune recette du pack,
+  // il ne peut plus rien produire pour l'instant, il est doré.
+  const ingredients = new Set(Object.keys(pack.combinaisons).flatMap((cle) => cle.split("+")));
   $("elements").innerHTML = liste.map((e) =>
-    `<button type="button" class="element ${choix.includes(e.id) ? "choisi" : ""}" data-element="${e.id}">${visuel(e)}<span>${echapperHtml(e.nom)}</span></button>`).join("");
+    `<button type="button" class="element ${choix.includes(e.id) ? "choisi" : ""} ${ingredients.has(e.id) ? "" : "terminale"}" data-element="${e.id}">${visuel(e)}<span>${echapperHtml(e.nom)}</span></button>`).join("");
   document.querySelectorAll("[data-element]").forEach((b) =>
     b.addEventListener("click", () => toucher(b.dataset.element)));
   const p = progression(pack, decouverts);

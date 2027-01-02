@@ -177,14 +177,14 @@ train | Train | 🚂 | metal + vapeur
 avion | Avion | ✈️ | metal + air
 helicoptere | Hélicoptère | 🚁 | avion + vent
 fusee | Fusée | 🚀 | avion + feu
-electricite | Électricité | ⚡ | foudre + metal ; eau + foudre ; energie + vapeur ; energie + foudre ; energie + mer
+electricite | Électricité | ⚡ | foudre + metal ; eau + foudre ; energie + vapeur ; energie + foudre ; energie + mer ; energie + moteur
 ampoule | Ampoule | 💡 | verre + electricite
 pile | Pile | 🔋 | electricite + metal
 silicium | Silicium | 💠 | sable + electricite
 puce | Puce | 💾 | silicium + metal
 ordinateur | Ordinateur | 💻 | puce + electricite
 internet | Internet | 🌐 | ordinateur + ordinateur
-robot | Robot | 🤖 | ordinateur + metal ; metal + vie
+robot | Robot | 🤖 | ordinateur + metal ; metal + vie ; moteur + vie
 telephone | Téléphone | 📱 | ordinateur + air
 smartphone | Smartphone | 📱 | telephone + internet
 ecran | Écran | 🖥️ | verre + lumiere
@@ -418,7 +418,7 @@ etoile-de-mer | Étoile de mer | ⭐ | eau + etoile
 etoile-filante | Étoile filante | 🌠 | air + etoile
 matin | Matin | 🌄 | feu + jour ; terre + jour ; air + jour
 geyser | Geyser | ⛲ | eau + pression ; pierre + vapeur
-explosion | Explosion | 💥 | feu + pression ; energie + energie ; atome + pression
+explosion | Explosion | 💥 | feu + pression ; energie + energie ; atome + pression ; energie + pression
 roche | Roche | 🪨 | terre + pression ; boue + lave ; pierre + volcan ; cendre + pierre
 bourrasque | Bourrasque | 💨 | air + pression ; air + ouragan ; air + tonnerre
 prisme | Prisme | 🔺 | feu + cristal
@@ -493,8 +493,14 @@ echouage | Échouage | 🐋 | baleine + montagne ; baleine + explosion
 plongee | Plongée | 🤿 | baleine + pression
 evolution | Évolution | 🧬 | pression + vie
 alliage | Alliage | ⚙️ | atome + metal
-antre | Antre | 🕳️ | dragon + terre
+antre | Antre | 🕳️ | dragon + terre ; dragon + montagne
 sortilege | Sortilège | ✨ | dragon + energie
 anguille | Anguille | 🐟 | energie + poisson
 faille | Faille | 🕳️ | seisme + terre ; pierre + seisme
 cratere | Cratère | 🕳️ | explosion + terre
+radioactivite | Radioactivité | ☢️ | atome + energie
+reacteur | Réacteur | ⚛️ | atome + moteur
+dragon-mecanique | Dragon mécanique | 🐉 | dragon + moteur
+bombe | Bombe | 💣 | explosion + metal
+combustion | Combustion | 🔥 | explosion + moteur
+locomotive | Locomotive | 🚂 | moteur + vapeur

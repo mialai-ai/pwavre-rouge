@@ -4,7 +4,7 @@
 // jour ne se voyait qu'au chargement suivant. Le réseau est forcé en
 // revalidation (no-cache) pour ne pas être servi par le cache HTTP, avec un
 // délai maximal pour ne pas attendre indéfiniment hors connexion.
-const CACHE = "pwavre-rouge-sudoku-0.12.0";
+const CACHE = "pwavre-rouge-sudoku-0.12.1";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",

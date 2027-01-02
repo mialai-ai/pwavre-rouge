@@ -2506,6 +2506,36 @@
       "id": "cratere",
       "nom": "Cratère",
       "emoji": "🕳️"
+    },
+    {
+      "id": "radioactivite",
+      "nom": "Radioactivité",
+      "emoji": "☢️"
+    },
+    {
+      "id": "reacteur",
+      "nom": "Réacteur",
+      "emoji": "⚛️"
+    },
+    {
+      "id": "dragon-mecanique",
+      "nom": "Dragon mécanique",
+      "emoji": "🐉"
+    },
+    {
+      "id": "bombe",
+      "nom": "Bombe",
+      "emoji": "💣"
+    },
+    {
+      "id": "combustion",
+      "nom": "Combustion",
+      "emoji": "🔥"
+    },
+    {
+      "id": "locomotive",
+      "nom": "Locomotive",
+      "emoji": "🚂"
     }
   ],
   "combinaisons": {
@@ -2759,6 +2789,7 @@
     "energie+vapeur": "electricite",
     "energie+foudre": "electricite",
     "energie+mer": "electricite",
+    "energie+moteur": "electricite",
     "electricite+verre": "ampoule",
     "electricite+metal": "pile",
     "electricite+sable": "silicium",
@@ -2767,6 +2798,7 @@
     "ordinateur+ordinateur": "internet",
     "metal+ordinateur": "robot",
     "metal+vie": "robot",
+    "moteur+vie": "robot",
     "air+ordinateur": "telephone",
     "internet+telephone": "smartphone",
     "lumiere+verre": "ecran",
@@ -3048,6 +3080,7 @@
     "feu+pression": "explosion",
     "energie+energie": "explosion",
     "atome+pression": "explosion",
+    "energie+pression": "explosion",
     "pression+terre": "roche",
     "boue+lave": "roche",
     "pierre+volcan": "roche",
@@ -3180,10 +3213,17 @@
     "pression+vie": "evolution",
     "atome+metal": "alliage",
     "dragon+terre": "antre",
+    "dragon+montagne": "antre",
     "dragon+energie": "sortilege",
     "energie+poisson": "anguille",
     "seisme+terre": "faille",
     "pierre+seisme": "faille",
-    "explosion+terre": "cratere"
+    "explosion+terre": "cratere",
+    "atome+energie": "radioactivite",
+    "atome+moteur": "reacteur",
+    "dragon+moteur": "dragon-mecanique",
+    "explosion+metal": "bombe",
+    "explosion+moteur": "combustion",
+    "moteur+vapeur": "locomotive"
   }
 }
