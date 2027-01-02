@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Collecte Alchimiste — tableau de bord</title>
+<style>
+:root{color-scheme:light dark}
+body{font-family:system-ui,sans-serif;margin:0;padding:16px;max-width:720px;margin-inline:auto}
+h1{font-size:1.3rem}
+.ligne{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+input{flex:1;min-width:200px;padding:10px;border-radius:10px;border:1px solid #888;background:transparent;color:inherit}
+button{padding:10px 14px;border-radius:10px;border:1px solid #888;background:transparent;color:inherit;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #8885}
+.compteur{text-align:right;font-variant-numeric:tabular-nums}
+#etat{opacity:.8}
+</style>
+</head>
+<body>
+<h1>Combinaisons inconnues essayées</h1>
+<p id="etat">Entre le secret de lecture, puis « Lire ». Il reste sur cet appareil seulement.</p>
+<div class="ligne">
+  <input id="secret" type="password" placeholder="Secret de lecture" autocomplete="off">
+  <button id="lire" type="button">Lire</button>
+  <button id="copier" type="button" disabled>Copier la liste</button>
+</div>
+<table>
+  <thead><tr><th>Combinaison</th><th>Pack</th><th class="compteur">Essais</th></tr></thead>
+  <tbody id="corps"></tbody>
+</table>
+<script>
+const POINT = "https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/";
+const champ = document.getElementById("secret");
+const etat = document.getElementById("etat");
+const corps = document.getElementById("corps");
+const copier = document.getElementById("copier");
+let lignes = [];
+champ.value = localStorage.getItem("pwavre-collecte-secret") || "";
+async function lire() {
+  etat.textContent = "Lecture…";
+  try {
+    const reponse = await fetch(POINT, { headers: { Authorization: "Bearer " + champ.value.trim() } });
+    if (!reponse.ok) throw new Error(reponse.status === 401 ? "Secret refusé." : "Erreur " + reponse.status);
+    lignes = await reponse.json();
+    localStorage.setItem("pwavre-collecte-secret", champ.value.trim());
+    corps.replaceChildren(...lignes.map((l) => {
+      const tr = document.createElement("tr");
+      for (const texte of [l.a + " + " + l.b, l.pack, String(l.compteur)]) {
+        const td = document.createElement("td");
+        td.textContent = texte;
+        tr.append(td);
+      }
+      tr.lastChild.className = "compteur";
+      return tr;
+    }));
+    copier.disabled = lignes.length === 0;
+    etat.textContent = lignes.length + " combinaison(s), triées par nombre d'essais.";
+  } catch (e) {
+    etat.textContent = e.message;
+  }
+}
+document.getElementById("lire").addEventListener("click", lire);
+copier.addEventListener("click", async () => {
+  await navigator.clipboard.writeText(lignes.map((l) => l.a + " + " + l.b + " (" + l.compteur + ")").join("\n"));
+  etat.textContent = "Liste copiée.";
+});
+if (champ.value) lire();
+</script>
+</body>
+</html>

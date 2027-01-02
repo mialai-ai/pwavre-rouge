@@ -48,7 +48,7 @@ APPLIS = [
         "nom": "Alchimiste",
         "nom_court": "Alchimiste",
         "description": "Jeu d'alchimie : combiner les éléments pour en découvrir de nouveaux, packs importables, hors connexion.",
-        "fichiers": ["index.html", "app.js", "logique-alchimiste.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
+        "fichiers": ["index.html", "collecte.html", "app.js", "logique-alchimiste.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
     {
         "slug": "serpent",
