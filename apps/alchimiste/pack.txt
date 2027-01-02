@@ -488,7 +488,7 @@ golem | Golem | 🗿 | pierre + vie
 compost | Compost | ♻️ | bacterie + terre ; bacterie + boue ; bacterie + sol
 hibernation | Hibernation | 😴 | bacterie + glace
 epidemie | Épidémie | 🤒 | bacterie + ile ; bacterie + baleine
-lichen | Lichen | 🌿 | bacterie + montagne
+lichen | Lichen | 🌿 | bacterie + montagne ; bacterie + pierre
 echouage | Échouage | 🐋 | baleine + montagne ; baleine + explosion
 plongee | Plongée | 🤿 | baleine + pression
 evolution | Évolution | 🧬 | pression + vie
