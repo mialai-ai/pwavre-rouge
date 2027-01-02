@@ -21,7 +21,7 @@ tempete | Tempête | ⛈️ | vent + pluie ; vent + vent ; vapeur + vent ; air +
 foudre | Foudre | 🌩️ | nuage + energie ; feu + nuage ; feu + tempete ; energie + tempete ; air + energie
 soleil | Soleil | ☀️ | feu + energie ; feu + feu
 ciel | Ciel | 🌌 | air + nuage
-arc-en-ciel | Arc-en-ciel | 🌈 | pluie + soleil ; feu + pluie ; eau + soleil ; energie + pluie
+arc-en-ciel | Arc-en-ciel | 🌈 | pluie + soleil ; feu + pluie ; eau + soleil ; energie + pluie ; soleil + vapeur
 lune | Lune | 🌙 | pierre + ciel
 etoile | Étoile | ⭐ | ciel + energie
 nuit | Nuit | 🌃 | ciel + lune ; terre + lune
@@ -35,23 +35,23 @@ lumiere | Lumière | 💡 | soleil + verre ; energie + soleil
 ombre | Ombre | 🌑 | lumiere + terre ; terre + nuit
 montagne | Montagne | ⛰️ | pierre + pierre
 volcan | Volcan | 🌋 | montagne + lave ; lave + pierre ; energie + lave ; lave + lave ; feu + lave ; feu + montagne
-cendre | Cendre | 🌫️ | lave + air ; energie + poussiere
+cendre | Cendre | 🌫️ | lave + air ; energie + poussiere ; lave + vent
 lac | Lac | 🏞️ | pluie + montagne
 mer | Mer | 🌊 | eau + pluie
 ocean | Océan | 🌊 | mer + mer ; eau + mer
 vague | Vague | 🌊 | mer + vent ; eau + vent ; mer + nuage
-plage | Plage | 🏖️ | sable + mer
+plage | Plage | 🏖️ | sable + mer ; ocean + sable
 ile | Île | 🏝️ | terre + mer ; mer + pierre
 riviere | Rivière | 🏞️ | lac + montagne
 cascade | Cascade | 💦 | riviere + montagne
 source | Source | 💧 | montagne + eau
 sol | Sol | 🟫 | terre + terre ; boue + terre ; cendre + terre
-desert | Désert | 🏜️ | sable + sable ; terre + sable ; terre + soleil ; poussiere + soleil
+desert | Désert | 🏜️ | sable + sable ; terre + sable ; terre + soleil ; poussiere + soleil ; sol + soleil
 oasis | Oasis | 🌴 | desert + eau
 glacier | Glacier | 🧊 | montagne + glace ; glace + glace
 avalanche | Avalanche | 🏔️ | neige + montagne ; neige + neige ; energie + glacier
-marais | Marais | 🐸 | boue + eau ; boue + vapeur
-argile | Argile | 🧱 | boue + sable ; boue + vent
+marais | Marais | 🐸 | boue + eau ; boue + vapeur ; boue + pluie ; boue + boue
+argile | Argile | 🧱 | boue + sable ; boue + vent ; boue + soleil
 graine | Graine | 🌱 | pluie + terre
 plante | Plante | 🌿 | graine + eau ; graine + pluie
 herbe | Herbe | 🌱 | plante + terre
@@ -110,7 +110,7 @@ lezard | Lézard | 🦎 | animal + soleil
 crocodile | Crocodile | 🐊 | lezard + riviere
 oiseau | Oiseau | 🐦 | animal + air ; air + vie ; vent + vie
 oeuf | Œuf | 🥚 | oiseau + herbe
-poule | Poule | 🐔 | oiseau + champ
+poule | Poule | 🐔 | oiseau + champ ; oiseau + terre
 canard | Canard | 🦆 | oiseau + lac
 cygne | Cygne | 🦢 | canard + neige
 aigle | Aigle | 🦅 | oiseau + montagne
@@ -143,8 +143,8 @@ coeur | Cœur | ❤️ | humain + feu
 sang | Sang | 🩸 | coeur + eau
 peau | Peau | 🧴 | humain + soleil
 oeil | Œil | 👁️ | humain + lumiere
-idee | Idée | 💡 | cerveau + lumiere
-reve | Rêve | 💭 | humain + nuit ; eau + nuit
+idee | Idée | 💡 | cerveau + lumiere ; cerveau + energie
+reve | Rêve | 💭 | humain + nuit ; eau + nuit ; idee + nuage
 sommeil | Sommeil | 😴 | humain + ombre ; air + nuit
 amour | Amour | 💖 | coeur + coeur
 musique | Musique | 🎵 | humain + vent
@@ -178,13 +178,13 @@ avion | Avion | ✈️ | metal + air
 helicoptere | Hélicoptère | 🚁 | avion + vent
 fusee | Fusée | 🚀 | avion + feu
 electricite | Électricité | ⚡ | foudre + metal ; eau + foudre ; energie + vapeur ; energie + foudre ; energie + mer ; energie + moteur
-ampoule | Ampoule | 💡 | verre + electricite
+ampoule | Ampoule | 💡 | verre + electricite ; electricite + idee
 pile | Pile | 🔋 | electricite + metal
 silicium | Silicium | 💠 | sable + electricite
 puce | Puce | 💾 | silicium + metal
 ordinateur | Ordinateur | 💻 | puce + electricite
 internet | Internet | 🌐 | ordinateur + ordinateur
-robot | Robot | 🤖 | ordinateur + metal ; metal + vie ; moteur + vie
+robot | Robot | 🤖 | ordinateur + metal ; metal + vie ; moteur + vie ; cerveau + metal
 telephone | Téléphone | 📱 | ordinateur + air
 smartphone | Smartphone | 📱 | telephone + internet
 ecran | Écran | 🖥️ | verre + lumiere
@@ -247,11 +247,11 @@ dinosaure | Dinosaure | 🦕 | animal + temps ; lezard + temps
 eclipse | Éclipse | 🌑 | lune + soleil
 magie | Magie | ✨ | energie + etoile
 dragon | Dragon | 🐉 | animal + feu ; vie + volcan ; animal + lave
-licorne | Licorne | 🦄 | cheval + arc-en-ciel
+licorne | Licorne | 🦄 | cheval + arc-en-ciel ; cheval + idee
 fee | Fée | 🧚 | humain + magie
 loup-garou | Loup-garou | 🐺 | humain + loup
 centaure | Centaure | 🐎 | humain + cheval
-phenix | Phénix | 🔥 | oiseau + feu ; dragon + feu
+phenix | Phénix | 🔥 | oiseau + feu ; dragon + feu ; cendre + vie ; animal + cendre
 aile | Aile | 🪽 | oiseau + air
 ange | Ange | 😇 | humain + ciel
 enfer | Enfer | 🔥 | feu + ombre
@@ -300,13 +300,13 @@ laine | Laine | 🧶 | mouton + outil
 charbon | Charbon | ⚫ | bois + feu
 fer | Fer | ⛓️ | metal + charbon
 acier | Acier | 🔩 | fer + charbon ; metal + pression
-diamant | Diamant | 💎 | charbon + pression
+diamant | Diamant | 💎 | charbon + pression ; pression + pression
 roue | Roue | 🛞 | bois + pierre
 charrette | Charrette | 🛒 | roue + bois
 bateau | Bateau | ⛵ | bois + mer
 navire | Navire | 🚢 | bateau + voile
 rame | Rame | 🚣 | bois + riviere
-voiture | Voiture | 🚗 | metal + roue
+voiture | Voiture | 🚗 | metal + roue ; metal + moteur
 velo | Vélo | 🚲 | roue + roue
 moto | Moto | 🏍️ | velo + moteur
 television | Télévision | 📺 | ecran + electricite
@@ -354,7 +354,7 @@ fantome | Fantôme | 👻 | esprit + nuit
 vampire | Vampire | 🧛 | fantome + sang
 sirene | Sirène | 🧜‍♀️ | humain + poisson
 griffon | Griffon | 🦅 | oiseau + lion
-pegase | Pégase | 🐴 | cheval + aile
+pegase | Pégase | 🐴 | cheval + aile ; cheval + oiseau ; cheval + nuage
 demon | Démon | 😈 | humain + enfer
 porte | Porte | 🚪 | bois + maison
 raisin | Raisin | 🍇 | fruit + vigne
@@ -378,21 +378,21 @@ experience | Expérience | 🧪 | science + eau
 laboratoire | Laboratoire | 🧪 | maison + science
 vin | Vin | 🍷 | raisin + temps
 cannelle | Cannelle | 🪵 | ecorce + sucre
-bonhomme-de-neige | Bonhomme de neige | ⛄ | glace + neige
+bonhomme-de-neige | Bonhomme de neige | ⛄ | glace + neige ; idee + neige
 brume | Brume | 🌫️ | glace + vapeur ; neige + vapeur ; brouillard + brouillard ; feu + brouillard
 gadoue | Gadoue | 🟤 | boue + neige ; boue + glace
 fonte | Fonte | 💧 | feu + glace ; feu + neige ; energie + glace
 colline | Colline | 🌄 | sol + sol ; sol + terre ; montagne + terre
 flamme | Flamme | 🔥 | feu + vent
-averse | Averse | 🌦️ | boue + ciel ; ciel + eau ; eau + nuage
+averse | Averse | 🌦️ | boue + ciel ; ciel + eau ; eau + nuage ; pluie + pluie
 ciel-gris | Ciel gris | ☁️ | ciel + nuage
 pergelisol | Pergélisol | 🧊 | glace + terre
 blizzard | Blizzard | 🌨️ | neige + vent ; glace + vent ; air + neige
 neige-fondue | Neige fondue | 💧 | eau + neige ; blizzard + eau
-brume-marine | Brume marine | 🌫️ | mer + vapeur
+brume-marine | Brume marine | 🌫️ | mer + vapeur ; air + mer
 horizon | Horizon | 🌅 | ciel + mer ; ciel + colline ; ciel + sol
 continent | Continent | 🗺️ | ile + terre
-flaque | Flaque | 💧 | eau + sol
+flaque | Flaque | 💧 | eau + sol ; pluie + sol
 sol-enneige | Sol enneigé | ❄️ | neige + sol ; terre + neige
 chute-de-neige | Chute de neige | 🌨️ | neige + nuage ; ciel + neige
 patinoire | Patinoire | ⛸️ | glace + sol
@@ -401,12 +401,12 @@ vase | Vase | 🟤 | eau + sable ; eau + poussiere
 aquarium | Aquarium | 🐠 | eau + verre
 verre-fondu | Verre fondu | 🫠 | feu + verre
 terrarium | Terrarium | 🌱 | terre + verre
-rouille | Rouille | 🟠 | eau + metal
+rouille | Rouille | 🟠 | eau + metal ; gadoue + metal
 forge | Forge | ⚒️ | feu + metal
 rosee | Rosée | 💧 | eau + brouillard
 flocon | Flocon | ❄️ | air + cristal
 inondation | Inondation | 🌊 | eau + tempete
-erosion | Érosion | 🏜️ | terre + tempete ; pierre + tempete
+erosion | Érosion | 🏜️ | terre + tempete ; pierre + tempete ; pierre + vent
 ouragan | Ouragan | 🌀 | air + tempete ; tempete + tempete ; tempete + vent
 plasma | Plasma | 🔆 | feu + foudre
 fulgurite | Fulgurite | ⚡ | terre + foudre
@@ -417,16 +417,16 @@ clair-de-lune | Clair de lune | 🌙 | air + lune
 etoile-de-mer | Étoile de mer | ⭐ | eau + etoile
 etoile-filante | Étoile filante | 🌠 | air + etoile
 matin | Matin | 🌄 | feu + jour ; terre + jour ; air + jour
-geyser | Geyser | ⛲ | eau + pression ; pierre + vapeur
+geyser | Geyser | ⛲ | eau + pression ; pierre + vapeur ; lave + vapeur
 explosion | Explosion | 💥 | feu + pression ; energie + energie ; atome + pression ; energie + pression
-roche | Roche | 🪨 | terre + pression ; boue + lave ; pierre + volcan ; cendre + pierre
+roche | Roche | 🪨 | terre + pression ; boue + lave ; pierre + volcan ; cendre + pierre ; lave + sol
 bourrasque | Bourrasque | 💨 | air + pression ; air + ouragan ; air + tonnerre
 prisme | Prisme | 🔺 | feu + cristal
 mine | Mine | ⛏️ | terre + cristal ; montagne + outil ; metal + montagne
 courant | Courant | 🌊 | eau + energie
 banquise | Banquise | 🧊 | glacier + glacier
 canicule | Canicule | 🥵 | ete + ete ; energie + ete
-massif | Massif | ⛰️ | colline + colline ; montagne + montagne ; montagne + pierre
+massif | Massif | ⛰️ | colline + colline ; montagne + montagne ; montagne + pierre ; colline + montagne
 nuit-ete | Nuit d'été | 🌌 | ete + etoile
 atmosphere | Atmosphère | 🌍 | air + ciel
 seisme | Séisme | 🌍 | colline + energie ; energie + sol
@@ -452,7 +452,7 @@ programme | Programme | 💾 | ordinateur + langage
 algorithme | Algorithme | 🧭 | programme + maths
 apprentissage | Apprentissage | 🎓 | cerveau + livre
 reseau-neuronal | Réseau neuronal | 🕸️ | algorithme + cerveau
-ia | IA | 🤖 | reseau-neuronal + donnees
+ia | IA | 🤖 | reseau-neuronal + donnees ; cerveau + moteur ; cerveau + robot
 maladie | Maladie | 🤒 | vie + ombre ; lave + vie ; animal + bacterie ; bacterie + lave ; feu + vie ; bacterie + feu ; air + bacterie ; bacterie + vapeur ; bacterie + pluie ; bacterie + poussiere ; bacterie + vent ; bacterie + poisson
 virus | Virus | 🦠 | programme + maladie
 supercalculateur | Supercalculateur | 🖥️ | ordinateur + energie
@@ -465,42 +465,122 @@ tour-activee | Tour activée | 🔴 | tour + virus
 xana | Xana | 👁️ | ia + virus ; supercalculateur + lyoko
 colonie | Colonie | 🦠 | bacterie + vie ; bacterie + bacterie
 humidite | Humidité | 💧 | atmosphere + eau ; eau + matin
-plancton | Plancton | 🦠 | bacterie + mer ; bacterie + eau
+plancton | Plancton | 🦠 | bacterie + mer ; bacterie + eau ; ocean + vie
 mutation | Mutation | 🧬 | bacterie + energie ; bacterie + soleil ; explosion + vie ; atome + bacterie
-brise | Brise | 🌬️ | air + matin ; atmosphere + colline ; atmosphere + matin
-froid | Froid | 🥶 | air + banquise ; atmosphere + banquise ; atmosphere + blizzard ; atmosphere + glace ; atmosphere + glacier ; atmosphere + neige
+brise | Brise | 🌬️ | air + matin ; atmosphere + colline ; atmosphere + matin ; ile + vent
+froid | Froid | 🥶 | air + banquise ; atmosphere + banquise ; atmosphere + blizzard ; atmosphere + glace ; atmosphere + glacier ; atmosphere + neige ; brouillard + glacier
 ozone | Ozone | 🌐 | atmosphere + atmosphere ; atmosphere + ciel
 aurore | Aurore | 🌌 | atmosphere + energie ; atmosphere + etoile ; atmosphere + etoile-filante ; atmosphere + foudre ; atmosphere + magie
 vide | Vide | 🌌 | atmosphere + espace
 chaleur | Chaleur | 🔥 | atmosphere + ete ; atmosphere + feu ; atmosphere + jour
-iceberg | Iceberg | 🧊 | eau + glacier ; banquise + eau
+iceberg | Iceberg | 🧊 | eau + glacier ; banquise + eau ; banquise + glacier
 piscine | Piscine | 🏊 | eau + ete
 ruisseau | Ruisseau | 🏞️ | colline + eau
 potion | Potion | 🧪 | eau + magie
 voeu | Vœu | ✨ | eau + etoile-filante
 orage | Orage | 🌩️ | eau + tonnerre
-tsunami | Tsunami | 🌊 | eau + ouragan ; eau + vague
+tsunami | Tsunami | 🌊 | eau + ouragan ; eau + vague ; baleine + seisme
 tourbillon | Tourbillon | 🌀 | courant + eau
 eruption | Éruption | 🌋 | ile + lave ; feu + ile ; ile + volcan ; dragon + lave ; energie + ile ; lumiere + volcan ; explosion + volcan ; seisme + volcan
-grenouille | Grenouille | 🐸 | pluie + vie
+grenouille | Grenouille | 🐸 | pluie + vie ; animal + pluie
 ver-de-terre | Ver de terre | 🪱 | sol + vie
 golem | Golem | 🗿 | pierre + vie
 compost | Compost | ♻️ | bacterie + terre ; bacterie + boue ; bacterie + sol
 hibernation | Hibernation | 😴 | bacterie + glace
-epidemie | Épidémie | 🤒 | bacterie + ile ; bacterie + baleine
+epidemie | Épidémie | 🤒 | bacterie + ile ; bacterie + baleine ; courant + maladie
 lichen | Lichen | 🌿 | bacterie + montagne ; bacterie + pierre
-echouage | Échouage | 🐋 | baleine + montagne ; baleine + explosion
+echouage | Échouage | 🐋 | baleine + montagne ; baleine + explosion ; baleine + volcan ; baleine + maladie
 plongee | Plongée | 🤿 | baleine + pression
 evolution | Évolution | 🧬 | pression + vie
-alliage | Alliage | ⚙️ | atome + metal
+alliage | Alliage | ⚙️ | atome + metal ; metal + metal
 antre | Antre | 🕳️ | dragon + terre ; dragon + montagne
 sortilege | Sortilège | ✨ | dragon + energie
 anguille | Anguille | 🐟 | energie + poisson
-faille | Faille | 🕳️ | seisme + terre ; pierre + seisme
+faille | Faille | 🕳️ | seisme + terre ; pierre + seisme ; atome + seisme
 cratere | Cratère | 🕳️ | explosion + terre
 radioactivite | Radioactivité | ☢️ | atome + energie
 reacteur | Réacteur | ⚛️ | atome + moteur
 dragon-mecanique | Dragon mécanique | 🐉 | dragon + moteur
 bombe | Bombe | 💣 | explosion + metal
 combustion | Combustion | 🔥 | explosion + moteur
-locomotive | Locomotive | 🚂 | moteur + vapeur
+locomotive | Locomotive | 🚂 | moteur + vapeur ; cendre + moteur
+baleineau | Baleineau | 🐋 | baleine + vie
+diable-de-poussiere | Diable de poussière | 🌪️ | poussiere + vent
+photon | Photon | ✨ | atome + lumiere
+tortue | Tortue | 🐢 | animal + pierre
+confusion | Confusion | 😵‍💫 | cerveau + vapeur
+equitation | Équitation | 🏇 | cerveau + cheval
+traineau | Traîneau | 🛷 | cheval + neige
+intelligence | Intelligence | 🧠 | atome + cerveau
+conscience | Conscience | ✨ | cerveau + vie
+invention | Invention | 💡 | idee + moteur
+inspiration | Inspiration | ✨ | energie + idee
+uranium | Uranium | ☢️ | atome + montagne
+elementaire-de-tempete | Élémentaire de tempête | 🌩️ | tempete + vie
+dynamo | Dynamo | ⚡ | electricite + moteur
+obsidienne | Obsidienne | 🖤 | lave + soleil
+caillou | Caillou | 🪨 | pierre + sol
+rivage | Rivage | 🏖️ | mer + sol
+vent-solaire | Vent solaire | ☀️ | soleil + vent
+colibri | Colibri | 🐦 | atome + oiseau
+oiseau-tonnerre | Oiseau-tonnerre | 🌩️ | explosion + oiseau
+grippe | Grippe | 🤒 | bacterie + oiseau
+laser | Laser | 🔦 | courant + lumiere
+krill | Krill | 🦐 | atome + baleine
+ours-polaire | Ours polaire | 🐻‍❄️ | animal + glace
+meute | Meute | 🐺 | animal + animal
+acarien | Acarien | 🕷️ | animal + poussiere
+poney | Poney | 🐴 | atome + cheval
+intelligence-animale | Intelligence animale | 🐾 | animal + cerveau
+meningite | Méningite | 🤒 | bacterie + cerveau
+liberte | Liberté | 🕊️ | idee + oiseau
+imagination | Imagination | 💭 | cerveau + idee
+telepathie | Télépathie | 🧠 | cerveau + cerveau
+genie | Génie | 💡 | idee + idee
+big-bang | Big Bang | 🌌 | explosion + idee
+voyage | Voyage | ⛵ | idee + mer ; idee + ocean
+chant-de-baleine | Chant de baleine | 🎵 | baleine + cerveau
+requin-baleine | Requin-baleine | 🦈 | baleine + poisson
+loutre | Loutre | 🦦 | animal + poisson
+turbine | Turbine | ⚙️ | moteur + pression
+sous-marin | Sous-marin | 🐋 | baleine + moteur
+geothermie | Géothermie | 🌋 | moteur + volcan
+hydrolienne | Hydrolienne | 🌊 | courant + moteur
+eureka | Eurêka | ⚡ | foudre + idee
+quantique | Quantique | ⚛️ | atome + idee
+falaise | Falaise | 🌊 | colline + ocean
+butte | Butte | 🌄 | colline + sol
+baleine-bleue | Baleine bleue | 🐋 | baleine + ocean
+grele | Grêle | 🌨️ | glace + pluie
+igloo | Igloo | 🧊 | glace + idee
+fievre | Fièvre | 🌡️ | cerveau + feu
+memoire | Mémoire | 🧠 | cerveau + eau
+antarctique | Antarctique | 🧊 | baleine + pingouin ; banquise + banquise ; banquise + pingouin ; glacier + pingouin
+coassement | Coassement | 🐸 | grenouille + grenouille
+troll | Troll | 🧌 | golem + grenouille
+chaine-alimentaire | Chaîne alimentaire | 🐸 | grenouille + ver-de-terre
+yeti | Yéti | 🏔️ | montagne + vie
+cheval-mecanique | Cheval mécanique | 🤖 | cheval + robot
+baleine-mecanique | Baleine mécanique | 🤖 | baleine + robot
+cellule | Cellule | 🧬 | atome + vie
+chaine-de-montagnes | Chaîne de montagnes | ⛰️ | massif + massif
+dragonnet | Dragonnet | 🐉 | dragon + vie
+saumon | Saumon | 🐟 | courant + vie
+frankenstein | Frankenstein | ⚡ | foudre + vie
+meduse | Méduse | 🪼 | electricite + vie
+luciole | Luciole | ✨ | lumiere + vie
+migraine | Migraine | 🤕 | cerveau + pression
+revelation | Révélation | 💥 | cerveau + explosion
+fossile | Fossile | 🦴 | seisme + vie
+machine | Machine | ⚙️ | moteur + moteur
+oubli | Oubli | 🌫️ | cendre + cerveau
+sanglier | Sanglier | 🐗 | animal + gadoue
+philosophie | Philosophie | 💭 | idee + vie
+molecule | Molécule | ⚛️ | atome + atome
+bombe-atomique | Bombe atomique | 💣 | atome + explosion
+point-de-vue | Point de vue | 🌄 | colline + idee
+chateau-de-sable | Château de sable | 🏖️ | idee + sable
+vacances | Vacances | 🏖️ | ete + idee
+troupeau | Troupeau | 🐴 | cheval + cheval
+mustang | Mustang | 🐴 | cheval + ete
+hippocampe | Hippocampe | 🐴 | cheval + ocean

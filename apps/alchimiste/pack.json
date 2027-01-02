@@ -2536,6 +2536,406 @@
       "id": "locomotive",
       "nom": "Locomotive",
       "emoji": "🚂"
+    },
+    {
+      "id": "baleineau",
+      "nom": "Baleineau",
+      "emoji": "🐋"
+    },
+    {
+      "id": "diable-de-poussiere",
+      "nom": "Diable de poussière",
+      "emoji": "🌪️"
+    },
+    {
+      "id": "photon",
+      "nom": "Photon",
+      "emoji": "✨"
+    },
+    {
+      "id": "tortue",
+      "nom": "Tortue",
+      "emoji": "🐢"
+    },
+    {
+      "id": "confusion",
+      "nom": "Confusion",
+      "emoji": "😵‍💫"
+    },
+    {
+      "id": "equitation",
+      "nom": "Équitation",
+      "emoji": "🏇"
+    },
+    {
+      "id": "traineau",
+      "nom": "Traîneau",
+      "emoji": "🛷"
+    },
+    {
+      "id": "intelligence",
+      "nom": "Intelligence",
+      "emoji": "🧠"
+    },
+    {
+      "id": "conscience",
+      "nom": "Conscience",
+      "emoji": "✨"
+    },
+    {
+      "id": "invention",
+      "nom": "Invention",
+      "emoji": "💡"
+    },
+    {
+      "id": "inspiration",
+      "nom": "Inspiration",
+      "emoji": "✨"
+    },
+    {
+      "id": "uranium",
+      "nom": "Uranium",
+      "emoji": "☢️"
+    },
+    {
+      "id": "elementaire-de-tempete",
+      "nom": "Élémentaire de tempête",
+      "emoji": "🌩️"
+    },
+    {
+      "id": "dynamo",
+      "nom": "Dynamo",
+      "emoji": "⚡"
+    },
+    {
+      "id": "obsidienne",
+      "nom": "Obsidienne",
+      "emoji": "🖤"
+    },
+    {
+      "id": "caillou",
+      "nom": "Caillou",
+      "emoji": "🪨"
+    },
+    {
+      "id": "rivage",
+      "nom": "Rivage",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "vent-solaire",
+      "nom": "Vent solaire",
+      "emoji": "☀️"
+    },
+    {
+      "id": "colibri",
+      "nom": "Colibri",
+      "emoji": "🐦"
+    },
+    {
+      "id": "oiseau-tonnerre",
+      "nom": "Oiseau-tonnerre",
+      "emoji": "🌩️"
+    },
+    {
+      "id": "grippe",
+      "nom": "Grippe",
+      "emoji": "🤒"
+    },
+    {
+      "id": "laser",
+      "nom": "Laser",
+      "emoji": "🔦"
+    },
+    {
+      "id": "krill",
+      "nom": "Krill",
+      "emoji": "🦐"
+    },
+    {
+      "id": "ours-polaire",
+      "nom": "Ours polaire",
+      "emoji": "🐻‍❄️"
+    },
+    {
+      "id": "meute",
+      "nom": "Meute",
+      "emoji": "🐺"
+    },
+    {
+      "id": "acarien",
+      "nom": "Acarien",
+      "emoji": "🕷️"
+    },
+    {
+      "id": "poney",
+      "nom": "Poney",
+      "emoji": "🐴"
+    },
+    {
+      "id": "intelligence-animale",
+      "nom": "Intelligence animale",
+      "emoji": "🐾"
+    },
+    {
+      "id": "meningite",
+      "nom": "Méningite",
+      "emoji": "🤒"
+    },
+    {
+      "id": "liberte",
+      "nom": "Liberté",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "imagination",
+      "nom": "Imagination",
+      "emoji": "💭"
+    },
+    {
+      "id": "telepathie",
+      "nom": "Télépathie",
+      "emoji": "🧠"
+    },
+    {
+      "id": "genie",
+      "nom": "Génie",
+      "emoji": "💡"
+    },
+    {
+      "id": "big-bang",
+      "nom": "Big Bang",
+      "emoji": "🌌"
+    },
+    {
+      "id": "voyage",
+      "nom": "Voyage",
+      "emoji": "⛵"
+    },
+    {
+      "id": "chant-de-baleine",
+      "nom": "Chant de baleine",
+      "emoji": "🎵"
+    },
+    {
+      "id": "requin-baleine",
+      "nom": "Requin-baleine",
+      "emoji": "🦈"
+    },
+    {
+      "id": "loutre",
+      "nom": "Loutre",
+      "emoji": "🦦"
+    },
+    {
+      "id": "turbine",
+      "nom": "Turbine",
+      "emoji": "⚙️"
+    },
+    {
+      "id": "sous-marin",
+      "nom": "Sous-marin",
+      "emoji": "🐋"
+    },
+    {
+      "id": "geothermie",
+      "nom": "Géothermie",
+      "emoji": "🌋"
+    },
+    {
+      "id": "hydrolienne",
+      "nom": "Hydrolienne",
+      "emoji": "🌊"
+    },
+    {
+      "id": "eureka",
+      "nom": "Eurêka",
+      "emoji": "⚡"
+    },
+    {
+      "id": "quantique",
+      "nom": "Quantique",
+      "emoji": "⚛️"
+    },
+    {
+      "id": "falaise",
+      "nom": "Falaise",
+      "emoji": "🌊"
+    },
+    {
+      "id": "butte",
+      "nom": "Butte",
+      "emoji": "🌄"
+    },
+    {
+      "id": "baleine-bleue",
+      "nom": "Baleine bleue",
+      "emoji": "🐋"
+    },
+    {
+      "id": "grele",
+      "nom": "Grêle",
+      "emoji": "🌨️"
+    },
+    {
+      "id": "igloo",
+      "nom": "Igloo",
+      "emoji": "🧊"
+    },
+    {
+      "id": "fievre",
+      "nom": "Fièvre",
+      "emoji": "🌡️"
+    },
+    {
+      "id": "memoire",
+      "nom": "Mémoire",
+      "emoji": "🧠"
+    },
+    {
+      "id": "antarctique",
+      "nom": "Antarctique",
+      "emoji": "🧊"
+    },
+    {
+      "id": "coassement",
+      "nom": "Coassement",
+      "emoji": "🐸"
+    },
+    {
+      "id": "troll",
+      "nom": "Troll",
+      "emoji": "🧌"
+    },
+    {
+      "id": "chaine-alimentaire",
+      "nom": "Chaîne alimentaire",
+      "emoji": "🐸"
+    },
+    {
+      "id": "yeti",
+      "nom": "Yéti",
+      "emoji": "🏔️"
+    },
+    {
+      "id": "cheval-mecanique",
+      "nom": "Cheval mécanique",
+      "emoji": "🤖"
+    },
+    {
+      "id": "baleine-mecanique",
+      "nom": "Baleine mécanique",
+      "emoji": "🤖"
+    },
+    {
+      "id": "cellule",
+      "nom": "Cellule",
+      "emoji": "🧬"
+    },
+    {
+      "id": "chaine-de-montagnes",
+      "nom": "Chaîne de montagnes",
+      "emoji": "⛰️"
+    },
+    {
+      "id": "dragonnet",
+      "nom": "Dragonnet",
+      "emoji": "🐉"
+    },
+    {
+      "id": "saumon",
+      "nom": "Saumon",
+      "emoji": "🐟"
+    },
+    {
+      "id": "frankenstein",
+      "nom": "Frankenstein",
+      "emoji": "⚡"
+    },
+    {
+      "id": "meduse",
+      "nom": "Méduse",
+      "emoji": "🪼"
+    },
+    {
+      "id": "luciole",
+      "nom": "Luciole",
+      "emoji": "✨"
+    },
+    {
+      "id": "migraine",
+      "nom": "Migraine",
+      "emoji": "🤕"
+    },
+    {
+      "id": "revelation",
+      "nom": "Révélation",
+      "emoji": "💥"
+    },
+    {
+      "id": "fossile",
+      "nom": "Fossile",
+      "emoji": "🦴"
+    },
+    {
+      "id": "machine",
+      "nom": "Machine",
+      "emoji": "⚙️"
+    },
+    {
+      "id": "oubli",
+      "nom": "Oubli",
+      "emoji": "🌫️"
+    },
+    {
+      "id": "sanglier",
+      "nom": "Sanglier",
+      "emoji": "🐗"
+    },
+    {
+      "id": "philosophie",
+      "nom": "Philosophie",
+      "emoji": "💭"
+    },
+    {
+      "id": "molecule",
+      "nom": "Molécule",
+      "emoji": "⚛️"
+    },
+    {
+      "id": "bombe-atomique",
+      "nom": "Bombe atomique",
+      "emoji": "💣"
+    },
+    {
+      "id": "point-de-vue",
+      "nom": "Point de vue",
+      "emoji": "🌄"
+    },
+    {
+      "id": "chateau-de-sable",
+      "nom": "Château de sable",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "vacances",
+      "nom": "Vacances",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "troupeau",
+      "nom": "Troupeau",
+      "emoji": "🐴"
+    },
+    {
+      "id": "mustang",
+      "nom": "Mustang",
+      "emoji": "🐴"
+    },
+    {
+      "id": "hippocampe",
+      "nom": "Hippocampe",
+      "emoji": "🐴"
     }
   ],
   "combinaisons": {
@@ -2587,6 +2987,7 @@
     "feu+pluie": "arc-en-ciel",
     "eau+soleil": "arc-en-ciel",
     "energie+pluie": "arc-en-ciel",
+    "soleil+vapeur": "arc-en-ciel",
     "ciel+pierre": "lune",
     "ciel+energie": "etoile",
     "ciel+lune": "nuit",
@@ -2613,6 +3014,7 @@
     "feu+montagne": "volcan",
     "air+lave": "cendre",
     "energie+poussiere": "cendre",
+    "lave+vent": "cendre",
     "montagne+pluie": "lac",
     "eau+pluie": "mer",
     "mer+mer": "ocean",
@@ -2621,6 +3023,7 @@
     "eau+vent": "vague",
     "mer+nuage": "vague",
     "mer+sable": "plage",
+    "ocean+sable": "plage",
     "mer+terre": "ile",
     "mer+pierre": "ile",
     "lac+montagne": "riviere",
@@ -2633,6 +3036,7 @@
     "sable+terre": "desert",
     "soleil+terre": "desert",
     "poussiere+soleil": "desert",
+    "sol+soleil": "desert",
     "desert+eau": "oasis",
     "glace+montagne": "glacier",
     "glace+glace": "glacier",
@@ -2641,8 +3045,11 @@
     "energie+glacier": "avalanche",
     "boue+eau": "marais",
     "boue+vapeur": "marais",
+    "boue+pluie": "marais",
+    "boue+boue": "marais",
     "boue+sable": "argile",
     "boue+vent": "argile",
+    "boue+soleil": "argile",
     "pluie+terre": "graine",
     "eau+graine": "plante",
     "graine+pluie": "plante",
@@ -2713,6 +3120,7 @@
     "vent+vie": "oiseau",
     "herbe+oiseau": "oeuf",
     "champ+oiseau": "poule",
+    "oiseau+terre": "poule",
     "lac+oiseau": "canard",
     "canard+neige": "cygne",
     "montagne+oiseau": "aigle",
@@ -2749,8 +3157,10 @@
     "humain+soleil": "peau",
     "humain+lumiere": "oeil",
     "cerveau+lumiere": "idee",
+    "cerveau+energie": "idee",
     "humain+nuit": "reve",
     "eau+nuit": "reve",
+    "idee+nuage": "reve",
     "humain+ombre": "sommeil",
     "air+nuit": "sommeil",
     "coeur+coeur": "amour",
@@ -2791,6 +3201,7 @@
     "energie+mer": "electricite",
     "energie+moteur": "electricite",
     "electricite+verre": "ampoule",
+    "electricite+idee": "ampoule",
     "electricite+metal": "pile",
     "electricite+sable": "silicium",
     "metal+silicium": "puce",
@@ -2799,6 +3210,7 @@
     "metal+ordinateur": "robot",
     "metal+vie": "robot",
     "moteur+vie": "robot",
+    "cerveau+metal": "robot",
     "air+ordinateur": "telephone",
     "internet+telephone": "smartphone",
     "lumiere+verre": "ecran",
@@ -2872,11 +3284,14 @@
     "vie+volcan": "dragon",
     "animal+lave": "dragon",
     "arc-en-ciel+cheval": "licorne",
+    "cheval+idee": "licorne",
     "humain+magie": "fee",
     "humain+loup": "loup-garou",
     "cheval+humain": "centaure",
     "feu+oiseau": "phenix",
     "dragon+feu": "phenix",
+    "cendre+vie": "phenix",
+    "animal+cendre": "phenix",
     "air+oiseau": "aile",
     "ciel+humain": "ange",
     "feu+ombre": "enfer",
@@ -2931,12 +3346,14 @@
     "charbon+fer": "acier",
     "metal+pression": "acier",
     "charbon+pression": "diamant",
+    "pression+pression": "diamant",
     "bois+pierre": "roue",
     "bois+roue": "charrette",
     "bois+mer": "bateau",
     "bateau+voile": "navire",
     "bois+riviere": "rame",
     "metal+roue": "voiture",
+    "metal+moteur": "voiture",
     "roue+roue": "velo",
     "moteur+velo": "moto",
     "ecran+electricite": "television",
@@ -2987,6 +3404,8 @@
     "humain+poisson": "sirene",
     "lion+oiseau": "griffon",
     "aile+cheval": "pegase",
+    "cheval+oiseau": "pegase",
+    "cheval+nuage": "pegase",
     "enfer+humain": "demon",
     "bois+maison": "porte",
     "fruit+vigne": "raisin",
@@ -3012,6 +3431,7 @@
     "raisin+temps": "vin",
     "ecorce+sucre": "cannelle",
     "glace+neige": "bonhomme-de-neige",
+    "idee+neige": "bonhomme-de-neige",
     "glace+vapeur": "brume",
     "neige+vapeur": "brume",
     "brouillard+brouillard": "brume",
@@ -3028,6 +3448,7 @@
     "boue+ciel": "averse",
     "ciel+eau": "averse",
     "eau+nuage": "averse",
+    "pluie+pluie": "averse",
     "ciel+nuage": "ciel-gris",
     "glace+terre": "pergelisol",
     "neige+vent": "blizzard",
@@ -3036,11 +3457,13 @@
     "eau+neige": "neige-fondue",
     "blizzard+eau": "neige-fondue",
     "mer+vapeur": "brume-marine",
+    "air+mer": "brume-marine",
     "ciel+mer": "horizon",
     "ciel+colline": "horizon",
     "ciel+sol": "horizon",
     "ile+terre": "continent",
     "eau+sol": "flaque",
+    "pluie+sol": "flaque",
     "neige+sol": "sol-enneige",
     "neige+terre": "sol-enneige",
     "neige+nuage": "chute-de-neige",
@@ -3055,12 +3478,14 @@
     "feu+verre": "verre-fondu",
     "terre+verre": "terrarium",
     "eau+metal": "rouille",
+    "gadoue+metal": "rouille",
     "feu+metal": "forge",
     "brouillard+eau": "rosee",
     "air+cristal": "flocon",
     "eau+tempete": "inondation",
     "tempete+terre": "erosion",
     "pierre+tempete": "erosion",
+    "pierre+vent": "erosion",
     "air+tempete": "ouragan",
     "tempete+tempete": "ouragan",
     "tempete+vent": "ouragan",
@@ -3077,6 +3502,7 @@
     "air+jour": "matin",
     "eau+pression": "geyser",
     "pierre+vapeur": "geyser",
+    "lave+vapeur": "geyser",
     "feu+pression": "explosion",
     "energie+energie": "explosion",
     "atome+pression": "explosion",
@@ -3085,6 +3511,7 @@
     "boue+lave": "roche",
     "pierre+volcan": "roche",
     "cendre+pierre": "roche",
+    "lave+sol": "roche",
     "air+pression": "bourrasque",
     "air+ouragan": "bourrasque",
     "air+tonnerre": "bourrasque",
@@ -3099,6 +3526,7 @@
     "colline+colline": "massif",
     "montagne+montagne": "massif",
     "montagne+pierre": "massif",
+    "colline+montagne": "massif",
     "ete+etoile": "nuit-ete",
     "air+ciel": "atmosphere",
     "colline+energie": "seisme",
@@ -3127,6 +3555,8 @@
     "cerveau+livre": "apprentissage",
     "algorithme+cerveau": "reseau-neuronal",
     "donnees+reseau-neuronal": "ia",
+    "cerveau+moteur": "ia",
+    "cerveau+robot": "ia",
     "ombre+vie": "maladie",
     "lave+vie": "maladie",
     "animal+bacterie": "maladie",
@@ -3155,6 +3585,7 @@
     "eau+matin": "humidite",
     "bacterie+mer": "plancton",
     "bacterie+eau": "plancton",
+    "ocean+vie": "plancton",
     "bacterie+energie": "mutation",
     "bacterie+soleil": "mutation",
     "explosion+vie": "mutation",
@@ -3162,12 +3593,14 @@
     "air+matin": "brise",
     "atmosphere+colline": "brise",
     "atmosphere+matin": "brise",
+    "ile+vent": "brise",
     "air+banquise": "froid",
     "atmosphere+banquise": "froid",
     "atmosphere+blizzard": "froid",
     "atmosphere+glace": "froid",
     "atmosphere+glacier": "froid",
     "atmosphere+neige": "froid",
+    "brouillard+glacier": "froid",
     "atmosphere+atmosphere": "ozone",
     "atmosphere+ciel": "ozone",
     "atmosphere+energie": "aurore",
@@ -3181,6 +3614,7 @@
     "atmosphere+jour": "chaleur",
     "eau+glacier": "iceberg",
     "banquise+eau": "iceberg",
+    "banquise+glacier": "iceberg",
     "eau+ete": "piscine",
     "colline+eau": "ruisseau",
     "eau+magie": "potion",
@@ -3188,6 +3622,7 @@
     "eau+tonnerre": "orage",
     "eau+ouragan": "tsunami",
     "eau+vague": "tsunami",
+    "baleine+seisme": "tsunami",
     "courant+eau": "tourbillon",
     "ile+lave": "eruption",
     "feu+ile": "eruption",
@@ -3198,6 +3633,7 @@
     "explosion+volcan": "eruption",
     "seisme+volcan": "eruption",
     "pluie+vie": "grenouille",
+    "animal+pluie": "grenouille",
     "sol+vie": "ver-de-terre",
     "pierre+vie": "golem",
     "bacterie+terre": "compost",
@@ -3206,25 +3642,115 @@
     "bacterie+glace": "hibernation",
     "bacterie+ile": "epidemie",
     "bacterie+baleine": "epidemie",
+    "courant+maladie": "epidemie",
     "bacterie+montagne": "lichen",
     "bacterie+pierre": "lichen",
     "baleine+montagne": "echouage",
     "baleine+explosion": "echouage",
+    "baleine+volcan": "echouage",
+    "baleine+maladie": "echouage",
     "baleine+pression": "plongee",
     "pression+vie": "evolution",
     "atome+metal": "alliage",
+    "metal+metal": "alliage",
     "dragon+terre": "antre",
     "dragon+montagne": "antre",
     "dragon+energie": "sortilege",
     "energie+poisson": "anguille",
     "seisme+terre": "faille",
     "pierre+seisme": "faille",
+    "atome+seisme": "faille",
     "explosion+terre": "cratere",
     "atome+energie": "radioactivite",
     "atome+moteur": "reacteur",
     "dragon+moteur": "dragon-mecanique",
     "explosion+metal": "bombe",
     "explosion+moteur": "combustion",
-    "moteur+vapeur": "locomotive"
+    "moteur+vapeur": "locomotive",
+    "cendre+moteur": "locomotive",
+    "baleine+vie": "baleineau",
+    "poussiere+vent": "diable-de-poussiere",
+    "atome+lumiere": "photon",
+    "animal+pierre": "tortue",
+    "cerveau+vapeur": "confusion",
+    "cerveau+cheval": "equitation",
+    "cheval+neige": "traineau",
+    "atome+cerveau": "intelligence",
+    "cerveau+vie": "conscience",
+    "idee+moteur": "invention",
+    "energie+idee": "inspiration",
+    "atome+montagne": "uranium",
+    "tempete+vie": "elementaire-de-tempete",
+    "electricite+moteur": "dynamo",
+    "lave+soleil": "obsidienne",
+    "pierre+sol": "caillou",
+    "mer+sol": "rivage",
+    "soleil+vent": "vent-solaire",
+    "atome+oiseau": "colibri",
+    "explosion+oiseau": "oiseau-tonnerre",
+    "bacterie+oiseau": "grippe",
+    "courant+lumiere": "laser",
+    "atome+baleine": "krill",
+    "animal+glace": "ours-polaire",
+    "animal+animal": "meute",
+    "animal+poussiere": "acarien",
+    "atome+cheval": "poney",
+    "animal+cerveau": "intelligence-animale",
+    "bacterie+cerveau": "meningite",
+    "idee+oiseau": "liberte",
+    "cerveau+idee": "imagination",
+    "cerveau+cerveau": "telepathie",
+    "idee+idee": "genie",
+    "explosion+idee": "big-bang",
+    "idee+mer": "voyage",
+    "idee+ocean": "voyage",
+    "baleine+cerveau": "chant-de-baleine",
+    "baleine+poisson": "requin-baleine",
+    "animal+poisson": "loutre",
+    "moteur+pression": "turbine",
+    "baleine+moteur": "sous-marin",
+    "moteur+volcan": "geothermie",
+    "courant+moteur": "hydrolienne",
+    "foudre+idee": "eureka",
+    "atome+idee": "quantique",
+    "colline+ocean": "falaise",
+    "colline+sol": "butte",
+    "baleine+ocean": "baleine-bleue",
+    "glace+pluie": "grele",
+    "glace+idee": "igloo",
+    "cerveau+feu": "fievre",
+    "cerveau+eau": "memoire",
+    "baleine+pingouin": "antarctique",
+    "banquise+banquise": "antarctique",
+    "banquise+pingouin": "antarctique",
+    "glacier+pingouin": "antarctique",
+    "grenouille+grenouille": "coassement",
+    "golem+grenouille": "troll",
+    "grenouille+ver-de-terre": "chaine-alimentaire",
+    "montagne+vie": "yeti",
+    "cheval+robot": "cheval-mecanique",
+    "baleine+robot": "baleine-mecanique",
+    "atome+vie": "cellule",
+    "massif+massif": "chaine-de-montagnes",
+    "dragon+vie": "dragonnet",
+    "courant+vie": "saumon",
+    "foudre+vie": "frankenstein",
+    "electricite+vie": "meduse",
+    "lumiere+vie": "luciole",
+    "cerveau+pression": "migraine",
+    "cerveau+explosion": "revelation",
+    "seisme+vie": "fossile",
+    "moteur+moteur": "machine",
+    "cendre+cerveau": "oubli",
+    "animal+gadoue": "sanglier",
+    "idee+vie": "philosophie",
+    "atome+atome": "molecule",
+    "atome+explosion": "bombe-atomique",
+    "colline+idee": "point-de-vue",
+    "idee+sable": "chateau-de-sable",
+    "ete+idee": "vacances",
+    "cheval+cheval": "troupeau",
+    "cheval+ete": "mustang",
+    "cheval+ocean": "hippocampe"
   }
 }
