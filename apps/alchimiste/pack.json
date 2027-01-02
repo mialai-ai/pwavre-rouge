@@ -1,0 +1,2289 @@
+{
+  "nom": "Pack Alchimiste",
+  "depart": [
+    "eau",
+    "feu",
+    "terre",
+    "air"
+  ],
+  "elements": [
+    {
+      "id": "eau",
+      "nom": "Eau",
+      "emoji": "💧"
+    },
+    {
+      "id": "feu",
+      "nom": "Feu",
+      "emoji": "🔥"
+    },
+    {
+      "id": "terre",
+      "nom": "Terre",
+      "emoji": "🌍"
+    },
+    {
+      "id": "air",
+      "nom": "Air",
+      "emoji": "💨"
+    },
+    {
+      "id": "vapeur",
+      "nom": "Vapeur",
+      "emoji": "♨️"
+    },
+    {
+      "id": "boue",
+      "nom": "Boue",
+      "emoji": "🟤"
+    },
+    {
+      "id": "lave",
+      "nom": "Lave",
+      "emoji": "🌋"
+    },
+    {
+      "id": "pluie",
+      "nom": "Pluie",
+      "emoji": "🌧️"
+    },
+    {
+      "id": "energie",
+      "nom": "Énergie",
+      "emoji": "⚡"
+    },
+    {
+      "id": "poussiere",
+      "nom": "Poussière",
+      "emoji": "🌫️"
+    },
+    {
+      "id": "pierre",
+      "nom": "Pierre",
+      "emoji": "🪨"
+    },
+    {
+      "id": "sable",
+      "nom": "Sable",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "verre",
+      "nom": "Verre",
+      "emoji": "🪟"
+    },
+    {
+      "id": "metal",
+      "nom": "Métal",
+      "emoji": "⚙️"
+    },
+    {
+      "id": "nuage",
+      "nom": "Nuage",
+      "emoji": "☁️"
+    },
+    {
+      "id": "brouillard",
+      "nom": "Brouillard",
+      "emoji": "🌁"
+    },
+    {
+      "id": "glace",
+      "nom": "Glace",
+      "emoji": "🧊"
+    },
+    {
+      "id": "neige",
+      "nom": "Neige",
+      "emoji": "❄️"
+    },
+    {
+      "id": "vent",
+      "nom": "Vent",
+      "emoji": "🌬️"
+    },
+    {
+      "id": "tempete",
+      "nom": "Tempête",
+      "emoji": "⛈️"
+    },
+    {
+      "id": "foudre",
+      "nom": "Foudre",
+      "emoji": "🌩️"
+    },
+    {
+      "id": "soleil",
+      "nom": "Soleil",
+      "emoji": "☀️"
+    },
+    {
+      "id": "ciel",
+      "nom": "Ciel",
+      "emoji": "🌌"
+    },
+    {
+      "id": "arc-en-ciel",
+      "nom": "Arc-en-ciel",
+      "emoji": "🌈"
+    },
+    {
+      "id": "lune",
+      "nom": "Lune",
+      "emoji": "🌙"
+    },
+    {
+      "id": "etoile",
+      "nom": "Étoile",
+      "emoji": "⭐"
+    },
+    {
+      "id": "nuit",
+      "nom": "Nuit",
+      "emoji": "🌃"
+    },
+    {
+      "id": "jour",
+      "nom": "Jour",
+      "emoji": "🌅"
+    },
+    {
+      "id": "aube",
+      "nom": "Aube",
+      "emoji": "🌄"
+    },
+    {
+      "id": "pression",
+      "nom": "Pression",
+      "emoji": "🗜️"
+    },
+    {
+      "id": "cristal",
+      "nom": "Cristal",
+      "emoji": "🔮"
+    },
+    {
+      "id": "gemme",
+      "nom": "Gemme",
+      "emoji": "💎"
+    },
+    {
+      "id": "temps",
+      "nom": "Temps",
+      "emoji": "⏳"
+    },
+    {
+      "id": "lumiere",
+      "nom": "Lumière",
+      "emoji": "💡"
+    },
+    {
+      "id": "ombre",
+      "nom": "Ombre",
+      "emoji": "🌑"
+    },
+    {
+      "id": "montagne",
+      "nom": "Montagne",
+      "emoji": "⛰️"
+    },
+    {
+      "id": "volcan",
+      "nom": "Volcan",
+      "emoji": "🌋"
+    },
+    {
+      "id": "cendre",
+      "nom": "Cendre",
+      "emoji": "🌫️"
+    },
+    {
+      "id": "lac",
+      "nom": "Lac",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "mer",
+      "nom": "Mer",
+      "emoji": "🌊"
+    },
+    {
+      "id": "ocean",
+      "nom": "Océan",
+      "emoji": "🌊"
+    },
+    {
+      "id": "vague",
+      "nom": "Vague",
+      "emoji": "🌊"
+    },
+    {
+      "id": "plage",
+      "nom": "Plage",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "ile",
+      "nom": "Île",
+      "emoji": "🏝️"
+    },
+    {
+      "id": "riviere",
+      "nom": "Rivière",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "cascade",
+      "nom": "Cascade",
+      "emoji": "💦"
+    },
+    {
+      "id": "source",
+      "nom": "Source",
+      "emoji": "💧"
+    },
+    {
+      "id": "sol",
+      "nom": "Sol",
+      "emoji": "🟫"
+    },
+    {
+      "id": "desert",
+      "nom": "Désert",
+      "emoji": "🏜️"
+    },
+    {
+      "id": "oasis",
+      "nom": "Oasis",
+      "emoji": "🌴"
+    },
+    {
+      "id": "glacier",
+      "nom": "Glacier",
+      "emoji": "🧊"
+    },
+    {
+      "id": "avalanche",
+      "nom": "Avalanche",
+      "emoji": "🏔️"
+    },
+    {
+      "id": "marais",
+      "nom": "Marais",
+      "emoji": "🐸"
+    },
+    {
+      "id": "argile",
+      "nom": "Argile",
+      "emoji": "🧱"
+    },
+    {
+      "id": "graine",
+      "nom": "Graine",
+      "emoji": "🌱"
+    },
+    {
+      "id": "plante",
+      "nom": "Plante",
+      "emoji": "🌿"
+    },
+    {
+      "id": "herbe",
+      "nom": "Herbe",
+      "emoji": "🌱"
+    },
+    {
+      "id": "fleur",
+      "nom": "Fleur",
+      "emoji": "🌸"
+    },
+    {
+      "id": "arbre",
+      "nom": "Arbre",
+      "emoji": "🌳"
+    },
+    {
+      "id": "feuille",
+      "nom": "Feuille",
+      "emoji": "🍃"
+    },
+    {
+      "id": "fruit",
+      "nom": "Fruit",
+      "emoji": "🍎"
+    },
+    {
+      "id": "racine",
+      "nom": "Racine",
+      "emoji": "🌱"
+    },
+    {
+      "id": "branche",
+      "nom": "Branche",
+      "emoji": "🌿"
+    },
+    {
+      "id": "pomme",
+      "nom": "Pomme",
+      "emoji": "🍎"
+    },
+    {
+      "id": "poire",
+      "nom": "Poire",
+      "emoji": "🍐"
+    },
+    {
+      "id": "citron",
+      "nom": "Citron",
+      "emoji": "🍋"
+    },
+    {
+      "id": "orange",
+      "nom": "Orange",
+      "emoji": "🍊"
+    },
+    {
+      "id": "banane",
+      "nom": "Banane",
+      "emoji": "🍌"
+    },
+    {
+      "id": "fraise",
+      "nom": "Fraise",
+      "emoji": "🍓"
+    },
+    {
+      "id": "rose",
+      "nom": "Rose",
+      "emoji": "🌹"
+    },
+    {
+      "id": "printemps",
+      "nom": "Printemps",
+      "emoji": "🌸"
+    },
+    {
+      "id": "ete",
+      "nom": "Été",
+      "emoji": "☀️"
+    },
+    {
+      "id": "automne",
+      "nom": "Automne",
+      "emoji": "🍂"
+    },
+    {
+      "id": "hiver",
+      "nom": "Hiver",
+      "emoji": "❄️"
+    },
+    {
+      "id": "sapin",
+      "nom": "Sapin",
+      "emoji": "🌲"
+    },
+    {
+      "id": "palmier",
+      "nom": "Palmier",
+      "emoji": "🌴"
+    },
+    {
+      "id": "cactus",
+      "nom": "Cactus",
+      "emoji": "🌵"
+    },
+    {
+      "id": "bambou",
+      "nom": "Bambou",
+      "emoji": "🎋"
+    },
+    {
+      "id": "champignon",
+      "nom": "Champignon",
+      "emoji": "🍄"
+    },
+    {
+      "id": "mousse",
+      "nom": "Mousse",
+      "emoji": "🌿"
+    },
+    {
+      "id": "algue",
+      "nom": "Algue",
+      "emoji": "🌿"
+    },
+    {
+      "id": "ble",
+      "nom": "Blé",
+      "emoji": "🌾"
+    },
+    {
+      "id": "champ",
+      "nom": "Champ",
+      "emoji": "🌾"
+    },
+    {
+      "id": "legume",
+      "nom": "Légume",
+      "emoji": "🥦"
+    },
+    {
+      "id": "carotte",
+      "nom": "Carotte",
+      "emoji": "🥕"
+    },
+    {
+      "id": "tomate",
+      "nom": "Tomate",
+      "emoji": "🍅"
+    },
+    {
+      "id": "salade",
+      "nom": "Salade",
+      "emoji": "🥗"
+    },
+    {
+      "id": "pomme-de-terre",
+      "nom": "Pomme de terre",
+      "emoji": "🥔"
+    },
+    {
+      "id": "oignon",
+      "nom": "Oignon",
+      "emoji": "🧅"
+    },
+    {
+      "id": "ail",
+      "nom": "Ail",
+      "emoji": "🧄"
+    },
+    {
+      "id": "citrouille",
+      "nom": "Citrouille",
+      "emoji": "🎃"
+    },
+    {
+      "id": "mais",
+      "nom": "Maïs",
+      "emoji": "🌽"
+    },
+    {
+      "id": "riz",
+      "nom": "Riz",
+      "emoji": "🍚"
+    },
+    {
+      "id": "canne-a-sucre",
+      "nom": "Canne à sucre",
+      "emoji": "🎋"
+    },
+    {
+      "id": "sucre",
+      "nom": "Sucre",
+      "emoji": "🍬"
+    },
+    {
+      "id": "cacao",
+      "nom": "Cacao",
+      "emoji": "🍫"
+    },
+    {
+      "id": "cafe",
+      "nom": "Café",
+      "emoji": "☕"
+    },
+    {
+      "id": "the",
+      "nom": "Thé",
+      "emoji": "🍵"
+    },
+    {
+      "id": "vie",
+      "nom": "Vie",
+      "emoji": "🧬"
+    },
+    {
+      "id": "bacterie",
+      "nom": "Bactérie",
+      "emoji": "🦠"
+    },
+    {
+      "id": "animal",
+      "nom": "Animal",
+      "emoji": "🐾"
+    },
+    {
+      "id": "insecte",
+      "nom": "Insecte",
+      "emoji": "🐜"
+    },
+    {
+      "id": "abeille",
+      "nom": "Abeille",
+      "emoji": "🐝"
+    },
+    {
+      "id": "papillon",
+      "nom": "Papillon",
+      "emoji": "🦋"
+    },
+    {
+      "id": "araignee",
+      "nom": "Araignée",
+      "emoji": "🕷️"
+    },
+    {
+      "id": "toile",
+      "nom": "Toile",
+      "emoji": "🕸️"
+    },
+    {
+      "id": "fourmi",
+      "nom": "Fourmi",
+      "emoji": "🐜"
+    },
+    {
+      "id": "serpent",
+      "nom": "Serpent",
+      "emoji": "🐍"
+    },
+    {
+      "id": "lezard",
+      "nom": "Lézard",
+      "emoji": "🦎"
+    },
+    {
+      "id": "crocodile",
+      "nom": "Crocodile",
+      "emoji": "🐊"
+    },
+    {
+      "id": "oiseau",
+      "nom": "Oiseau",
+      "emoji": "🐦"
+    },
+    {
+      "id": "oeuf",
+      "nom": "Œuf",
+      "emoji": "🥚"
+    },
+    {
+      "id": "poule",
+      "nom": "Poule",
+      "emoji": "🐔"
+    },
+    {
+      "id": "canard",
+      "nom": "Canard",
+      "emoji": "🦆"
+    },
+    {
+      "id": "cygne",
+      "nom": "Cygne",
+      "emoji": "🦢"
+    },
+    {
+      "id": "aigle",
+      "nom": "Aigle",
+      "emoji": "🦅"
+    },
+    {
+      "id": "hibou",
+      "nom": "Hibou",
+      "emoji": "🦉"
+    },
+    {
+      "id": "pingouin",
+      "nom": "Pingouin",
+      "emoji": "🐧"
+    },
+    {
+      "id": "plume",
+      "nom": "Plume",
+      "emoji": "🪶"
+    },
+    {
+      "id": "nid",
+      "nom": "Nid",
+      "emoji": "🪺"
+    },
+    {
+      "id": "vache",
+      "nom": "Vache",
+      "emoji": "🐄"
+    },
+    {
+      "id": "chevre",
+      "nom": "Chèvre",
+      "emoji": "🐐"
+    },
+    {
+      "id": "cochon",
+      "nom": "Cochon",
+      "emoji": "🐖"
+    },
+    {
+      "id": "cheval",
+      "nom": "Cheval",
+      "emoji": "🐴"
+    },
+    {
+      "id": "chat",
+      "nom": "Chat",
+      "emoji": "🐱"
+    },
+    {
+      "id": "souris",
+      "nom": "Souris",
+      "emoji": "🐭"
+    },
+    {
+      "id": "lapin",
+      "nom": "Lapin",
+      "emoji": "🐰"
+    },
+    {
+      "id": "loup",
+      "nom": "Loup",
+      "emoji": "🐺"
+    },
+    {
+      "id": "renard",
+      "nom": "Renard",
+      "emoji": "🦊"
+    },
+    {
+      "id": "cerf",
+      "nom": "Cerf",
+      "emoji": "🦌"
+    },
+    {
+      "id": "elephant",
+      "nom": "Éléphant",
+      "emoji": "🐘"
+    },
+    {
+      "id": "girafe",
+      "nom": "Girafe",
+      "emoji": "🦒"
+    },
+    {
+      "id": "singe",
+      "nom": "Singe",
+      "emoji": "🐒"
+    },
+    {
+      "id": "kangourou",
+      "nom": "Kangourou",
+      "emoji": "🦘"
+    },
+    {
+      "id": "noisette",
+      "nom": "Noisette",
+      "emoji": "🌰"
+    },
+    {
+      "id": "epine",
+      "nom": "Épine",
+      "emoji": "🌵"
+    },
+    {
+      "id": "humain",
+      "nom": "Humain",
+      "emoji": "🧑"
+    },
+    {
+      "id": "enfant",
+      "nom": "Enfant",
+      "emoji": "🧒"
+    },
+    {
+      "id": "os",
+      "nom": "Os",
+      "emoji": "🦴"
+    },
+    {
+      "id": "squelette",
+      "nom": "Squelette",
+      "emoji": "💀"
+    },
+    {
+      "id": "cerveau",
+      "nom": "Cerveau",
+      "emoji": "🧠"
+    },
+    {
+      "id": "coeur",
+      "nom": "Cœur",
+      "emoji": "❤️"
+    },
+    {
+      "id": "sang",
+      "nom": "Sang",
+      "emoji": "🩸"
+    },
+    {
+      "id": "peau",
+      "nom": "Peau",
+      "emoji": "🧴"
+    },
+    {
+      "id": "oeil",
+      "nom": "Œil",
+      "emoji": "👁️"
+    },
+    {
+      "id": "idee",
+      "nom": "Idée",
+      "emoji": "💡"
+    },
+    {
+      "id": "reve",
+      "nom": "Rêve",
+      "emoji": "💭"
+    },
+    {
+      "id": "sommeil",
+      "nom": "Sommeil",
+      "emoji": "😴"
+    },
+    {
+      "id": "amour",
+      "nom": "Amour",
+      "emoji": "💖"
+    },
+    {
+      "id": "musique",
+      "nom": "Musique",
+      "emoji": "🎵"
+    },
+    {
+      "id": "danse",
+      "nom": "Danse",
+      "emoji": "💃"
+    },
+    {
+      "id": "voix",
+      "nom": "Voix",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "langage",
+      "nom": "Langage",
+      "emoji": "💬"
+    },
+    {
+      "id": "mot",
+      "nom": "Mot",
+      "emoji": "🔤"
+    },
+    {
+      "id": "histoire",
+      "nom": "Histoire",
+      "emoji": "📖"
+    },
+    {
+      "id": "couleur",
+      "nom": "Couleur",
+      "emoji": "🎨"
+    },
+    {
+      "id": "peinture",
+      "nom": "Peinture",
+      "emoji": "🖌️"
+    },
+    {
+      "id": "argent",
+      "nom": "Argent",
+      "emoji": "🪙"
+    },
+    {
+      "id": "or",
+      "nom": "Or",
+      "emoji": "🥇"
+    },
+    {
+      "id": "monnaie",
+      "nom": "Monnaie",
+      "emoji": "💰"
+    },
+    {
+      "id": "tresor",
+      "nom": "Trésor",
+      "emoji": "💎"
+    },
+    {
+      "id": "lame",
+      "nom": "Lame",
+      "emoji": "🔪"
+    },
+    {
+      "id": "epee",
+      "nom": "Épée",
+      "emoji": "⚔️"
+    },
+    {
+      "id": "corde",
+      "nom": "Corde",
+      "emoji": "🪢"
+    },
+    {
+      "id": "fil",
+      "nom": "Fil",
+      "emoji": "🧵"
+    },
+    {
+      "id": "tissu",
+      "nom": "Tissu",
+      "emoji": "🧶"
+    },
+    {
+      "id": "vetement",
+      "nom": "Vêtement",
+      "emoji": "👕"
+    },
+    {
+      "id": "chapeau",
+      "nom": "Chapeau",
+      "emoji": "🎩"
+    },
+    {
+      "id": "sac",
+      "nom": "Sac",
+      "emoji": "👜"
+    },
+    {
+      "id": "cuivre",
+      "nom": "Cuivre",
+      "emoji": "🟠"
+    },
+    {
+      "id": "etain",
+      "nom": "Étain",
+      "emoji": "🥫"
+    },
+    {
+      "id": "bronze",
+      "nom": "Bronze",
+      "emoji": "🥉"
+    },
+    {
+      "id": "voile",
+      "nom": "Voile",
+      "emoji": "⛵"
+    },
+    {
+      "id": "ancre",
+      "nom": "Ancre",
+      "emoji": "⚓"
+    },
+    {
+      "id": "moteur",
+      "nom": "Moteur",
+      "emoji": "⚙️"
+    },
+    {
+      "id": "train",
+      "nom": "Train",
+      "emoji": "🚂"
+    },
+    {
+      "id": "avion",
+      "nom": "Avion",
+      "emoji": "✈️"
+    },
+    {
+      "id": "helicoptere",
+      "nom": "Hélicoptère",
+      "emoji": "🚁"
+    },
+    {
+      "id": "fusee",
+      "nom": "Fusée",
+      "emoji": "🚀"
+    },
+    {
+      "id": "electricite",
+      "nom": "Électricité",
+      "emoji": "⚡"
+    },
+    {
+      "id": "ampoule",
+      "nom": "Ampoule",
+      "emoji": "💡"
+    },
+    {
+      "id": "pile",
+      "nom": "Pile",
+      "emoji": "🔋"
+    },
+    {
+      "id": "silicium",
+      "nom": "Silicium",
+      "emoji": "💠"
+    },
+    {
+      "id": "puce",
+      "nom": "Puce",
+      "emoji": "💾"
+    },
+    {
+      "id": "ordinateur",
+      "nom": "Ordinateur",
+      "emoji": "💻"
+    },
+    {
+      "id": "internet",
+      "nom": "Internet",
+      "emoji": "🌐"
+    },
+    {
+      "id": "robot",
+      "nom": "Robot",
+      "emoji": "🤖"
+    },
+    {
+      "id": "telephone",
+      "nom": "Téléphone",
+      "emoji": "📱"
+    },
+    {
+      "id": "smartphone",
+      "nom": "Smartphone",
+      "emoji": "📱"
+    },
+    {
+      "id": "ecran",
+      "nom": "Écran",
+      "emoji": "🖥️"
+    },
+    {
+      "id": "radio",
+      "nom": "Radio",
+      "emoji": "📻"
+    },
+    {
+      "id": "lunettes",
+      "nom": "Lunettes",
+      "emoji": "👓"
+    },
+    {
+      "id": "microscope",
+      "nom": "Microscope",
+      "emoji": "🔬"
+    },
+    {
+      "id": "telescope",
+      "nom": "Télescope",
+      "emoji": "🔭"
+    },
+    {
+      "id": "boussole",
+      "nom": "Boussole",
+      "emoji": "🧭"
+    },
+    {
+      "id": "horloge",
+      "nom": "Horloge",
+      "emoji": "🕰️"
+    },
+    {
+      "id": "montre",
+      "nom": "Montre",
+      "emoji": "⌚"
+    },
+    {
+      "id": "miroir",
+      "nom": "Miroir",
+      "emoji": "🪞"
+    },
+    {
+      "id": "brique",
+      "nom": "Brique",
+      "emoji": "🧱"
+    },
+    {
+      "id": "mur",
+      "nom": "Mur",
+      "emoji": "🧱"
+    },
+    {
+      "id": "tente",
+      "nom": "Tente",
+      "emoji": "⛺"
+    },
+    {
+      "id": "route",
+      "nom": "Route",
+      "emoji": "🛣️"
+    },
+    {
+      "id": "pont",
+      "nom": "Pont",
+      "emoji": "🌉"
+    },
+    {
+      "id": "nourriture",
+      "nom": "Nourriture",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "filet",
+      "nom": "Filet",
+      "emoji": "🥅"
+    },
+    {
+      "id": "casque",
+      "nom": "Casque",
+      "emoji": "⛑️"
+    },
+    {
+      "id": "farine",
+      "nom": "Farine",
+      "emoji": "🌾"
+    },
+    {
+      "id": "pain",
+      "nom": "Pain",
+      "emoji": "🍞"
+    },
+    {
+      "id": "pate",
+      "nom": "Pâte",
+      "emoji": "🍝"
+    },
+    {
+      "id": "gateau",
+      "nom": "Gâteau",
+      "emoji": "🍰"
+    },
+    {
+      "id": "biscuit",
+      "nom": "Biscuit",
+      "emoji": "🍪"
+    },
+    {
+      "id": "lait",
+      "nom": "Lait",
+      "emoji": "🥛"
+    },
+    {
+      "id": "fromage",
+      "nom": "Fromage",
+      "emoji": "🧀"
+    },
+    {
+      "id": "beurre",
+      "nom": "Beurre",
+      "emoji": "🧈"
+    },
+    {
+      "id": "yaourt",
+      "nom": "Yaourt",
+      "emoji": "🍦"
+    },
+    {
+      "id": "jus",
+      "nom": "Jus",
+      "emoji": "🧃"
+    },
+    {
+      "id": "biere",
+      "nom": "Bière",
+      "emoji": "🍺"
+    },
+    {
+      "id": "chocolat",
+      "nom": "Chocolat",
+      "emoji": "🍫"
+    },
+    {
+      "id": "bonbon",
+      "nom": "Bonbon",
+      "emoji": "🍬"
+    },
+    {
+      "id": "soupe",
+      "nom": "Soupe",
+      "emoji": "🍲"
+    },
+    {
+      "id": "pizza",
+      "nom": "Pizza",
+      "emoji": "🍕"
+    },
+    {
+      "id": "omelette",
+      "nom": "Omelette",
+      "emoji": "🍳"
+    },
+    {
+      "id": "crepe",
+      "nom": "Crêpe",
+      "emoji": "🥞"
+    },
+    {
+      "id": "tarte",
+      "nom": "Tarte",
+      "emoji": "🥧"
+    },
+    {
+      "id": "mediterranee",
+      "nom": "Méditerranée",
+      "emoji": "🌊"
+    },
+    {
+      "id": "vanille",
+      "nom": "Vanille",
+      "emoji": "🌼"
+    },
+    {
+      "id": "atome",
+      "nom": "Atome",
+      "emoji": "⚛️"
+    },
+    {
+      "id": "oxygene",
+      "nom": "Oxygène",
+      "emoji": "💨"
+    },
+    {
+      "id": "hydrogene",
+      "nom": "Hydrogène",
+      "emoji": "💧"
+    },
+    {
+      "id": "gaz",
+      "nom": "Gaz",
+      "emoji": "💨"
+    },
+    {
+      "id": "espace",
+      "nom": "Espace",
+      "emoji": "🚀"
+    },
+    {
+      "id": "planete",
+      "nom": "Planète",
+      "emoji": "🪐"
+    },
+    {
+      "id": "mars",
+      "nom": "Mars",
+      "emoji": "🔴"
+    },
+    {
+      "id": "venus",
+      "nom": "Vénus",
+      "emoji": "🟠"
+    },
+    {
+      "id": "jupiter",
+      "nom": "Jupiter",
+      "emoji": "🪐"
+    },
+    {
+      "id": "anneau",
+      "nom": "Anneau",
+      "emoji": "💍"
+    },
+    {
+      "id": "saturne",
+      "nom": "Saturne",
+      "emoji": "🪐"
+    },
+    {
+      "id": "comete",
+      "nom": "Comète",
+      "emoji": "☄️"
+    },
+    {
+      "id": "meteorite",
+      "nom": "Météorite",
+      "emoji": "☄️"
+    },
+    {
+      "id": "galaxie",
+      "nom": "Galaxie",
+      "emoji": "🌌"
+    },
+    {
+      "id": "univers",
+      "nom": "Univers",
+      "emoji": "🌌"
+    },
+    {
+      "id": "trou-noir",
+      "nom": "Trou noir",
+      "emoji": "🕳️"
+    },
+    {
+      "id": "satellite",
+      "nom": "Satellite",
+      "emoji": "🛰️"
+    },
+    {
+      "id": "astronaute",
+      "nom": "Astronaute",
+      "emoji": "🧑‍🚀"
+    },
+    {
+      "id": "alien",
+      "nom": "Alien",
+      "emoji": "👽"
+    },
+    {
+      "id": "dinosaure",
+      "nom": "Dinosaure",
+      "emoji": "🦕"
+    },
+    {
+      "id": "eclipse",
+      "nom": "Éclipse",
+      "emoji": "🌑"
+    },
+    {
+      "id": "magie",
+      "nom": "Magie",
+      "emoji": "✨"
+    },
+    {
+      "id": "dragon",
+      "nom": "Dragon",
+      "emoji": "🐉"
+    },
+    {
+      "id": "licorne",
+      "nom": "Licorne",
+      "emoji": "🦄"
+    },
+    {
+      "id": "fee",
+      "nom": "Fée",
+      "emoji": "🧚"
+    },
+    {
+      "id": "loup-garou",
+      "nom": "Loup-garou",
+      "emoji": "🐺"
+    },
+    {
+      "id": "centaure",
+      "nom": "Centaure",
+      "emoji": "🐎"
+    },
+    {
+      "id": "phenix",
+      "nom": "Phénix",
+      "emoji": "🔥"
+    },
+    {
+      "id": "aile",
+      "nom": "Aile",
+      "emoji": "🪽"
+    },
+    {
+      "id": "ange",
+      "nom": "Ange",
+      "emoji": "😇"
+    },
+    {
+      "id": "enfer",
+      "nom": "Enfer",
+      "emoji": "🔥"
+    },
+    {
+      "id": "paradis",
+      "nom": "Paradis",
+      "emoji": "☁️"
+    },
+    {
+      "id": "geant",
+      "nom": "Géant",
+      "emoji": "🧌"
+    },
+    {
+      "id": "sel",
+      "nom": "Sel",
+      "emoji": "🧂"
+    },
+    {
+      "id": "grotte",
+      "nom": "Grotte",
+      "emoji": "🕳️"
+    },
+    {
+      "id": "poisson",
+      "nom": "Poisson",
+      "emoji": "🐟"
+    },
+    {
+      "id": "chien",
+      "nom": "Chien",
+      "emoji": "🐶"
+    },
+    {
+      "id": "foret",
+      "nom": "Forêt",
+      "emoji": "🌲"
+    },
+    {
+      "id": "prairie",
+      "nom": "Prairie",
+      "emoji": "🌾"
+    },
+    {
+      "id": "bois",
+      "nom": "Bois",
+      "emoji": "🪵"
+    },
+    {
+      "id": "vigne",
+      "nom": "Vigne",
+      "emoji": "🍇"
+    },
+    {
+      "id": "tulipe",
+      "nom": "Tulipe",
+      "emoji": "🌷"
+    },
+    {
+      "id": "baleine",
+      "nom": "Baleine",
+      "emoji": "🐋"
+    },
+    {
+      "id": "dauphin",
+      "nom": "Dauphin",
+      "emoji": "🐬"
+    },
+    {
+      "id": "crabe",
+      "nom": "Crabe",
+      "emoji": "🦀"
+    },
+    {
+      "id": "taureau",
+      "nom": "Taureau",
+      "emoji": "🐂"
+    },
+    {
+      "id": "mouton",
+      "nom": "Mouton",
+      "emoji": "🐑"
+    },
+    {
+      "id": "ours",
+      "nom": "Ours",
+      "emoji": "🐻"
+    },
+    {
+      "id": "savane",
+      "nom": "Savane",
+      "emoji": "🌾"
+    },
+    {
+      "id": "lion",
+      "nom": "Lion",
+      "emoji": "🦁"
+    },
+    {
+      "id": "jungle",
+      "nom": "Jungle",
+      "emoji": "🌴"
+    },
+    {
+      "id": "panda",
+      "nom": "Panda",
+      "emoji": "🐼"
+    },
+    {
+      "id": "koala",
+      "nom": "Koala",
+      "emoji": "🐨"
+    },
+    {
+      "id": "chauve-souris",
+      "nom": "Chauve-souris",
+      "emoji": "🦇"
+    },
+    {
+      "id": "ecureuil",
+      "nom": "Écureuil",
+      "emoji": "🐿️"
+    },
+    {
+      "id": "herisson",
+      "nom": "Hérisson",
+      "emoji": "🦔"
+    },
+    {
+      "id": "esprit",
+      "nom": "Esprit",
+      "emoji": "👻"
+    },
+    {
+      "id": "amitie",
+      "nom": "Amitié",
+      "emoji": "🤝"
+    },
+    {
+      "id": "chanson",
+      "nom": "Chanson",
+      "emoji": "🎤"
+    },
+    {
+      "id": "papier",
+      "nom": "Papier",
+      "emoji": "📄"
+    },
+    {
+      "id": "lettre",
+      "nom": "Lettre",
+      "emoji": "✉️"
+    },
+    {
+      "id": "photo",
+      "nom": "Photo",
+      "emoji": "📷"
+    },
+    {
+      "id": "chevalier",
+      "nom": "Chevalier",
+      "emoji": "⚔️"
+    },
+    {
+      "id": "sorciere",
+      "nom": "Sorcière",
+      "emoji": "🧙‍♀️"
+    },
+    {
+      "id": "outil",
+      "nom": "Outil",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "couteau",
+      "nom": "Couteau",
+      "emoji": "🔪"
+    },
+    {
+      "id": "hache",
+      "nom": "Hache",
+      "emoji": "🪓"
+    },
+    {
+      "id": "marteau",
+      "nom": "Marteau",
+      "emoji": "🔨"
+    },
+    {
+      "id": "clou",
+      "nom": "Clou",
+      "emoji": "📌"
+    },
+    {
+      "id": "scie",
+      "nom": "Scie",
+      "emoji": "🪚"
+    },
+    {
+      "id": "cuir",
+      "nom": "Cuir",
+      "emoji": "🧥"
+    },
+    {
+      "id": "chaussure",
+      "nom": "Chaussure",
+      "emoji": "👟"
+    },
+    {
+      "id": "laine",
+      "nom": "Laine",
+      "emoji": "🧶"
+    },
+    {
+      "id": "charbon",
+      "nom": "Charbon",
+      "emoji": "⚫"
+    },
+    {
+      "id": "fer",
+      "nom": "Fer",
+      "emoji": "⛓️"
+    },
+    {
+      "id": "acier",
+      "nom": "Acier",
+      "emoji": "🔩"
+    },
+    {
+      "id": "diamant",
+      "nom": "Diamant",
+      "emoji": "💎"
+    },
+    {
+      "id": "roue",
+      "nom": "Roue",
+      "emoji": "🛞"
+    },
+    {
+      "id": "charrette",
+      "nom": "Charrette",
+      "emoji": "🛒"
+    },
+    {
+      "id": "bateau",
+      "nom": "Bateau",
+      "emoji": "⛵"
+    },
+    {
+      "id": "navire",
+      "nom": "Navire",
+      "emoji": "🚢"
+    },
+    {
+      "id": "rame",
+      "nom": "Rame",
+      "emoji": "🚣"
+    },
+    {
+      "id": "voiture",
+      "nom": "Voiture",
+      "emoji": "🚗"
+    },
+    {
+      "id": "velo",
+      "nom": "Vélo",
+      "emoji": "🚲"
+    },
+    {
+      "id": "moto",
+      "nom": "Moto",
+      "emoji": "🏍️"
+    },
+    {
+      "id": "television",
+      "nom": "Télévision",
+      "emoji": "📺"
+    },
+    {
+      "id": "camera",
+      "nom": "Caméra",
+      "emoji": "🎥"
+    },
+    {
+      "id": "carte",
+      "nom": "Carte",
+      "emoji": "🗺️"
+    },
+    {
+      "id": "maison",
+      "nom": "Maison",
+      "emoji": "🏠"
+    },
+    {
+      "id": "fenetre",
+      "nom": "Fenêtre",
+      "emoji": "🪟"
+    },
+    {
+      "id": "jardin",
+      "nom": "Jardin",
+      "emoji": "🌻"
+    },
+    {
+      "id": "cuisine",
+      "nom": "Cuisine",
+      "emoji": "🍳"
+    },
+    {
+      "id": "lit",
+      "nom": "Lit",
+      "emoji": "🛏️"
+    },
+    {
+      "id": "table",
+      "nom": "Table",
+      "emoji": "🪑"
+    },
+    {
+      "id": "chaise",
+      "nom": "Chaise",
+      "emoji": "🪑"
+    },
+    {
+      "id": "lampe",
+      "nom": "Lampe",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "feu-de-camp",
+      "nom": "Feu de camp",
+      "emoji": "🏕️"
+    },
+    {
+      "id": "village",
+      "nom": "Village",
+      "emoji": "🏘️"
+    },
+    {
+      "id": "ville",
+      "nom": "Ville",
+      "emoji": "🏙️"
+    },
+    {
+      "id": "chateau",
+      "nom": "Château",
+      "emoji": "🏰"
+    },
+    {
+      "id": "tour",
+      "nom": "Tour",
+      "emoji": "🗼"
+    },
+    {
+      "id": "phare",
+      "nom": "Phare",
+      "emoji": "🗼"
+    },
+    {
+      "id": "ferme",
+      "nom": "Ferme",
+      "emoji": "🚜"
+    },
+    {
+      "id": "boulangerie",
+      "nom": "Boulangerie",
+      "emoji": "🥐"
+    },
+    {
+      "id": "marche",
+      "nom": "Marché",
+      "emoji": "🏪"
+    },
+    {
+      "id": "restaurant",
+      "nom": "Restaurant",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "parc",
+      "nom": "Parc",
+      "emoji": "🌳"
+    },
+    {
+      "id": "zoo",
+      "nom": "Zoo",
+      "emoji": "🦁"
+    },
+    {
+      "id": "theatre",
+      "nom": "Théâtre",
+      "emoji": "🎭"
+    },
+    {
+      "id": "ballon",
+      "nom": "Ballon",
+      "emoji": "⚽"
+    },
+    {
+      "id": "football",
+      "nom": "Football",
+      "emoji": "⚽"
+    },
+    {
+      "id": "tennis",
+      "nom": "Tennis",
+      "emoji": "🎾"
+    },
+    {
+      "id": "peche",
+      "nom": "Pêche",
+      "emoji": "🎣"
+    },
+    {
+      "id": "arc",
+      "nom": "Arc",
+      "emoji": "🏹"
+    },
+    {
+      "id": "fleche",
+      "nom": "Flèche",
+      "emoji": "➹"
+    },
+    {
+      "id": "bouclier",
+      "nom": "Bouclier",
+      "emoji": "🛡️"
+    },
+    {
+      "id": "armure",
+      "nom": "Armure",
+      "emoji": "🛡️"
+    },
+    {
+      "id": "viande",
+      "nom": "Viande",
+      "emoji": "🥩"
+    },
+    {
+      "id": "steak",
+      "nom": "Steak",
+      "emoji": "🥩"
+    },
+    {
+      "id": "sandwich",
+      "nom": "Sandwich",
+      "emoji": "🥪"
+    },
+    {
+      "id": "hamburger",
+      "nom": "Hamburger",
+      "emoji": "🍔"
+    },
+    {
+      "id": "sushi",
+      "nom": "Sushi",
+      "emoji": "🍣"
+    },
+    {
+      "id": "ecorce",
+      "nom": "Écorce",
+      "emoji": "🪵"
+    },
+    {
+      "id": "noix",
+      "nom": "Noix",
+      "emoji": "🌰"
+    },
+    {
+      "id": "carbone",
+      "nom": "Carbone",
+      "emoji": "⚫"
+    },
+    {
+      "id": "station-spatiale",
+      "nom": "Station spatiale",
+      "emoji": "🛰️"
+    },
+    {
+      "id": "fantome",
+      "nom": "Fantôme",
+      "emoji": "👻"
+    },
+    {
+      "id": "vampire",
+      "nom": "Vampire",
+      "emoji": "🧛"
+    },
+    {
+      "id": "sirene",
+      "nom": "Sirène",
+      "emoji": "🧜‍♀️"
+    },
+    {
+      "id": "griffon",
+      "nom": "Griffon",
+      "emoji": "🦅"
+    },
+    {
+      "id": "pegase",
+      "nom": "Pégase",
+      "emoji": "🐴"
+    },
+    {
+      "id": "demon",
+      "nom": "Démon",
+      "emoji": "😈"
+    },
+    {
+      "id": "porte",
+      "nom": "Porte",
+      "emoji": "🚪"
+    },
+    {
+      "id": "raisin",
+      "nom": "Raisin",
+      "emoji": "🍇"
+    },
+    {
+      "id": "tigre",
+      "nom": "Tigre",
+      "emoji": "🐯"
+    },
+    {
+      "id": "famille",
+      "nom": "Famille",
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "main",
+      "nom": "Main",
+      "emoji": "✋"
+    },
+    {
+      "id": "livre",
+      "nom": "Livre",
+      "emoji": "📚"
+    },
+    {
+      "id": "ecriture",
+      "nom": "Écriture",
+      "emoji": "✍️"
+    },
+    {
+      "id": "dessin",
+      "nom": "Dessin",
+      "emoji": "🎨"
+    },
+    {
+      "id": "couronne",
+      "nom": "Couronne",
+      "emoji": "👑"
+    },
+    {
+      "id": "roi",
+      "nom": "Roi",
+      "emoji": "🤴"
+    },
+    {
+      "id": "reine",
+      "nom": "Reine",
+      "emoji": "👸"
+    },
+    {
+      "id": "pirate",
+      "nom": "Pirate",
+      "emoji": "🏴‍☠️"
+    },
+    {
+      "id": "magicien",
+      "nom": "Magicien",
+      "emoji": "🧙"
+    },
+    {
+      "id": "cle",
+      "nom": "Clé",
+      "emoji": "🔑"
+    },
+    {
+      "id": "serrure",
+      "nom": "Serrure",
+      "emoji": "🔒"
+    },
+    {
+      "id": "ecole",
+      "nom": "École",
+      "emoji": "🏫"
+    },
+    {
+      "id": "bibliotheque",
+      "nom": "Bibliothèque",
+      "emoji": "📚"
+    },
+    {
+      "id": "science",
+      "nom": "Science",
+      "emoji": "🔬"
+    },
+    {
+      "id": "experience",
+      "nom": "Expérience",
+      "emoji": "🧪"
+    },
+    {
+      "id": "laboratoire",
+      "nom": "Laboratoire",
+      "emoji": "🧪"
+    },
+    {
+      "id": "vin",
+      "nom": "Vin",
+      "emoji": "🍷"
+    },
+    {
+      "id": "cannelle",
+      "nom": "Cannelle",
+      "emoji": "🪵"
+    }
+  ],
+  "combinaisons": {
+    "eau+feu": "vapeur",
+    "eau+terre": "boue",
+    "feu+terre": "lave",
+    "air+eau": "pluie",
+    "air+feu": "energie",
+    "air+terre": "poussiere",
+    "eau+lave": "pierre",
+    "air+pierre": "sable",
+    "feu+sable": "verre",
+    "feu+pierre": "metal",
+    "air+vapeur": "nuage",
+    "nuage+terre": "brouillard",
+    "eau+eau": "glace",
+    "glace+nuage": "neige",
+    "air+air": "vent",
+    "pluie+vent": "tempete",
+    "energie+nuage": "foudre",
+    "energie+feu": "soleil",
+    "air+nuage": "ciel",
+    "pluie+soleil": "arc-en-ciel",
+    "ciel+pierre": "lune",
+    "ciel+energie": "etoile",
+    "ciel+lune": "nuit",
+    "ciel+soleil": "jour",
+    "nuit+soleil": "aube",
+    "pierre+terre": "pression",
+    "pression+verre": "cristal",
+    "cristal+soleil": "gemme",
+    "sable+verre": "temps",
+    "soleil+verre": "lumiere",
+    "lumiere+terre": "ombre",
+    "pierre+pierre": "montagne",
+    "lave+montagne": "volcan",
+    "air+lave": "cendre",
+    "montagne+pluie": "lac",
+    "eau+pluie": "mer",
+    "mer+mer": "ocean",
+    "mer+vent": "vague",
+    "mer+sable": "plage",
+    "mer+terre": "ile",
+    "lac+montagne": "riviere",
+    "montagne+riviere": "cascade",
+    "eau+montagne": "source",
+    "terre+terre": "sol",
+    "sable+sable": "desert",
+    "desert+eau": "oasis",
+    "glace+montagne": "glacier",
+    "montagne+neige": "avalanche",
+    "boue+eau": "marais",
+    "boue+sable": "argile",
+    "pluie+terre": "graine",
+    "eau+graine": "plante",
+    "plante+terre": "herbe",
+    "plante+soleil": "fleur",
+    "plante+temps": "arbre",
+    "arbre+vent": "feuille",
+    "arbre+fleur": "fruit",
+    "arbre+terre": "racine",
+    "air+arbre": "branche",
+    "arbre+fruit": "pomme",
+    "feuille+fruit": "poire",
+    "fruit+soleil": "citron",
+    "citron+soleil": "orange",
+    "fruit+pluie": "banane",
+    "fruit+herbe": "fraise",
+    "fleur+fleur": "rose",
+    "fleur+pluie": "printemps",
+    "soleil+soleil": "ete",
+    "feuille+vent": "automne",
+    "neige+temps": "hiver",
+    "arbre+neige": "sapin",
+    "arbre+plage": "palmier",
+    "desert+plante": "cactus",
+    "arbre+herbe": "bambou",
+    "ombre+plante": "champignon",
+    "pierre+plante": "mousse",
+    "mer+plante": "algue",
+    "graine+herbe": "ble",
+    "graine+terre": "champ",
+    "champ+plante": "legume",
+    "legume+terre": "carotte",
+    "legume+soleil": "tomate",
+    "feuille+legume": "salade",
+    "boue+legume": "pomme-de-terre",
+    "legume+racine": "oignon",
+    "oignon+soleil": "ail",
+    "automne+legume": "citrouille",
+    "ble+soleil": "mais",
+    "champ+eau": "riz",
+    "bambou+soleil": "canne-a-sucre",
+    "canne-a-sucre+feu": "sucre",
+    "arbre+pluie": "cacao",
+    "feu+graine": "cafe",
+    "eau+feuille": "the",
+    "boue+energie": "vie",
+    "eau+vie": "bacterie",
+    "terre+vie": "animal",
+    "animal+herbe": "insecte",
+    "fleur+insecte": "abeille",
+    "air+insecte": "papillon",
+    "insecte+ombre": "araignee",
+    "air+araignee": "toile",
+    "insecte+terre": "fourmi",
+    "animal+desert": "serpent",
+    "animal+soleil": "lezard",
+    "lezard+riviere": "crocodile",
+    "air+animal": "oiseau",
+    "herbe+oiseau": "oeuf",
+    "champ+oiseau": "poule",
+    "lac+oiseau": "canard",
+    "canard+neige": "cygne",
+    "montagne+oiseau": "aigle",
+    "nuit+oiseau": "hibou",
+    "glace+oiseau": "pingouin",
+    "oiseau+vent": "plume",
+    "branche+oiseau": "nid",
+    "animal+plante": "vache",
+    "animal+montagne": "chevre",
+    "animal+champ": "cochon",
+    "animal+vent": "cheval",
+    "animal+nuit": "chat",
+    "animal+graine": "souris",
+    "animal+carotte": "lapin",
+    "animal+lune": "loup",
+    "animal+automne": "renard",
+    "animal+arbre": "cerf",
+    "animal+fruit": "elephant",
+    "animal+bambou": "girafe",
+    "animal+branche": "singe",
+    "animal+sol": "kangourou",
+    "automne+fruit": "noisette",
+    "cactus+plante": "epine",
+    "argile+vie": "humain",
+    "humain+humain": "enfant",
+    "humain+pierre": "os",
+    "os+os": "squelette",
+    "energie+humain": "cerveau",
+    "feu+humain": "coeur",
+    "coeur+eau": "sang",
+    "humain+soleil": "peau",
+    "humain+lumiere": "oeil",
+    "cerveau+lumiere": "idee",
+    "humain+nuit": "reve",
+    "humain+ombre": "sommeil",
+    "coeur+coeur": "amour",
+    "humain+vent": "musique",
+    "humain+musique": "danse",
+    "air+humain": "voix",
+    "idee+voix": "langage",
+    "air+langage": "mot",
+    "mot+temps": "histoire",
+    "arc-en-ciel+lumiere": "couleur",
+    "couleur+eau": "peinture",
+    "lune+metal": "argent",
+    "gemme+metal": "or",
+    "argent+or": "monnaie",
+    "gemme+or": "tresor",
+    "metal+pierre": "lame",
+    "lame+metal": "epee",
+    "plante+plante": "corde",
+    "araignee+corde": "fil",
+    "fil+fil": "tissu",
+    "humain+tissu": "vetement",
+    "soleil+tissu": "chapeau",
+    "corde+tissu": "sac",
+    "metal+soleil": "cuivre",
+    "metal+terre": "etain",
+    "cuivre+etain": "bronze",
+    "tissu+vent": "voile",
+    "mer+metal": "ancre",
+    "energie+metal": "moteur",
+    "metal+vapeur": "train",
+    "air+metal": "avion",
+    "avion+vent": "helicoptere",
+    "avion+feu": "fusee",
+    "foudre+metal": "electricite",
+    "electricite+verre": "ampoule",
+    "electricite+metal": "pile",
+    "electricite+sable": "silicium",
+    "metal+silicium": "puce",
+    "electricite+puce": "ordinateur",
+    "ordinateur+ordinateur": "internet",
+    "metal+ordinateur": "robot",
+    "air+ordinateur": "telephone",
+    "internet+telephone": "smartphone",
+    "lumiere+verre": "ecran",
+    "air+electricite": "radio",
+    "metal+verre": "lunettes",
+    "bacterie+verre": "microscope",
+    "ciel+verre": "telescope",
+    "etoile+metal": "boussole",
+    "metal+temps": "horloge",
+    "horloge+humain": "montre",
+    "argent+verre": "miroir",
+    "argile+feu": "brique",
+    "brique+brique": "mur",
+    "branche+tissu": "tente",
+    "pierre+sable": "route",
+    "pierre+riviere": "pont",
+    "fruit+legume": "nourriture",
+    "corde+corde": "filet",
+    "humain+metal": "casque",
+    "ble+pierre": "farine",
+    "farine+feu": "pain",
+    "eau+farine": "pate",
+    "farine+sucre": "gateau",
+    "feu+gateau": "biscuit",
+    "humain+vache": "lait",
+    "lait+temps": "fromage",
+    "energie+lait": "beurre",
+    "bacterie+lait": "yaourt",
+    "eau+fruit": "jus",
+    "ble+eau": "biere",
+    "cacao+sucre": "chocolat",
+    "sucre+sucre": "bonbon",
+    "eau+legume": "soupe",
+    "fromage+pain": "pizza",
+    "feu+oeuf": "omelette",
+    "farine+lait": "crepe",
+    "fruit+gateau": "tarte",
+    "mer+plage": "mediterranee",
+    "fleur+sucre": "vanille",
+    "energie+pierre": "atome",
+    "air+plante": "oxygene",
+    "eau+electricite": "hydrogene",
+    "pression+vapeur": "gaz",
+    "ciel+ciel": "espace",
+    "espace+terre": "planete",
+    "feu+planete": "mars",
+    "nuage+planete": "venus",
+    "planete+tempete": "jupiter",
+    "or+or": "anneau",
+    "anneau+planete": "saturne",
+    "etoile+glace": "comete",
+    "espace+pierre": "meteorite",
+    "etoile+etoile": "galaxie",
+    "espace+galaxie": "univers",
+    "etoile+ombre": "trou-noir",
+    "espace+fusee": "satellite",
+    "espace+humain": "astronaute",
+    "espace+vie": "alien",
+    "animal+temps": "dinosaure",
+    "lune+soleil": "eclipse",
+    "energie+etoile": "magie",
+    "animal+feu": "dragon",
+    "arc-en-ciel+cheval": "licorne",
+    "humain+magie": "fee",
+    "humain+loup": "loup-garou",
+    "cheval+humain": "centaure",
+    "feu+oiseau": "phenix",
+    "air+oiseau": "aile",
+    "ciel+humain": "ange",
+    "feu+ombre": "enfer",
+    "ciel+lumiere": "paradis",
+    "humain+montagne": "geant",
+    "mer+soleil": "sel",
+    "montagne+ombre": "grotte",
+    "animal+eau": "poisson",
+    "animal+humain": "chien",
+    "arbre+arbre": "foret",
+    "herbe+herbe": "prairie",
+    "branche+branche": "bois",
+    "bois+plante": "vigne",
+    "fleur+printemps": "tulipe",
+    "ocean+poisson": "baleine",
+    "air+poisson": "dauphin",
+    "poisson+sable": "crabe",
+    "herbe+vache": "taureau",
+    "animal+prairie": "mouton",
+    "animal+foret": "ours",
+    "prairie+soleil": "savane",
+    "animal+savane": "lion",
+    "foret+pluie": "jungle",
+    "bambou+ours": "panda",
+    "feuille+ours": "koala",
+    "animal+grotte": "chauve-souris",
+    "animal+noisette": "ecureuil",
+    "animal+epine": "herisson",
+    "humain+reve": "esprit",
+    "chien+humain": "amitie",
+    "musique+voix": "chanson",
+    "bois+pression": "papier",
+    "mot+papier": "lettre",
+    "lumiere+papier": "photo",
+    "epee+humain": "chevalier",
+    "fee+nuit": "sorciere",
+    "bois+metal": "outil",
+    "bois+lame": "couteau",
+    "arbre+outil": "hache",
+    "outil+pierre": "marteau",
+    "marteau+metal": "clou",
+    "lame+outil": "scie",
+    "peau+sel": "cuir",
+    "cuir+humain": "chaussure",
+    "mouton+outil": "laine",
+    "bois+feu": "charbon",
+    "charbon+metal": "fer",
+    "charbon+fer": "acier",
+    "charbon+pression": "diamant",
+    "bois+pierre": "roue",
+    "bois+roue": "charrette",
+    "bois+mer": "bateau",
+    "bateau+voile": "navire",
+    "bois+riviere": "rame",
+    "metal+roue": "voiture",
+    "roue+roue": "velo",
+    "moteur+velo": "moto",
+    "ecran+electricite": "television",
+    "electricite+photo": "camera",
+    "papier+terre": "carte",
+    "bois+mur": "maison",
+    "maison+verre": "fenetre",
+    "fleur+maison": "jardin",
+    "feu+maison": "cuisine",
+    "bois+tissu": "lit",
+    "bois+bois": "table",
+    "bois+table": "chaise",
+    "ampoule+maison": "lampe",
+    "bois+charbon": "feu-de-camp",
+    "maison+maison": "village",
+    "village+village": "ville",
+    "maison+pierre": "chateau",
+    "chateau+montagne": "tour",
+    "lumiere+tour": "phare",
+    "champ+maison": "ferme",
+    "maison+pain": "boulangerie",
+    "nourriture+village": "marche",
+    "maison+nourriture": "restaurant",
+    "arbre+ville": "parc",
+    "animal+parc": "zoo",
+    "danse+maison": "theatre",
+    "air+cuir": "ballon",
+    "ballon+herbe": "football",
+    "ballon+filet": "tennis",
+    "corde+poisson": "peche",
+    "bois+corde": "arc",
+    "arc+plume": "fleche",
+    "cuir+metal": "bouclier",
+    "acier+humain": "armure",
+    "animal+couteau": "viande",
+    "feu+viande": "steak",
+    "pain+viande": "sandwich",
+    "pain+steak": "hamburger",
+    "poisson+riz": "sushi",
+    "arbre+couteau": "ecorce",
+    "bois+fruit": "noix",
+    "air+charbon": "carbone",
+    "maison+satellite": "station-spatiale",
+    "esprit+nuit": "fantome",
+    "fantome+sang": "vampire",
+    "humain+poisson": "sirene",
+    "lion+oiseau": "griffon",
+    "aile+cheval": "pegase",
+    "enfer+humain": "demon",
+    "bois+maison": "porte",
+    "fruit+vigne": "raisin",
+    "animal+jungle": "tigre",
+    "enfant+maison": "famille",
+    "humain+outil": "main",
+    "histoire+papier": "livre",
+    "main+papier": "ecriture",
+    "couleur+main": "dessin",
+    "diamant+or": "couronne",
+    "couronne+humain": "roi",
+    "amour+roi": "reine",
+    "humain+navire": "pirate",
+    "livre+magie": "magicien",
+    "metal+porte": "cle",
+    "cle+metal": "serrure",
+    "livre+maison": "ecole",
+    "livre+livre": "bibliotheque",
+    "idee+livre": "science",
+    "eau+science": "experience",
+    "maison+science": "laboratoire",
+    "raisin+temps": "vin",
+    "ecorce+sucre": "cannelle"
+  }
+}

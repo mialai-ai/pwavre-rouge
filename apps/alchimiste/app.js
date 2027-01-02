@@ -106,7 +106,10 @@ const packSauve = localStorage.getItem(CLE_PACK);
 if (packSauve) {
   try { if (!charger(JSON.parse(packSauve), null)) charger(PACK_BASE, null); }
   catch { charger(PACK_BASE, null); }
-} else charger(PACK_BASE, null);
+} else {
+  charger(PACK_BASE, null);
+  fetch("./pack.json").then((r) => r.json()).then((brut) => charger(brut, null)).catch(() => {});
+}
 
 
 // Journal des combinaisons essayées sans résultat : la liste des recettes

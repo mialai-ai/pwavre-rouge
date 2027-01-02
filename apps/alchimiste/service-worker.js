@@ -4,11 +4,12 @@
 // jour ne se voyait qu'au chargement suivant. Le réseau est forcé en
 // revalidation (no-cache) pour ne pas être servi par le cache HTTP, avec un
 // délai maximal pour ne pas attendre indéfiniment hors connexion.
-const CACHE = "pwavre-rouge-alchimiste-0.8.3";
+const CACHE = "pwavre-rouge-alchimiste-0.9.0";
 const PRECACHE = [
   "./index.html",
   "./manifest.webmanifest",
   "./collecte.html",
+  "./pack.json",
   "./app.js",
   "./logique-alchimiste.js",
   "./styles.css",
