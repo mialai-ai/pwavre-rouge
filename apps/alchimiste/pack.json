@@ -2166,6 +2166,171 @@
       "id": "seisme",
       "nom": "Séisme",
       "emoji": "🌍"
+    },
+    {
+      "id": "jet",
+      "nom": "Jet d'eau",
+      "emoji": "⛲"
+    },
+    {
+      "id": "statue",
+      "nom": "Statue",
+      "emoji": "🗿"
+    },
+    {
+      "id": "place",
+      "nom": "Place",
+      "emoji": "🏛️"
+    },
+    {
+      "id": "fontaine",
+      "nom": "Fontaine",
+      "emoji": "⛲"
+    },
+    {
+      "id": "nombre",
+      "nom": "Nombre",
+      "emoji": "🔢"
+    },
+    {
+      "id": "chiffre",
+      "nom": "Chiffre",
+      "emoji": "7️⃣"
+    },
+    {
+      "id": "addition",
+      "nom": "Addition",
+      "emoji": "➕"
+    },
+    {
+      "id": "forme",
+      "nom": "Forme",
+      "emoji": "🔷"
+    },
+    {
+      "id": "geometrie",
+      "nom": "Géométrie",
+      "emoji": "📐"
+    },
+    {
+      "id": "calcul",
+      "nom": "Calcul",
+      "emoji": "🧮"
+    },
+    {
+      "id": "equation",
+      "nom": "Équation",
+      "emoji": "🟰"
+    },
+    {
+      "id": "maths",
+      "nom": "Maths",
+      "emoji": "➗"
+    },
+    {
+      "id": "alphabet",
+      "nom": "Alphabet",
+      "emoji": "🔤"
+    },
+    {
+      "id": "encre",
+      "nom": "Encre",
+      "emoji": "🖋️"
+    },
+    {
+      "id": "machine-a-ecrire",
+      "nom": "Machine à écrire",
+      "emoji": "⌨️"
+    },
+    {
+      "id": "touche",
+      "nom": "Touche",
+      "emoji": "🔘"
+    },
+    {
+      "id": "clavier",
+      "nom": "Clavier",
+      "emoji": "⌨️"
+    },
+    {
+      "id": "donnees",
+      "nom": "Données",
+      "emoji": "🗄️"
+    },
+    {
+      "id": "programme",
+      "nom": "Programme",
+      "emoji": "💾"
+    },
+    {
+      "id": "algorithme",
+      "nom": "Algorithme",
+      "emoji": "🧭"
+    },
+    {
+      "id": "apprentissage",
+      "nom": "Apprentissage",
+      "emoji": "🎓"
+    },
+    {
+      "id": "reseau-neuronal",
+      "nom": "Réseau neuronal",
+      "emoji": "🕸️"
+    },
+    {
+      "id": "ia",
+      "nom": "IA",
+      "emoji": "🤖"
+    },
+    {
+      "id": "maladie",
+      "nom": "Maladie",
+      "emoji": "🤒"
+    },
+    {
+      "id": "virus",
+      "nom": "Virus",
+      "emoji": "🦠"
+    },
+    {
+      "id": "supercalculateur",
+      "nom": "Supercalculateur",
+      "emoji": "🖥️"
+    },
+    {
+      "id": "virtuel",
+      "nom": "Virtuel",
+      "emoji": "🌐"
+    },
+    {
+      "id": "monde-virtuel",
+      "nom": "Monde virtuel",
+      "emoji": "🪐"
+    },
+    {
+      "id": "lyoko",
+      "nom": "Lyoko",
+      "emoji": "🌍"
+    },
+    {
+      "id": "scanner",
+      "nom": "Scanner",
+      "emoji": "📡"
+    },
+    {
+      "id": "hologramme",
+      "nom": "Hologramme",
+      "emoji": "👁️"
+    },
+    {
+      "id": "tour-activee",
+      "nom": "Tour activée",
+      "emoji": "🔴"
+    },
+    {
+      "id": "xana",
+      "nom": "Xana",
+      "emoji": "👁️"
     }
   ],
   "combinaisons": {
@@ -2464,6 +2629,7 @@
     "espace+humain": "astronaute",
     "espace+vie": "alien",
     "animal+temps": "dinosaure",
+    "lezard+temps": "dinosaure",
     "lune+soleil": "eclipse",
     "energie+etoile": "magie",
     "animal+feu": "dragon",
@@ -2487,6 +2653,7 @@
     "bois+plante": "vigne",
     "fleur+printemps": "tulipe",
     "ocean+poisson": "baleine",
+    "mer+poisson": "baleine",
     "air+poisson": "dauphin",
     "poisson+sable": "crabe",
     "herbe+vache": "taureau",
@@ -2537,6 +2704,7 @@
     "fleur+maison": "jardin",
     "feu+maison": "cuisine",
     "bois+tissu": "lit",
+    "maison+tissu": "lit",
     "bois+bois": "table",
     "bois+table": "chaise",
     "ampoule+maison": "lampe",
@@ -2665,6 +2833,7 @@
     "air+pression": "bourrasque",
     "cristal+feu": "prisme",
     "cristal+terre": "mine",
+    "montagne+outil": "mine",
     "eau+energie": "courant",
     "glacier+glacier": "banquise",
     "ete+ete": "canicule",
@@ -2673,6 +2842,40 @@
     "ete+etoile": "nuit-ete",
     "air+ciel": "atmosphere",
     "colline+energie": "seisme",
-    "energie+sol": "seisme"
+    "energie+sol": "seisme",
+    "pression+source": "jet",
+    "main+roche": "statue",
+    "statue+village": "place",
+    "jet+place": "fontaine",
+    "idee+mot": "nombre",
+    "lettre+nombre": "chiffre",
+    "nombre+nombre": "addition",
+    "dessin+idee": "forme",
+    "forme+nombre": "geometrie",
+    "addition+idee": "calcul",
+    "calcul+lettre": "equation",
+    "equation+geometrie": "maths",
+    "lettre+lettre": "alphabet",
+    "charbon+eau": "encre",
+    "alphabet+metal": "machine-a-ecrire",
+    "machine-a-ecrire+main": "touche",
+    "ordinateur+touche": "clavier",
+    "livre+ordinateur": "donnees",
+    "langage+ordinateur": "programme",
+    "maths+programme": "algorithme",
+    "cerveau+livre": "apprentissage",
+    "algorithme+cerveau": "reseau-neuronal",
+    "donnees+reseau-neuronal": "ia",
+    "ombre+vie": "maladie",
+    "maladie+programme": "virus",
+    "energie+ordinateur": "supercalculateur",
+    "ordinateur+reve": "virtuel",
+    "planete+virtuel": "monde-virtuel",
+    "monde-virtuel+tour": "lyoko",
+    "humain+ordinateur": "scanner",
+    "lumiere+ordinateur": "hologramme",
+    "tour+virus": "tour-activee",
+    "ia+virus": "xana",
+    "lyoko+supercalculateur": "xana"
   }
 }

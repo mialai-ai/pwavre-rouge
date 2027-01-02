@@ -243,7 +243,7 @@ trou-noir | Trou noir | 🕳️ | etoile + ombre ; energie + espace
 satellite | Satellite | 🛰️ | fusee + espace
 astronaute | Astronaute | 🧑‍🚀 | humain + espace
 alien | Alien | 👽 | vie + espace
-dinosaure | Dinosaure | 🦕 | animal + temps
+dinosaure | Dinosaure | 🦕 | animal + temps ; lezard + temps
 eclipse | Éclipse | 🌑 | lune + soleil
 magie | Magie | ✨ | energie + etoile
 dragon | Dragon | 🐉 | animal + feu
@@ -266,7 +266,7 @@ prairie | Prairie | 🌾 | herbe + herbe
 bois | Bois | 🪵 | branche + branche
 vigne | Vigne | 🍇 | plante + bois
 tulipe | Tulipe | 🌷 | fleur + printemps
-baleine | Baleine | 🐋 | poisson + ocean
+baleine | Baleine | 🐋 | poisson + ocean ; poisson + mer
 dauphin | Dauphin | 🐬 | poisson + air
 crabe | Crabe | 🦀 | poisson + sable
 taureau | Taureau | 🐂 | vache + herbe
@@ -316,7 +316,7 @@ maison | Maison | 🏠 | mur + bois
 fenetre | Fenêtre | 🪟 | verre + maison
 jardin | Jardin | 🌻 | maison + fleur
 cuisine | Cuisine | 🍳 | maison + feu
-lit | Lit | 🛏️ | bois + tissu
+lit | Lit | 🛏️ | bois + tissu ; tissu + maison
 table | Table | 🪑 | bois + bois
 chaise | Chaise | 🪑 | table + bois
 lampe | Lampe | 🛋️ | ampoule + maison
@@ -422,7 +422,7 @@ explosion | Explosion | 💥 | feu + pression ; energie + energie
 roche | Roche | 🪨 | terre + pression
 bourrasque | Bourrasque | 💨 | air + pression
 prisme | Prisme | 🔺 | feu + cristal
-mine | Mine | ⛏️ | terre + cristal
+mine | Mine | ⛏️ | terre + cristal ; montagne + outil
 courant | Courant | 🌊 | eau + energie
 banquise | Banquise | 🧊 | glacier + glacier
 canicule | Canicule | 🥵 | ete + ete ; energie + ete
@@ -430,3 +430,36 @@ massif | Massif | ⛰️ | colline + colline
 nuit-ete | Nuit d'été | 🌌 | ete + etoile
 atmosphere | Atmosphère | 🌍 | air + ciel
 seisme | Séisme | 🌍 | colline + energie ; energie + sol
+jet | Jet d'eau | ⛲ | source + pression
+statue | Statue | 🗿 | roche + main
+place | Place | 🏛️ | village + statue
+fontaine | Fontaine | ⛲ | jet + place
+nombre | Nombre | 🔢 | idee + mot
+chiffre | Chiffre | 7️⃣ | nombre + lettre
+addition | Addition | ➕ | nombre + nombre
+forme | Forme | 🔷 | dessin + idee
+geometrie | Géométrie | 📐 | forme + nombre
+calcul | Calcul | 🧮 | addition + idee
+equation | Équation | 🟰 | calcul + lettre
+maths | Maths | ➗ | equation + geometrie
+alphabet | Alphabet | 🔤 | lettre + lettre
+encre | Encre | 🖋️ | charbon + eau
+machine-a-ecrire | Machine à écrire | ⌨️ | alphabet + metal
+touche | Touche | 🔘 | machine-a-ecrire + main
+clavier | Clavier | ⌨️ | touche + ordinateur
+donnees | Données | 🗄️ | ordinateur + livre
+programme | Programme | 💾 | ordinateur + langage
+algorithme | Algorithme | 🧭 | programme + maths
+apprentissage | Apprentissage | 🎓 | cerveau + livre
+reseau-neuronal | Réseau neuronal | 🕸️ | algorithme + cerveau
+ia | IA | 🤖 | reseau-neuronal + donnees
+maladie | Maladie | 🤒 | vie + ombre
+virus | Virus | 🦠 | programme + maladie
+supercalculateur | Supercalculateur | 🖥️ | ordinateur + energie
+virtuel | Virtuel | 🌐 | ordinateur + reve
+monde-virtuel | Monde virtuel | 🪐 | virtuel + planete
+lyoko | Lyoko | 🌍 | monde-virtuel + tour
+scanner | Scanner | 📡 | ordinateur + humain
+hologramme | Hologramme | 👁️ | lumiere + ordinateur
+tour-activee | Tour activée | 🔴 | tour + virus
+xana | Xana | 👁️ | ia + virus ; supercalculateur + lyoko
