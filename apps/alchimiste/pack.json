@@ -3171,6 +3171,46 @@
       "id": "pingouin-mecanique",
       "nom": "Pingouin mécanique",
       "emoji": "🤖"
+    },
+    {
+      "id": "becasse",
+      "nom": "Bécasse",
+      "emoji": "🐦"
+    },
+    {
+      "id": "boue-gelee",
+      "nom": "Boue gelée",
+      "emoji": "🧊"
+    },
+    {
+      "id": "tortue-de-mer",
+      "nom": "Tortue de mer",
+      "emoji": "🐢"
+    },
+    {
+      "id": "canyon",
+      "nom": "Canyon",
+      "emoji": "🏜️"
+    },
+    {
+      "id": "banc-de-baleines",
+      "nom": "Banc de baleines",
+      "emoji": "🐋"
+    },
+    {
+      "id": "bebe-tortue",
+      "nom": "Bébé tortue",
+      "emoji": "🐢"
+    },
+    {
+      "id": "tortue-ninja",
+      "nom": "Tortue ninja",
+      "emoji": "🐢"
+    },
+    {
+      "id": "double-arc-en-ciel",
+      "nom": "Double arc-en-ciel",
+      "emoji": "🌈"
     }
   ],
   "combinaisons": {
@@ -3185,6 +3225,7 @@
     "air+boue": "poussiere",
     "eau+lave": "pierre",
     "lave+terre": "pierre",
+    "lave+pluie": "pierre",
     "air+pierre": "sable",
     "poussiere+poussiere": "sable",
     "pierre+poussiere": "sable",
@@ -3236,6 +3277,7 @@
     "pression+verre": "cristal",
     "cristal+soleil": "gemme",
     "cristal+eau": "gemme",
+    "arc-en-ciel+pierre": "gemme",
     "sable+verre": "temps",
     "jour+nuit": "temps",
     "etoile+lune": "temps",
@@ -3289,6 +3331,7 @@
     "boue+sable": "argile",
     "boue+vent": "argile",
     "boue+soleil": "argile",
+    "boue+pierre": "argile",
     "pluie+terre": "graine",
     "eau+graine": "plante",
     "graine+pluie": "plante",
@@ -3416,6 +3459,7 @@
     "air+langage": "mot",
     "mot+temps": "histoire",
     "arc-en-ciel+lumiere": "couleur",
+    "arc-en-ciel+soleil": "couleur",
     "couleur+eau": "peinture",
     "lune+metal": "argent",
     "gemme+metal": "or",
@@ -3549,6 +3593,7 @@
     "ciel+lumiere": "paradis",
     "humain+montagne": "geant",
     "mer+soleil": "sel",
+    "feu+mer": "sel",
     "montagne+ombre": "grotte",
     "montagne+pression": "grotte",
     "animal+eau": "poisson",
@@ -3721,6 +3766,7 @@
     "pluie+sol": "flaque",
     "neige+sol": "sol-enneige",
     "neige+terre": "sol-enneige",
+    "neige+pergelisol": "sol-enneige",
     "neige+nuage": "chute-de-neige",
     "ciel+neige": "chute-de-neige",
     "glace+sol": "patinoire",
@@ -3740,9 +3786,11 @@
     "brouillard+eau": "rosee",
     "air+cristal": "flocon",
     "eau+tempete": "inondation",
+    "fonte+fonte": "inondation",
     "tempete+terre": "erosion",
     "pierre+tempete": "erosion",
     "pierre+vent": "erosion",
+    "eau+pierre": "erosion",
     "air+tempete": "ouragan",
     "tempete+tempete": "ouragan",
     "tempete+vent": "ouragan",
@@ -3763,6 +3811,7 @@
     "eau+pression": "geyser",
     "pierre+vapeur": "geyser",
     "lave+vapeur": "geyser",
+    "sol+vapeur": "geyser",
     "feu+pression": "explosion",
     "energie+energie": "explosion",
     "atome+pression": "explosion",
@@ -3872,6 +3921,7 @@
     "atmosphere+ete": "chaleur",
     "atmosphere+feu": "chaleur",
     "atmosphere+jour": "chaleur",
+    "pierre+soleil": "chaleur",
     "eau+glacier": "iceberg",
     "banquise+eau": "iceberg",
     "banquise+glacier": "iceberg",
@@ -3881,6 +3931,7 @@
     "eau+etoile-filante": "voeu",
     "eau+tonnerre": "orage",
     "fonte+foudre": "orage",
+    "foudre+pluie": "orage",
     "eau+ouragan": "tsunami",
     "eau+vague": "tsunami",
     "baleine+seisme": "tsunami",
@@ -3914,6 +3965,7 @@
     "bacterie+baleine": "epidemie",
     "courant+maladie": "epidemie",
     "maladie+maladie": "epidemie",
+    "colonie+colonie": "epidemie",
     "bacterie+montagne": "lichen",
     "bacterie+pierre": "lichen",
     "bacterie+statue": "lichen",
@@ -4001,6 +4053,7 @@
     "idee+mer": "voyage",
     "idee+ocean": "voyage",
     "baleine+cerveau": "chant-de-baleine",
+    "baleine+vent": "chant-de-baleine",
     "baleine+poisson": "requin-baleine",
     "animal+poisson": "loutre",
     "moteur+pression": "turbine",
@@ -4015,6 +4068,7 @@
     "colline+sol": "butte",
     "baleine+ocean": "baleine-bleue",
     "baleine+mer": "baleine-bleue",
+    "baleine+fonte": "baleine-bleue",
     "glace+pluie": "grele",
     "glace+idee": "igloo",
     "cerveau+feu": "fievre",
@@ -4023,6 +4077,7 @@
     "banquise+banquise": "antarctique",
     "banquise+pingouin": "antarctique",
     "glacier+pingouin": "antarctique",
+    "pergelisol+pergelisol": "antarctique",
     "grenouille+grenouille": "coassement",
     "golem+grenouille": "troll",
     "grenouille+ver-de-terre": "chaine-alimentaire",
@@ -4049,6 +4104,7 @@
     "idee+sable": "chateau-de-sable",
     "ete+idee": "vacances",
     "cheval+cheval": "troupeau",
+    "meute+meute": "troupeau",
     "cheval+ete": "mustang",
     "cheval+ocean": "hippocampe",
     "bacterie+moteur": "biocarburant",
@@ -4057,7 +4113,9 @@
     "animal+ile": "dodo",
     "ile+mer": "archipel",
     "baleine+cendre": "baleine-grise",
+    "baleine+poussiere": "baleine-grise",
     "cerveau+pingouin": "manchot",
+    "oiseau+pergelisol": "manchot",
     "gadoue+pingouin": "glissade",
     "lame+pierre": "aiguisage",
     "golem+lame": "guerrier-de-pierre",
@@ -4114,6 +4172,17 @@
     "temps+vie": "mort",
     "humain+maladie": "mort",
     "ombre+squelette": "mort",
-    "pingouin+robot": "pingouin-mecanique"
+    "pingouin+robot": "pingouin-mecanique",
+    "gadoue+oiseau": "becasse",
+    "gadoue+pergelisol": "boue-gelee",
+    "baleine+tortue": "tortue-de-mer",
+    "requin-baleine+tortue": "tortue-de-mer",
+    "erosion+erosion": "canyon",
+    "baleineau+meute": "banc-de-baleines",
+    "baleine+meute": "banc-de-baleines",
+    "baleine+requin-baleine": "banc-de-baleines",
+    "tortue+tortue": "bebe-tortue",
+    "energie+tortue": "tortue-ninja",
+    "arc-en-ciel+arc-en-ciel": "double-arc-en-ciel"
   }
 }
