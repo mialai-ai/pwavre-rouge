@@ -94,7 +94,10 @@ test("aucune ressource externe dans le code des applications", () => {
         // Métadonnées SEO seulement (canonical, Open Graph, JSON-LD) :
         // adresses du site lui-même et contexte schema.org, jamais chargées.
         .replaceAll("https://mialai-ai.github.io/pwavre-rouge", "")
-        .replaceAll("https://schema.org", "");
+        .replaceAll("https://schema.org", "")
+        // Seule exception réseau : le point de collecte des combinaisons
+        // inconnues d'Alchimiste, demandé par Miai, désactivable en un clic.
+        .replaceAll("https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/", "");
       assert.ok(!/https?:\/\//.test(code),
         `${dossier}/${fichier} référence une ressource externe`);
       assert.ok(!/goatcounter|analytics/i.test(code),
