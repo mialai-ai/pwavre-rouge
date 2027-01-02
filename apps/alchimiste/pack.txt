@@ -3,57 +3,57 @@ feu | Feu | 🔥 | départ
 terre | Terre | 🌍 | départ
 air | Air | 💨 | départ
 vapeur | Vapeur | ♨️ | eau + feu
-boue | Boue | 🟤 | eau + terre
+boue | Boue | 🟤 | eau + terre ; terre + vapeur
 lave | Lave | 🌋 | feu + terre
 pluie | Pluie | 🌧️ | eau + air
-energie | Énergie | ⚡ | feu + air
-poussiere | Poussière | 🌫️ | terre + air
+energie | Énergie | ⚡ | feu + air ; feu + vapeur
+poussiere | Poussière | 🌫️ | terre + air ; air + boue
 pierre | Pierre | 🪨 | lave + eau
 sable | Sable | 🏖️ | pierre + air
 verre | Verre | 🪟 | sable + feu
 metal | Métal | ⚙️ | pierre + feu
-nuage | Nuage | ☁️ | vapeur + air
-brouillard | Brouillard | 🌁 | nuage + terre
+nuage | Nuage | ☁️ | vapeur + air ; vapeur + vapeur ; eau + vapeur
+brouillard | Brouillard | 🌁 | nuage + terre ; boue + nuage ; pluie + vapeur
 glace | Glace | 🧊 | eau + eau
-neige | Neige | ❄️ | nuage + glace
+neige | Neige | ❄️ | nuage + glace ; eau + glace ; air + glace
 vent | Vent | 🌬️ | air + air
-tempete | Tempête | ⛈️ | vent + pluie
-foudre | Foudre | 🌩️ | nuage + energie
-soleil | Soleil | ☀️ | feu + energie
+tempete | Tempête | ⛈️ | vent + pluie ; vent + vent ; vapeur + vent ; air + vent ; nuage + vent ; nuage + nuage ; air + pluie
+foudre | Foudre | 🌩️ | nuage + energie ; feu + nuage ; feu + tempete
+soleil | Soleil | ☀️ | feu + energie ; feu + feu
 ciel | Ciel | 🌌 | air + nuage
-arc-en-ciel | Arc-en-ciel | 🌈 | pluie + soleil
+arc-en-ciel | Arc-en-ciel | 🌈 | pluie + soleil ; feu + pluie ; eau + soleil
 lune | Lune | 🌙 | pierre + ciel
 etoile | Étoile | ⭐ | ciel + energie
-nuit | Nuit | 🌃 | ciel + lune
-jour | Jour | 🌅 | soleil + ciel
-aube | Aube | 🌄 | nuit + soleil
+nuit | Nuit | 🌃 | ciel + lune ; terre + lune
+jour | Jour | 🌅 | soleil + ciel ; air + soleil
+aube | Aube | 🌄 | nuit + soleil ; eau + jour
 pression | Pression | 🗜️ | pierre + terre
 cristal | Cristal | 🔮 | verre + pression
-gemme | Gemme | 💎 | cristal + soleil
+gemme | Gemme | 💎 | cristal + soleil ; eau + cristal
 temps | Temps | ⏳ | sable + verre
 lumiere | Lumière | 💡 | soleil + verre
-ombre | Ombre | 🌑 | lumiere + terre
+ombre | Ombre | 🌑 | lumiere + terre ; terre + nuit
 montagne | Montagne | ⛰️ | pierre + pierre
 volcan | Volcan | 🌋 | montagne + lave
 cendre | Cendre | 🌫️ | lave + air
 lac | Lac | 🏞️ | pluie + montagne
 mer | Mer | 🌊 | eau + pluie
-ocean | Océan | 🌊 | mer + mer
-vague | Vague | 🌊 | mer + vent
+ocean | Océan | 🌊 | mer + mer ; eau + mer
+vague | Vague | 🌊 | mer + vent ; eau + vent ; mer + nuage
 plage | Plage | 🏖️ | sable + mer
 ile | Île | 🏝️ | terre + mer
 riviere | Rivière | 🏞️ | lac + montagne
 cascade | Cascade | 💦 | riviere + montagne
 source | Source | 💧 | montagne + eau
 sol | Sol | 🟫 | terre + terre
-desert | Désert | 🏜️ | sable + sable
+desert | Désert | 🏜️ | sable + sable ; terre + sable ; terre + soleil
 oasis | Oasis | 🌴 | desert + eau
-glacier | Glacier | 🧊 | montagne + glace
-avalanche | Avalanche | 🏔️ | neige + montagne
-marais | Marais | 🐸 | boue + eau
-argile | Argile | 🧱 | boue + sable
+glacier | Glacier | 🧊 | montagne + glace ; glace + glace
+avalanche | Avalanche | 🏔️ | neige + montagne ; neige + neige
+marais | Marais | 🐸 | boue + eau ; boue + vapeur
+argile | Argile | 🧱 | boue + sable ; boue + vent
 graine | Graine | 🌱 | pluie + terre
-plante | Plante | 🌿 | graine + eau
+plante | Plante | 🌿 | graine + eau ; graine + pluie
 herbe | Herbe | 🌱 | plante + terre
 fleur | Fleur | 🌸 | plante + soleil
 arbre | Arbre | 🌳 | plante + temps
@@ -144,8 +144,8 @@ sang | Sang | 🩸 | coeur + eau
 peau | Peau | 🧴 | humain + soleil
 oeil | Œil | 👁️ | humain + lumiere
 idee | Idée | 💡 | cerveau + lumiere
-reve | Rêve | 💭 | humain + nuit
-sommeil | Sommeil | 😴 | humain + ombre
+reve | Rêve | 💭 | humain + nuit ; eau + nuit
+sommeil | Sommeil | 😴 | humain + ombre ; air + nuit
 amour | Amour | 💖 | coeur + coeur
 musique | Musique | 🎵 | humain + vent
 danse | Danse | 💃 | musique + humain
@@ -177,7 +177,7 @@ train | Train | 🚂 | metal + vapeur
 avion | Avion | ✈️ | metal + air
 helicoptere | Hélicoptère | 🚁 | avion + vent
 fusee | Fusée | 🚀 | avion + feu
-electricite | Électricité | ⚡ | foudre + metal
+electricite | Électricité | ⚡ | foudre + metal ; eau + foudre
 ampoule | Ampoule | 💡 | verre + electricite
 pile | Pile | 🔋 | electricite + metal
 silicium | Silicium | 💠 | sable + electricite
@@ -235,8 +235,8 @@ venus | Vénus | 🟠 | planete + nuage
 jupiter | Jupiter | 🪐 | planete + tempete
 anneau | Anneau | 💍 | or + or
 saturne | Saturne | 🪐 | planete + anneau
-comete | Comète | ☄️ | etoile + glace
-meteorite | Météorite | ☄️ | pierre + espace
+comete | Comète | ☄️ | etoile + glace ; feu + etoile
+meteorite | Météorite | ☄️ | pierre + espace ; terre + etoile
 galaxie | Galaxie | 🌌 | etoile + etoile
 univers | Univers | 🌌 | galaxie + espace
 trou-noir | Trou noir | 🕳️ | etoile + ombre
@@ -320,7 +320,7 @@ lit | Lit | 🛏️ | bois + tissu
 table | Table | 🪑 | bois + bois
 chaise | Chaise | 🪑 | table + bois
 lampe | Lampe | 🛋️ | ampoule + maison
-feu-de-camp | Feu de camp | 🏕️ | charbon + bois
+feu-de-camp | Feu de camp | 🏕️ | charbon + bois ; feu + nuit
 village | Village | 🏘️ | maison + maison
 ville | Ville | 🏙️ | village + village
 chateau | Château | 🏰 | maison + pierre
@@ -378,3 +378,48 @@ experience | Expérience | 🧪 | science + eau
 laboratoire | Laboratoire | 🧪 | maison + science
 vin | Vin | 🍷 | raisin + temps
 cannelle | Cannelle | 🪵 | ecorce + sucre
+bonhomme-de-neige | Bonhomme de neige | ⛄ | glace + neige
+brume | Brume | 🌫️ | glace + vapeur ; neige + vapeur ; brouillard + brouillard ; feu + brouillard
+gadoue | Gadoue | 🟤 | boue + neige ; boue + glace
+fonte | Fonte | 💧 | feu + glace ; feu + neige
+colline | Colline | 🌄 | sol + sol ; sol + terre
+flamme | Flamme | 🔥 | feu + vent
+averse | Averse | 🌦️ | boue + ciel ; ciel + eau ; eau + nuage
+ciel-gris | Ciel gris | ☁️ | ciel + nuage
+pergelisol | Pergélisol | 🧊 | glace + terre
+blizzard | Blizzard | 🌨️ | neige + vent ; glace + vent ; air + neige
+neige-fondue | Neige fondue | 💧 | eau + neige
+brume-marine | Brume marine | 🌫️ | mer + vapeur
+horizon | Horizon | 🌅 | ciel + mer
+continent | Continent | 🗺️ | ile + terre
+flaque | Flaque | 💧 | eau + sol
+sol-enneige | Sol enneigé | ❄️ | neige + sol ; terre + neige
+chute-de-neige | Chute de neige | 🌨️ | neige + nuage ; ciel + neige
+patinoire | Patinoire | ⛸️ | glace + sol
+dune | Dune | 🏜️ | terre + vent ; air + sable
+vase | Vase | 🟤 | eau + sable
+aquarium | Aquarium | 🐠 | eau + verre
+verre-fondu | Verre fondu | 🫠 | feu + verre
+terrarium | Terrarium | 🌱 | terre + verre
+rouille | Rouille | 🟠 | eau + metal
+forge | Forge | ⚒️ | feu + metal
+rosee | Rosée | 💧 | eau + brouillard
+flocon | Flocon | ❄️ | air + cristal
+inondation | Inondation | 🌊 | eau + tempete
+erosion | Érosion | 🏜️ | terre + tempete
+ouragan | Ouragan | 🌀 | air + tempete
+plasma | Plasma | 🔆 | feu + foudre
+fulgurite | Fulgurite | ⚡ | terre + foudre
+tonnerre | Tonnerre | 🌩️ | air + foudre
+maree | Marée | 🌊 | eau + lune
+lune-rousse | Lune rousse | 🌕 | feu + lune
+clair-de-lune | Clair de lune | 🌙 | air + lune
+etoile-de-mer | Étoile de mer | ⭐ | eau + etoile
+etoile-filante | Étoile filante | 🌠 | air + etoile
+matin | Matin | 🌄 | feu + jour ; terre + jour ; air + jour
+geyser | Geyser | ⛲ | eau + pression
+explosion | Explosion | 💥 | feu + pression
+roche | Roche | 🪨 | terre + pression
+bourrasque | Bourrasque | 💨 | air + pression
+prisme | Prisme | 🔺 | feu + cristal
+mine | Mine | ⛏️ | terre + cristal

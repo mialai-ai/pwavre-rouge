@@ -1906,47 +1906,300 @@
       "id": "cannelle",
       "nom": "Cannelle",
       "emoji": "🪵"
+    },
+    {
+      "id": "bonhomme-de-neige",
+      "nom": "Bonhomme de neige",
+      "emoji": "⛄"
+    },
+    {
+      "id": "brume",
+      "nom": "Brume",
+      "emoji": "🌫️"
+    },
+    {
+      "id": "gadoue",
+      "nom": "Gadoue",
+      "emoji": "🟤"
+    },
+    {
+      "id": "fonte",
+      "nom": "Fonte",
+      "emoji": "💧"
+    },
+    {
+      "id": "colline",
+      "nom": "Colline",
+      "emoji": "🌄"
+    },
+    {
+      "id": "flamme",
+      "nom": "Flamme",
+      "emoji": "🔥"
+    },
+    {
+      "id": "averse",
+      "nom": "Averse",
+      "emoji": "🌦️"
+    },
+    {
+      "id": "ciel-gris",
+      "nom": "Ciel gris",
+      "emoji": "☁️"
+    },
+    {
+      "id": "pergelisol",
+      "nom": "Pergélisol",
+      "emoji": "🧊"
+    },
+    {
+      "id": "blizzard",
+      "nom": "Blizzard",
+      "emoji": "🌨️"
+    },
+    {
+      "id": "neige-fondue",
+      "nom": "Neige fondue",
+      "emoji": "💧"
+    },
+    {
+      "id": "brume-marine",
+      "nom": "Brume marine",
+      "emoji": "🌫️"
+    },
+    {
+      "id": "horizon",
+      "nom": "Horizon",
+      "emoji": "🌅"
+    },
+    {
+      "id": "continent",
+      "nom": "Continent",
+      "emoji": "🗺️"
+    },
+    {
+      "id": "flaque",
+      "nom": "Flaque",
+      "emoji": "💧"
+    },
+    {
+      "id": "sol-enneige",
+      "nom": "Sol enneigé",
+      "emoji": "❄️"
+    },
+    {
+      "id": "chute-de-neige",
+      "nom": "Chute de neige",
+      "emoji": "🌨️"
+    },
+    {
+      "id": "patinoire",
+      "nom": "Patinoire",
+      "emoji": "⛸️"
+    },
+    {
+      "id": "dune",
+      "nom": "Dune",
+      "emoji": "🏜️"
+    },
+    {
+      "id": "vase",
+      "nom": "Vase",
+      "emoji": "🟤"
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium",
+      "emoji": "🐠"
+    },
+    {
+      "id": "verre-fondu",
+      "nom": "Verre fondu",
+      "emoji": "🫠"
+    },
+    {
+      "id": "terrarium",
+      "nom": "Terrarium",
+      "emoji": "🌱"
+    },
+    {
+      "id": "rouille",
+      "nom": "Rouille",
+      "emoji": "🟠"
+    },
+    {
+      "id": "forge",
+      "nom": "Forge",
+      "emoji": "⚒️"
+    },
+    {
+      "id": "rosee",
+      "nom": "Rosée",
+      "emoji": "💧"
+    },
+    {
+      "id": "flocon",
+      "nom": "Flocon",
+      "emoji": "❄️"
+    },
+    {
+      "id": "inondation",
+      "nom": "Inondation",
+      "emoji": "🌊"
+    },
+    {
+      "id": "erosion",
+      "nom": "Érosion",
+      "emoji": "🏜️"
+    },
+    {
+      "id": "ouragan",
+      "nom": "Ouragan",
+      "emoji": "🌀"
+    },
+    {
+      "id": "plasma",
+      "nom": "Plasma",
+      "emoji": "🔆"
+    },
+    {
+      "id": "fulgurite",
+      "nom": "Fulgurite",
+      "emoji": "⚡"
+    },
+    {
+      "id": "tonnerre",
+      "nom": "Tonnerre",
+      "emoji": "🌩️"
+    },
+    {
+      "id": "maree",
+      "nom": "Marée",
+      "emoji": "🌊"
+    },
+    {
+      "id": "lune-rousse",
+      "nom": "Lune rousse",
+      "emoji": "🌕"
+    },
+    {
+      "id": "clair-de-lune",
+      "nom": "Clair de lune",
+      "emoji": "🌙"
+    },
+    {
+      "id": "etoile-de-mer",
+      "nom": "Étoile de mer",
+      "emoji": "⭐"
+    },
+    {
+      "id": "etoile-filante",
+      "nom": "Étoile filante",
+      "emoji": "🌠"
+    },
+    {
+      "id": "matin",
+      "nom": "Matin",
+      "emoji": "🌄"
+    },
+    {
+      "id": "geyser",
+      "nom": "Geyser",
+      "emoji": "⛲"
+    },
+    {
+      "id": "explosion",
+      "nom": "Explosion",
+      "emoji": "💥"
+    },
+    {
+      "id": "roche",
+      "nom": "Roche",
+      "emoji": "🪨"
+    },
+    {
+      "id": "bourrasque",
+      "nom": "Bourrasque",
+      "emoji": "💨"
+    },
+    {
+      "id": "prisme",
+      "nom": "Prisme",
+      "emoji": "🔺"
+    },
+    {
+      "id": "mine",
+      "nom": "Mine",
+      "emoji": "⛏️"
     }
   ],
   "combinaisons": {
     "eau+feu": "vapeur",
     "eau+terre": "boue",
+    "terre+vapeur": "boue",
     "feu+terre": "lave",
     "air+eau": "pluie",
     "air+feu": "energie",
+    "feu+vapeur": "energie",
     "air+terre": "poussiere",
+    "air+boue": "poussiere",
     "eau+lave": "pierre",
     "air+pierre": "sable",
     "feu+sable": "verre",
     "feu+pierre": "metal",
     "air+vapeur": "nuage",
+    "vapeur+vapeur": "nuage",
+    "eau+vapeur": "nuage",
     "nuage+terre": "brouillard",
+    "boue+nuage": "brouillard",
+    "pluie+vapeur": "brouillard",
     "eau+eau": "glace",
     "glace+nuage": "neige",
+    "eau+glace": "neige",
+    "air+glace": "neige",
     "air+air": "vent",
     "pluie+vent": "tempete",
+    "vent+vent": "tempete",
+    "vapeur+vent": "tempete",
+    "air+vent": "tempete",
+    "nuage+vent": "tempete",
+    "nuage+nuage": "tempete",
+    "air+pluie": "tempete",
     "energie+nuage": "foudre",
+    "feu+nuage": "foudre",
+    "feu+tempete": "foudre",
     "energie+feu": "soleil",
+    "feu+feu": "soleil",
     "air+nuage": "ciel",
     "pluie+soleil": "arc-en-ciel",
+    "feu+pluie": "arc-en-ciel",
+    "eau+soleil": "arc-en-ciel",
     "ciel+pierre": "lune",
     "ciel+energie": "etoile",
     "ciel+lune": "nuit",
+    "lune+terre": "nuit",
     "ciel+soleil": "jour",
+    "air+soleil": "jour",
     "nuit+soleil": "aube",
+    "eau+jour": "aube",
     "pierre+terre": "pression",
     "pression+verre": "cristal",
     "cristal+soleil": "gemme",
+    "cristal+eau": "gemme",
     "sable+verre": "temps",
     "soleil+verre": "lumiere",
     "lumiere+terre": "ombre",
+    "nuit+terre": "ombre",
     "pierre+pierre": "montagne",
     "lave+montagne": "volcan",
     "air+lave": "cendre",
     "montagne+pluie": "lac",
     "eau+pluie": "mer",
     "mer+mer": "ocean",
+    "eau+mer": "ocean",
     "mer+vent": "vague",
+    "eau+vent": "vague",
+    "mer+nuage": "vague",
     "mer+sable": "plage",
     "mer+terre": "ile",
     "lac+montagne": "riviere",
@@ -1954,13 +2207,20 @@
     "eau+montagne": "source",
     "terre+terre": "sol",
     "sable+sable": "desert",
+    "sable+terre": "desert",
+    "soleil+terre": "desert",
     "desert+eau": "oasis",
     "glace+montagne": "glacier",
+    "glace+glace": "glacier",
     "montagne+neige": "avalanche",
+    "neige+neige": "avalanche",
     "boue+eau": "marais",
+    "boue+vapeur": "marais",
     "boue+sable": "argile",
+    "boue+vent": "argile",
     "pluie+terre": "graine",
     "eau+graine": "plante",
+    "graine+pluie": "plante",
     "plante+terre": "herbe",
     "plante+soleil": "fleur",
     "plante+temps": "arbre",
@@ -2052,7 +2312,9 @@
     "humain+lumiere": "oeil",
     "cerveau+lumiere": "idee",
     "humain+nuit": "reve",
+    "eau+nuit": "reve",
     "humain+ombre": "sommeil",
+    "air+nuit": "sommeil",
     "coeur+coeur": "amour",
     "humain+vent": "musique",
     "humain+musique": "danse",
@@ -2085,6 +2347,7 @@
     "avion+vent": "helicoptere",
     "avion+feu": "fusee",
     "foudre+metal": "electricite",
+    "eau+foudre": "electricite",
     "electricite+verre": "ampoule",
     "electricite+metal": "pile",
     "electricite+sable": "silicium",
@@ -2143,7 +2406,9 @@
     "or+or": "anneau",
     "anneau+planete": "saturne",
     "etoile+glace": "comete",
+    "etoile+feu": "comete",
     "espace+pierre": "meteorite",
+    "etoile+terre": "meteorite",
     "etoile+etoile": "galaxie",
     "espace+galaxie": "univers",
     "etoile+ombre": "trou-noir",
@@ -2228,6 +2493,7 @@
     "bois+table": "chaise",
     "ampoule+maison": "lampe",
     "bois+charbon": "feu-de-camp",
+    "feu+nuit": "feu-de-camp",
     "maison+maison": "village",
     "village+village": "ville",
     "maison+pierre": "chateau",
@@ -2284,6 +2550,66 @@
     "eau+science": "experience",
     "maison+science": "laboratoire",
     "raisin+temps": "vin",
-    "ecorce+sucre": "cannelle"
+    "ecorce+sucre": "cannelle",
+    "glace+neige": "bonhomme-de-neige",
+    "glace+vapeur": "brume",
+    "neige+vapeur": "brume",
+    "brouillard+brouillard": "brume",
+    "brouillard+feu": "brume",
+    "boue+neige": "gadoue",
+    "boue+glace": "gadoue",
+    "feu+glace": "fonte",
+    "feu+neige": "fonte",
+    "sol+sol": "colline",
+    "sol+terre": "colline",
+    "feu+vent": "flamme",
+    "boue+ciel": "averse",
+    "ciel+eau": "averse",
+    "eau+nuage": "averse",
+    "ciel+nuage": "ciel-gris",
+    "glace+terre": "pergelisol",
+    "neige+vent": "blizzard",
+    "glace+vent": "blizzard",
+    "air+neige": "blizzard",
+    "eau+neige": "neige-fondue",
+    "mer+vapeur": "brume-marine",
+    "ciel+mer": "horizon",
+    "ile+terre": "continent",
+    "eau+sol": "flaque",
+    "neige+sol": "sol-enneige",
+    "neige+terre": "sol-enneige",
+    "neige+nuage": "chute-de-neige",
+    "ciel+neige": "chute-de-neige",
+    "glace+sol": "patinoire",
+    "terre+vent": "dune",
+    "air+sable": "dune",
+    "eau+sable": "vase",
+    "eau+verre": "aquarium",
+    "feu+verre": "verre-fondu",
+    "terre+verre": "terrarium",
+    "eau+metal": "rouille",
+    "feu+metal": "forge",
+    "brouillard+eau": "rosee",
+    "air+cristal": "flocon",
+    "eau+tempete": "inondation",
+    "tempete+terre": "erosion",
+    "air+tempete": "ouragan",
+    "feu+foudre": "plasma",
+    "foudre+terre": "fulgurite",
+    "air+foudre": "tonnerre",
+    "eau+lune": "maree",
+    "feu+lune": "lune-rousse",
+    "air+lune": "clair-de-lune",
+    "eau+etoile": "etoile-de-mer",
+    "air+etoile": "etoile-filante",
+    "feu+jour": "matin",
+    "jour+terre": "matin",
+    "air+jour": "matin",
+    "eau+pression": "geyser",
+    "feu+pression": "explosion",
+    "pression+terre": "roche",
+    "air+pression": "bourrasque",
+    "cristal+feu": "prisme",
+    "cristal+terre": "mine"
   }
 }
