@@ -507,7 +507,7 @@ locomotive | Locomotive | 🚂 | moteur + vapeur ; cendre + moteur
 baleineau | Baleineau | 🐋 | baleine + vie ; baleine + baleine
 diable-de-poussiere | Diable de poussière | 🌪️ | poussiere + vent
 photon | Photon | ✨ | atome + lumiere
-tortue | Tortue | 🐢 | animal + pierre
+tortue | Tortue | 🐢 | animal + pierre ; lezard + pierre ; lezard + eau ; lezard + mer ; lezard + sable ; lezard + ile ; poisson + plage ; oeuf + plage ; oeuf + sable ; grenouille + pierre ; animal + roche
 confusion | Confusion | 😵‍💫 | cerveau + vapeur
 equitation | Équitation | 🏇 | cerveau + cheval
 traineau | Traîneau | 🛷 | cheval + neige
