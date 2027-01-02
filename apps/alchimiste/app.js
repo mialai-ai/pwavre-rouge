@@ -82,7 +82,10 @@ function charger(brut, texteBrut) {
   $("message").textContent = Object.keys(pack.combinaisons).length
     ? `Pack « ${pack.nom} » : touchez deux éléments pour les combiner.`
     : "Pack de base seul : importez un pack d'éléments pour commencer à découvrir.";
-  sauvegarder(); afficher();
+  // Ne jamais sauvegarder ici : le préchargement du pack de base filtrerait
+  // les découverts aux 4 éléments de départ et écraserait la progression
+  // avant l'arrivée du vrai pack. Sauvegarde aux découvertes seulement.
+  afficher();
   return true;
 }
 $("recherche").addEventListener("input", afficher);
