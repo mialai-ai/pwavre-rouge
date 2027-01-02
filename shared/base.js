@@ -1,5 +1,5 @@
 // Socle commun Pwavre Rouge : thème, installation, service worker, version.
-export const VERSION = "0.15.0";
+export const VERSION = "0.15.1";
 
 const CLE_THEME = "pwavre-rouge-theme";
 const CLE_OLED = "pwavre-rouge-oled";
@@ -45,6 +45,7 @@ function brancherMenuPoints(boutonTheme) {
         <span class="etat"></span></button>
       <button type="button" data-action="theme">Thème sombre
         <span class="etat"></span></button>
+      <button type="button" data-action="partager">Partager le lien du jeu</button>
     </div>`;
   boutonTheme.after(zone);
   const bouton = zone.querySelector("button");
@@ -69,6 +70,19 @@ function brancherMenuPoints(boutonTheme) {
       const actif = document.documentElement.dataset.oled === "1";
       localStorage.setItem(CLE_OLED, actif ? "0" : "1");
       if (!actif) localStorage.setItem(CLE_THEME, "dark");
+    } else if (action === "partager") {
+      const lien = location.href;
+      const titre = document.title;
+      if (navigator.share) {
+        navigator.share({ title: titre, url: lien }).catch(() => {});
+      } else if (navigator.clipboard) {
+        const boutonPartage = panneau.querySelector('[data-action="partager"]');
+        navigator.clipboard.writeText(lien).then(() => {
+          boutonPartage.textContent = "Lien copié !";
+          setTimeout(() => { boutonPartage.textContent = "Partager le lien du jeu"; }, 2000);
+        }).catch(() => {});
+      }
+      return;
     } else if (action === "theme") {
       const sombre = document.documentElement.dataset.theme !== "dark";
       localStorage.setItem(CLE_THEME, sombre ? "dark" : "light");
