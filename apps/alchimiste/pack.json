@@ -2131,6 +2131,41 @@
       "id": "mine",
       "nom": "Mine",
       "emoji": "⛏️"
+    },
+    {
+      "id": "courant",
+      "nom": "Courant",
+      "emoji": "🌊"
+    },
+    {
+      "id": "banquise",
+      "nom": "Banquise",
+      "emoji": "🧊"
+    },
+    {
+      "id": "canicule",
+      "nom": "Canicule",
+      "emoji": "🥵"
+    },
+    {
+      "id": "massif",
+      "nom": "Massif",
+      "emoji": "⛰️"
+    },
+    {
+      "id": "nuit-ete",
+      "nom": "Nuit d'été",
+      "emoji": "🌌"
+    },
+    {
+      "id": "atmosphere",
+      "nom": "Atmosphère",
+      "emoji": "🌍"
+    },
+    {
+      "id": "seisme",
+      "nom": "Séisme",
+      "emoji": "🌍"
     }
   ],
   "combinaisons": {
@@ -2145,6 +2180,7 @@
     "air+boue": "poussiere",
     "eau+lave": "pierre",
     "air+pierre": "sable",
+    "poussiere+poussiere": "sable",
     "feu+sable": "verre",
     "feu+pierre": "metal",
     "air+vapeur": "nuage",
@@ -2165,9 +2201,12 @@
     "nuage+vent": "tempete",
     "nuage+nuage": "tempete",
     "air+pluie": "tempete",
+    "energie+vent": "tempete",
     "energie+nuage": "foudre",
     "feu+nuage": "foudre",
     "feu+tempete": "foudre",
+    "energie+tempete": "foudre",
+    "air+energie": "foudre",
     "energie+feu": "soleil",
     "feu+feu": "soleil",
     "air+nuage": "ciel",
@@ -2188,11 +2227,13 @@
     "cristal+eau": "gemme",
     "sable+verre": "temps",
     "soleil+verre": "lumiere",
+    "energie+soleil": "lumiere",
     "lumiere+terre": "ombre",
     "nuit+terre": "ombre",
     "pierre+pierre": "montagne",
     "lave+montagne": "volcan",
     "air+lave": "cendre",
+    "energie+poussiere": "cendre",
     "montagne+pluie": "lac",
     "eau+pluie": "mer",
     "mer+mer": "ocean",
@@ -2214,6 +2255,7 @@
     "glace+glace": "glacier",
     "montagne+neige": "avalanche",
     "neige+neige": "avalanche",
+    "energie+glacier": "avalanche",
     "boue+eau": "marais",
     "boue+vapeur": "marais",
     "boue+sable": "argile",
@@ -2264,6 +2306,7 @@
     "feu+graine": "cafe",
     "eau+feuille": "the",
     "boue+energie": "vie",
+    "energie+terre": "vie",
     "eau+vie": "bacterie",
     "terre+vie": "animal",
     "animal+herbe": "insecte",
@@ -2348,6 +2391,8 @@
     "avion+feu": "fusee",
     "foudre+metal": "electricite",
     "eau+foudre": "electricite",
+    "energie+vapeur": "electricite",
+    "energie+foudre": "electricite",
     "electricite+verre": "ampoule",
     "electricite+metal": "pile",
     "electricite+sable": "silicium",
@@ -2410,8 +2455,11 @@
     "espace+pierre": "meteorite",
     "etoile+terre": "meteorite",
     "etoile+etoile": "galaxie",
+    "etoile+soleil": "galaxie",
     "espace+galaxie": "univers",
+    "espace+espace": "univers",
     "etoile+ombre": "trou-noir",
+    "energie+espace": "trou-noir",
     "espace+fusee": "satellite",
     "espace+humain": "astronaute",
     "espace+vie": "alien",
@@ -2542,6 +2590,7 @@
     "amour+roi": "reine",
     "humain+navire": "pirate",
     "livre+magie": "magicien",
+    "energie+magie": "magicien",
     "metal+porte": "cle",
     "cle+metal": "serrure",
     "livre+maison": "ecole",
@@ -2560,6 +2609,7 @@
     "boue+glace": "gadoue",
     "feu+glace": "fonte",
     "feu+neige": "fonte",
+    "energie+glace": "fonte",
     "sol+sol": "colline",
     "sol+terre": "colline",
     "feu+vent": "flamme",
@@ -2574,6 +2624,8 @@
     "eau+neige": "neige-fondue",
     "mer+vapeur": "brume-marine",
     "ciel+mer": "horizon",
+    "ciel+colline": "horizon",
+    "ciel+sol": "horizon",
     "ile+terre": "continent",
     "eau+sol": "flaque",
     "neige+sol": "sol-enneige",
@@ -2594,6 +2646,7 @@
     "eau+tempete": "inondation",
     "tempete+terre": "erosion",
     "air+tempete": "ouragan",
+    "tempete+tempete": "ouragan",
     "feu+foudre": "plasma",
     "foudre+terre": "fulgurite",
     "air+foudre": "tonnerre",
@@ -2607,9 +2660,19 @@
     "air+jour": "matin",
     "eau+pression": "geyser",
     "feu+pression": "explosion",
+    "energie+energie": "explosion",
     "pression+terre": "roche",
     "air+pression": "bourrasque",
     "cristal+feu": "prisme",
-    "cristal+terre": "mine"
+    "cristal+terre": "mine",
+    "eau+energie": "courant",
+    "glacier+glacier": "banquise",
+    "ete+ete": "canicule",
+    "energie+ete": "canicule",
+    "colline+colline": "massif",
+    "ete+etoile": "nuit-ete",
+    "air+ciel": "atmosphere",
+    "colline+energie": "seisme",
+    "energie+sol": "seisme"
   }
 }
