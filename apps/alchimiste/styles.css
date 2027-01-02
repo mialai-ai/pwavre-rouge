@@ -1,3 +1,6 @@
+/* L'outil de combinaison reste toujours visible en haut pendant que la
+   collection défile dessous. */
+.zone-combinaison{position:sticky;top:0;z-index:10;background:var(--fond);padding:6px 0 2px}
 .atelier{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 0}
 .emplacement{
   width:84px;height:84px;border:3px dashed var(--bord);border-radius:18px;
