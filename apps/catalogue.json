@@ -36,6 +36,15 @@
     "motsCles": "alchimie éléments combinaison découverte little alchemy"
   },
   {
+    "slug": "serpent",
+    "nom": "Serpent",
+    "type": "jeu",
+    "description": "Serpent multijoueur en ligne à 2, 3 ou 4, en pair-à-pair avec un code de salon. Solo hors connexion.",
+    "joueurs": "1 à 4 joueurs",
+    "duree": "2 à 5 min",
+    "motsCles": "serpent snake multijoueur en ligne peerjs"
+  },
+  {
     "description": "Scores de partie pour n'importe quel jeu : joueurs, manches, classement en direct et objectif à atteindre.",
     "duree": "toute la partie",
     "joueurs": "2 joueurs et plus",

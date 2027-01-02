@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Serpent multijoueur en ligne — jouer à 2, 3 ou 4 sans compte</title>
+  <meta name="description" content="Jeu du serpent multijoueur en ligne : créez un salon, partagez le code, jouez à 2 à 4 en pair-à-pair. Gratuit, sans compte ni publicité, mode solo hors connexion.">
+  <link rel="canonical" href="https://mialai-ai.github.io/pwavre-rouge/apps/serpent/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pwavre Rouge">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Serpent multijoueur en ligne — Pwavre Rouge">
+  <meta property="og:description" content="Créez un salon, partagez le code, jouez au serpent à 2 à 4 en pair-à-pair. Gratuit, sans compte.">
+  <meta property="og:url" content="https://mialai-ai.github.io/pwavre-rouge/apps/serpent/">
+  <meta property="og:image" content="https://mialai-ai.github.io/pwavre-rouge/apps/serpent/icon-512.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Serpent multijoueur","url":"https://mialai-ai.github.io/pwavre-rouge/apps/serpent/","description":"Jeu du serpent multijoueur en ligne, 2 à 4 joueurs en pair-à-pair, sans compte.","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://mialai-ai.github.io/pwavre-rouge/apps/serpent/icon-512.png"}</script>
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./logo.png" alt="">
+    <h1>Serpent
+      <span class="sous-titre">Jeu en ligne · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+  <main class="contenu">
+    <div class="scores" id="scores"></div>
+    <canvas id="plateau" width="440" height="440" aria-label="Plateau du serpent"></canvas>
+    <p class="message" id="message" aria-live="polite">Créez un salon, rejoignez-en un avec un code, ou jouez en solo.</p>
+    <div class="salon">
+      <input id="pseudo" maxlength="14" placeholder="Votre pseudo" aria-label="Votre pseudo">
+      <button class="btn" id="btn-creer" type="button">Créer un salon</button>
+      <div class="rejoindre">
+        <input id="code" maxlength="6" placeholder="CODE" aria-label="Code du salon" autocapitalize="characters">
+        <button class="btn gris" id="btn-rejoindre" type="button">Rejoindre</button>
+      </div>
+      <button class="btn gris" id="btn-solo" type="button">Jouer en solo</button>
+      <button class="btn" id="btn-lancer" type="button" hidden>Lancer la partie</button>
+    </div>
+    <div class="croix" aria-label="Directions">
+      <span></span><button type="button" data-dir="0,-1" aria-label="Haut">▲</button><span></span>
+      <button type="button" data-dir="-1,0" aria-label="Gauche">◀</button>
+      <button type="button" data-dir="0,1" aria-label="Bas">▼</button>
+      <button type="button" data-dir="1,0" aria-label="Droite">▶</button>
+    </div>
+    <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le jeu</button>
+    <!-- Début contenu descriptif (référencement, lisible sans JavaScript) -->
+    <section class="seo" aria-label="Présentation">
+      <h2>Le serpent, à plusieurs, sans compte</h2>
+      <p>Créez un salon, partagez son code de six lettres, et jouez au serpent à <strong>2, 3 ou 4 joueurs</strong> : mangez les pommes, grandissez, et soyez le dernier serpent vivant. La connexion est en pair-à-pair entre vos appareils, sans compte et sans publicité ; seul le serveur de signalisation PeerJS sert à se trouver.</p>
+      <p>Flèches du clavier, balayage sur le plateau ou croix directionnelle. Un mode solo fonctionne hors connexion, une fois le jeu installé.</p>
+      <h3>Dans la même bibliothèque</h3>
+      <ul>
+        <li><a href="../../">Tous les jeux et compagnons de Pwavre Rouge</a></li>
+        <li><a href="../mots-infiltres/">Mots Infiltrés</a> — jeu de déduction et d'imposteur</li>
+        <li><a href="../double-agent/">Double Agent</a> — espionnage et bluff, 5 à 9 joueurs</li>
+        <li><a href="../sudoku/">Sudoku</a> — grilles à solution unique</li>
+        <li><a href="../alchimiste/">Alchimiste</a> — combiner les éléments</li>
+        <li><a href="../compteur-points/">Compteur de points</a> — scores de jeux de société</li>
+        <li><a href="../des-tirage/">Dés et tirage</a> — dés d4 à d100 et tirage au sort</li>
+        <li><a href="../minuteur-tour/">Minuteur de tour</a> — horloge d'échecs et sablier</li>
+      </ul>
+    </section>
+    <!-- Fin contenu descriptif -->
+  </main>
+  <footer class="pied">Serpent · Pwavre Rouge <span class="version" data-version></span> · Attention : Code généré par IA</footer>
+  <script src="./peerjs.min.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

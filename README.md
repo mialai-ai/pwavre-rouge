@@ -11,6 +11,7 @@ sur téléphone. Jeu d'imposteur, jeu d'espionnage, compteur de points, dés en 
 - [Double Agent](https://mialai-ai.github.io/pwavre-rouge/apps/double-agent/) — espionnage et bluff, 5 à 9 joueurs
 - [Sudoku](https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/) — grilles à solution unique, quatre difficultés
 - [Alchimiste](https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/) — combiner les éléments, packs importables
+- [Serpent](https://mialai-ai.github.io/pwavre-rouge/apps/serpent/) — multijoueur en ligne à 2, 3 ou 4, pair-à-pair
 - [Compteur de points](https://mialai-ai.github.io/pwavre-rouge/apps/compteur-points/) — scores et classement de vos parties
 - [Dés et tirage](https://mialai-ai.github.io/pwavre-rouge/apps/des-tirage/) — dés d4 à d100, pile ou face, tirage au sort
 - [Minuteur de tour](https://mialai-ai.github.io/pwavre-rouge/apps/minuteur-tour/) — horloge d'échecs et sablier de tour
@@ -25,8 +26,8 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.7.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
-sept applications installables, chacune hors connexion :
+Version `0.8.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+huit applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
   (https://github.com/Miala-python/motsinfiltres). Civils au même mot secret,
@@ -49,6 +50,8 @@ sept applications installables, chacune hors connexion :
 - **Alchimiste** (jeu) : combiner les éléments pour en découvrir de nouveaux,
   packs JSON importables avec SVG ; aucun contenu généré, prompt DeepSeek
   dans `docs/PROMPT-DEEPSEEK-ALCHIMISTE.md`.
+- **Serpent** (jeu en ligne) : multijoueur 2 à 4 en pair-à-pair PeerJS par
+  code de salon, hôte autoritaire, solo hors connexion.
 - **Compteur de points** (compagnon) : scores pour n'importe quel jeu,
   joueurs ajoutables, manches archivées, classement en direct et objectif
   de points optionnel.

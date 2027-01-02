@@ -4,7 +4,7 @@
 // jour ne se voyait qu'au chargement suivant. Le réseau est forcé en
 // revalidation (no-cache) pour ne pas être servi par le cache HTTP, avec un
 // délai maximal pour ne pas attendre indéfiniment hors connexion.
-const CACHE = "pwavre-rouge-portail-0.7.0";
+const CACHE = "pwavre-rouge-portail-0.8.0";
 const PRECACHE = [
   "./index.html",
   "./app.js",
@@ -21,6 +21,7 @@ const PRECACHE = [
   "./apps/histoires/logo.png",
   "./apps/sudoku/logo.png",
   "./apps/alchimiste/logo.png",
+  "./apps/serpent/logo.png",
   "./apps/compteur-points/logo.png",
   "./apps/des-tirage/logo.png",
   "./apps/minuteur-tour/logo.png"

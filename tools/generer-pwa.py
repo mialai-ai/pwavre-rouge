@@ -51,6 +51,13 @@ APPLIS = [
         "fichiers": ["index.html", "app.js", "logique-alchimiste.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
     },
     {
+        "slug": "serpent",
+        "nom": "Serpent",
+        "nom_court": "Serpent",
+        "description": "Serpent multijoueur en ligne à 2, 3 ou 4, pair-à-pair par code de salon, solo hors connexion.",
+        "fichiers": ["index.html", "app.js", "logique-serpent.js", "peerjs.min.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
+    },
+    {
         "slug": "compteur-points",
         "nom": "Compteur de points",
         "nom_court": "Points",

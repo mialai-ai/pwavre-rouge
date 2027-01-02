@@ -1,0 +1,19 @@
+.scores{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:8px;min-height:30px}
+.scores span{padding:5px 10px;border-radius:999px;color:#fff;font-weight:800;font-size:.88rem}
+.scores span.mort{opacity:.35;text-decoration:line-through}
+#plateau{
+  display:block;width:min(94vw,430px);aspect-ratio:1;margin:0 auto;
+  background:#111;border:3px solid var(--bord);border-radius:14px;touch-action:none;
+}
+.message{text-align:center;font-weight:700;color:var(--texte-doux);min-height:1.3em}
+.salon{display:grid;gap:8px;width:min(94vw,430px);margin:10px auto}
+.salon input{padding:12px;border:2px solid var(--bord);border-radius:12px;background:var(--carte);color:var(--texte);font:inherit;font-weight:700;text-align:center}
+.salon .btn{margin-top:0}
+.rejoindre{display:flex;gap:8px}
+.rejoindre input{flex:1;min-width:0;text-transform:uppercase;letter-spacing:.3em}
+.rejoindre .btn{flex:1}
+.croix{
+  display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;margin:12px auto 4px;
+}
+.croix button{height:56px;border-radius:14px;border:2px solid var(--bord);background:var(--carte);color:var(--texte);font-size:1.2rem;cursor:pointer}
+.croix button:active{background:var(--rouge);color:#fff}

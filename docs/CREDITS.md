@@ -62,3 +62,13 @@ pour des histoires en un seul fichier importable, markdown échappé (l'original
 injectait le HTML brut), avatars en initiales locales au lieu de photos
 externes, rythme de messagerie avec toucher pour accélérer, sauvegarde de
 lecture locale.
+
+
+## Serpent
+
+- [PeerJS](https://peerjs.com) 1.5.5, licence MIT, hébergé localement
+  (`apps/serpent/peerjs.min.js`, empreinte SHA-256
+  `7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168`).
+  La connexion entre joueurs est en pair-à-pair ; seul le serveur de
+  signalisation public de PeerJS sert à se trouver, avec l'accord de Miai
+  le 2027-01-02.

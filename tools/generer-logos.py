@@ -62,13 +62,23 @@ def sur_fond(logo, taille):
     return img
 
 
-def badge(base, symbole):
-    """Badge crème cerclé de rouge, en bas à droite, symbole à l'encre."""
+def moulin_propre(logo):
+    """Le moulin seul, sans les grains ni le cercle du pied : c'est l'icône
+    « salière » du menu, lisible en petit (demande de Miai le 2027-01-02,
+    les tout petits ronds gênaient)."""
+    largeur, hauteur = logo.size
+    return logo.crop((int(largeur * 0.345), int(hauteur * 0.07),
+                      int(largeur * 0.645), int(hauteur * 0.83)))
+
+
+def badge(base, symbole, logo=None):
+    """Symbole du jeu en gros, moulin Pwavre Rouge en coin bas droite,
+    assez grand pour rester reconnaissable (choix de Miai le 2027-01-02)."""
     taille = base.width
     img = base.convert("RGBA")
     d = ImageDraw.Draw(img)
-    r = int(taille * 0.175)
-    cx, cy = taille - r - int(taille * 0.045), taille - r - int(taille * 0.045)
+    r = int(taille * 0.40)
+    cx, cy = int(taille * 0.44), int(taille * 0.46)
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=CREME + (255,),
               outline=ROUGE + (255,), width=max(3, taille // 64))
     u = r / 100  # unité de dessin dans le badge
@@ -124,6 +134,18 @@ def badge(base, symbole):
                    start=20, end=160, fill=ROUGE + (255,))
         d.ellipse([cx - 18 * u, cy + 18 * u, cx - 4 * u, cy + 32 * u], fill=CREME + (255,))
         d.ellipse([cx + 10 * u, cy + 30 * u, cx + 20 * u, cy + 40 * u], fill=CREME + (255,))
+    elif symbole == "serpent":
+        # Serpent en segments, tête à droite, pomme rouge en haut à gauche.
+        for i in range(9):
+            x = cx - 52 * u + i * 13 * u
+            y = cy + 26 * u - math.sin(i / 8 * math.pi * 1.5) * 34 * u
+            r_seg = (15 - abs(i - 6)) * u
+            d.ellipse([x - r_seg, y - r_seg, x + r_seg, y + r_seg], fill=ENCRE + (255,))
+        hx, hy = cx + 58 * u, cy - 14 * u
+        d.ellipse([hx - 19 * u, hy - 16 * u, hx + 19 * u, hy + 16 * u], fill=ENCRE + (255,))
+        d.ellipse([hx + 4 * u, hy - 10 * u, hx + 12 * u, hy - 2 * u], fill=CREME + (255,))
+        d.line([hx + 18 * u, hy + 2 * u, hx + 32 * u, hy + 2 * u], fill=ROUGE + (255,), width=max(3, int(6 * u)))
+        d.ellipse([cx - 64 * u, cy - 62 * u, cx - 36 * u, cy - 34 * u], fill=ROUGE + (255,))
     elif symbole == "horloge":
         d.ellipse([cx - 62 * u, cy - 62 * u, cx + 62 * u, cy + 62 * u],
                   outline=ENCRE + (255,), width=max(3, int(13 * u)))
@@ -131,6 +153,13 @@ def badge(base, symbole):
         d.line([cx, cy, cx + 30 * u, cy + 18 * u], fill=ROUGE + (255,), width=max(3, int(13 * u)))
         p = 8 * u
         d.ellipse([cx - p, cy - p, cx + p, cy + p], fill=ENCRE + (255,))
+    if logo is not None:
+        moulin = moulin_propre(logo)
+        hauteur = int(taille * 0.46)
+        largeur = int(moulin.width * hauteur / moulin.height)
+        moulin = moulin.resize((largeur, hauteur), Image.LANCZOS)
+        img.alpha_composite(moulin, (taille - largeur - int(taille * 0.015),
+                                     taille - hauteur - int(taille * 0.015)))
     return img
 
 
@@ -143,6 +172,7 @@ APPLIS = {
     "compteur-points": "+",
     "des-tirage": "de",
     "minuteur-tour": "horloge",
+    "serpent": "serpent",
 }
 
 
@@ -165,11 +195,11 @@ def main():
 
     for slug, symbole in APPLIS.items():
         # Logo affiché de l'application : transparent, badge compris.
-        affiche = badge(logo.resize((512, 512), Image.LANCZOS), symbole)
+        affiche = badge(Image.new("RGBA", (512, 512), (0, 0, 0, 0)), symbole, logo)
         affiche.save(os.path.join(RACINE, f"apps/{slug}/logo.png"))
         print("écrit", f"apps/{slug}/logo.png (transparent)")
         for taille in (512, 192):
-            badge(sur_fond(logo, taille), symbole).save(
+            badge(Image.new("RGBA", (taille, taille), FOND_ICONE + (255,)), symbole, logo).save(
                 os.path.join(RACINE, f"apps/{slug}/icon-{taille}.png"))
             print("écrit", f"apps/{slug}/icon-{taille}.png")
 
