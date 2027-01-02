@@ -7,10 +7,19 @@ const CLE_PACK = "pwavre-alchimiste-pack";
 const CLE_DECOUVERTS = "pwavre-alchimiste-decouverts";
 const CLE_INCONNUES = "pwavre-alchimiste-inconnues";
 const CLE_ENVOI = "pwavre-alchimiste-envoi-inconnues";
+const CLE_RECENTS = "pwavre-alchimiste-recents";
 // Point de collecte des combinaisons inconnues (voir
 // docs/endpoint-combinaisons/). Vide = aucun envoi, journal local seulement.
 const POINT_COLLECTE = "https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/";
 let pack = null, decouverts = new Set(), choix = [];
+// Éléments récemment utilisés (ingrédients touchés et résultats obtenus),
+// le plus récent d'abord, affichés en une ligne sous l'atelier.
+let recents = [];
+try { recents = JSON.parse(localStorage.getItem(CLE_RECENTS)) || []; } catch { recents = []; }
+function noterRecent(id) {
+  recents = [id, ...recents.filter((x) => x !== id)].slice(0, 10);
+  localStorage.setItem(CLE_RECENTS, JSON.stringify(recents));
+}
 // Tri de la collection : ordre d'apparition (découverte) par défaut,
 // alphabétique au choix, mémorisé.
 let triAlphabetique = localStorage.getItem("pwavre-alchimiste-tri") === "alpha";
@@ -44,11 +53,18 @@ function afficher() {
     `<button type="button" class="element ${choix.includes(e.id) ? "choisi" : ""} ${ingredients.has(e.id) ? "" : "terminale"}" data-element="${e.id}">${visuel(e)}<span>${echapperHtml(e.nom)}</span></button>`).join("");
   document.querySelectorAll("[data-element]").forEach((b) =>
     b.addEventListener("click", () => toucher(b.dataset.element)));
+  const recentsValides = recents.map((id) => pack.elements.get(id)).filter(Boolean);
+  $("recents").hidden = recentsValides.length === 0;
+  $("recents").innerHTML = recentsValides.map((e) =>
+    `<button type="button" class="recent ${choix.includes(e.id) ? "choisi" : ""} ${ingredients.has(e.id) ? "" : "terminale"}" data-recent="${e.id}" title="${echapperHtml(e.nom)}">${visuel(e)}<span class="nom">${echapperHtml(e.nom)}</span></button>`).join("");
+  document.querySelectorAll("[data-recent]").forEach((b) =>
+    b.addEventListener("click", () => toucher(b.dataset.recent)));
   const p = progression(pack, decouverts);
   $("progression").textContent = `${p.decouverts} / ${p.total}`;
   afficherEmplacements();
 }
 function toucher(id) {
+  noterRecent(id);
   if (choix.length >= 2) choix = [];
   choix.push(id);
   $("resultat").textContent = "…";
@@ -58,6 +74,7 @@ function toucher(id) {
       const element = pack.elements.get(resultat);
       const nouveau = !decouverts.has(resultat);
       decouverts.add(resultat);
+      noterRecent(resultat);
       $("resultat").innerHTML = `${visuel(element)}<span>${echapperHtml(element.nom)}</span>`;
       $("message").textContent = nouveau
         ? `Nouvelle découverte : ${element.nom} !`
@@ -83,6 +100,7 @@ function charger(brut, texteBrut) {
     decouverts = new Set(JSON.parse(localStorage.getItem(CLE_DECOUVERTS)) || []);
   } catch { decouverts = new Set(); }
   decouverts = new Set([...decouverts].filter((id) => pack.elements.has(id)));
+  recents = recents.filter((id) => pack.elements.has(id));
   for (const id of pack.depart) decouverts.add(id);
   choix = [];
   $("message").textContent = Object.keys(pack.combinaisons).length
@@ -114,7 +132,8 @@ $("fichier-pack").addEventListener("change", async (e) => {
   e.target.value = "";
 });
 $("btn-reinitialiser").addEventListener("click", () => {
-  decouverts = new Set(pack.depart); choix = [];
+  decouverts = new Set(pack.depart); choix = []; recents = [];
+  localStorage.setItem(CLE_RECENTS, "[]");
   $("resultat").textContent = "…";
   $("message").textContent = "Collection réinitialisée.";
   sauvegarder(); afficher();
