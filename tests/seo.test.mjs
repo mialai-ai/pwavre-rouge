@@ -50,3 +50,14 @@ test("SEO : sitemap et robots", () => {
   assert.ok(!/Disallow:\s*\/(js|css|shared|apps)/.test(robots));
   assert.ok(robots.includes("Sitemap: https://mialai-ai.github.io/pwavre-rouge/sitemap.xml"));
 });
+
+test("Histoires hors catalogue et hors référencement, code conservé", () => {
+  assert.ok(!catalogue.some((a) => a.slug === "histoires"));
+  assert.ok(!readFileSync("sitemap.xml", "utf8").includes("histoires"));
+  assert.ok(!readFileSync("index.html", "utf8").includes("apps/histoires/"));
+  const page = readFileSync("apps/histoires/index.html", "utf8");
+  assert.ok(page.includes('<meta name="robots" content="noindex, nofollow">'));
+  assert.ok(!page.includes("canonical") && !page.includes("og:"));
+  // Le code reste là et fonctionnel en accès direct.
+  assert.ok(readFileSync("apps/histoires/logique-histoire.js", "utf8").includes("analyserHistoire"));
+});
