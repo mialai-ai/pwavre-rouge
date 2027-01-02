@@ -22,8 +22,9 @@ fonctionnait pas.
 
 - Worker : https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/
 - Base D1 `pwavre-rouge-combinaisons`, table `combinaisons`, liaison `DB`.
-- Secret de lecture `SECRET` défini dans les réglages du Worker, valeur
-  hors dépôt et hors mémoire, à relire dans le tableau de bord Cloudflare.
+- Lecture publique décidée par Miai le 2027-01-02, avec avertissement
+  « contenu non modéré » sur le tableau de bord caché
+  `apps/alchimiste/collecte.html` (hors catalogue, noindex).
 - `POINT_COLLECTE` branché dans `apps/alchimiste/app.js`, envoi et lecture
   testés de bout en bout le 2027-01-02.
 

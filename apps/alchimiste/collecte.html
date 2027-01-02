@@ -20,9 +20,9 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid #8885}
 </head>
 <body>
 <h1>Combinaisons inconnues essayées</h1>
-<p id="etat">Entre le secret de lecture, puis « Lire ». Il reste sur cet appareil seulement.</p>
+<p><strong>Avertissement : contenu non modéré.</strong> Ces combinaisons viennent des essais des joueurs, envoyées automatiquement, sans relecture.</p>
+<p id="etat">Lecture…</p>
 <div class="ligne">
-  <input id="secret" type="password" placeholder="Secret de lecture" autocomplete="off">
   <button id="lire" type="button">Lire</button>
   <button id="copier" type="button" disabled>Copier la liste</button>
 </div>
@@ -32,19 +32,16 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid #8885}
 </table>
 <script>
 const POINT = "https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/";
-const champ = document.getElementById("secret");
 const etat = document.getElementById("etat");
 const corps = document.getElementById("corps");
 const copier = document.getElementById("copier");
 let lignes = [];
-champ.value = localStorage.getItem("pwavre-collecte-secret") || "";
 async function lire() {
   etat.textContent = "Lecture…";
   try {
-    const reponse = await fetch(POINT, { headers: { Authorization: "Bearer " + champ.value.trim() } });
-    if (!reponse.ok) throw new Error(reponse.status === 401 ? "Secret refusé." : "Erreur " + reponse.status);
+    const reponse = await fetch(POINT);
+    if (!reponse.ok) throw new Error("Erreur " + reponse.status);
     lignes = await reponse.json();
-    localStorage.setItem("pwavre-collecte-secret", champ.value.trim());
     corps.replaceChildren(...lignes.map((l) => {
       const tr = document.createElement("tr");
       for (const texte of [l.a + " + " + l.b, l.pack, String(l.compteur)]) {
@@ -66,7 +63,7 @@ copier.addEventListener("click", async () => {
   await navigator.clipboard.writeText(lignes.map((l) => l.a + " + " + l.b + " (" + l.compteur + ")").join("\n"));
   etat.textContent = "Liste copiée.";
 });
-if (champ.value) lire();
+lire();
 </script>
 </body>
 </html>
