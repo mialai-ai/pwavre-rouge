@@ -5,6 +5,11 @@ brancherTheme(); brancherInstallation(); enregistrerServiceWorker(); afficherVer
 const $ = (id) => document.getElementById(id);
 const CLE_PACK = "pwavre-alchimiste-pack";
 const CLE_DECOUVERTS = "pwavre-alchimiste-decouverts";
+const CLE_INCONNUES = "pwavre-alchimiste-inconnues";
+const CLE_ENVOI = "pwavre-alchimiste-envoi-inconnues";
+// Point de collecte des combinaisons inconnues (voir
+// docs/endpoint-combinaisons/). Vide = aucun envoi, journal local seulement.
+const POINT_COLLECTE = "";
 let pack = null, decouverts = new Set(), choix = [];
 
 function visuel(element) {
@@ -56,6 +61,7 @@ function toucher(id) {
     } else {
       $("resultat").textContent = "✕";
       $("message").textContent = "Rien ne se passe… essayez autre chose.";
+      noterInconnue(choix[0], choix[1]);
     }
   } else {
     $("message").textContent = "Choisissez un deuxième élément.";
@@ -101,3 +107,62 @@ if (packSauve) {
   try { if (!charger(JSON.parse(packSauve), null)) charger(PACK_BASE, null); }
   catch { charger(PACK_BASE, null); }
 } else charger(PACK_BASE, null);
+
+
+// Journal des combinaisons essayées sans résultat : la liste des recettes
+// à rajouter. Local toujours, envoyé au point de collecte s'il est
+// configuré et si l'envoi n'est pas désactivé (activé par défaut,
+// désactivable en un clic, réflexion télémétrie du 2026-12-31).
+function inconnues() {
+  try { return JSON.parse(localStorage.getItem(CLE_INCONNUES)) || {}; }
+  catch { return {}; }
+}
+function envoiActive() {
+  return localStorage.getItem(CLE_ENVOI) !== "0";
+}
+function noterInconnue(a, b) {
+  const cle = [a, b].sort().join("+");
+  const journal = inconnues();
+  journal[cle] = (journal[cle] || 0) + 1;
+  localStorage.setItem(CLE_INCONNUES, JSON.stringify(journal));
+  if (POINT_COLLECTE && envoiActive() && navigator.onLine) {
+    fetch(POINT_COLLECTE, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ a, b, pack: pack.nom }),
+      keepalive: true,
+    }).catch(() => {});
+  }
+}
+function texteInconnues() {
+  const entrees = Object.entries(inconnues()).sort((x, y) => y[1] - x[1]);
+  if (!entrees.length) return "Aucune combinaison inconnue essayée pour le moment.";
+  return entrees.map(([cle, compteur]) => {
+    const [a, b] = cle.split("+");
+    const nom = (id) => pack.elements.get(id)?.nom || id;
+    return `${nom(a)} + ${nom(b)} (${compteur} essai${compteur > 1 ? "s" : ""})`;
+  }).join("\n");
+}
+$("btn-inconnues").addEventListener("click", () => {
+  const panneau = $("panneau-inconnues");
+  panneau.hidden = !panneau.hidden;
+  if (!panneau.hidden) $("liste-inconnues").value = texteInconnues();
+});
+$("btn-copier-inconnues").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(texteInconnues()).catch(() => {});
+  $("message").textContent = "Liste copiée.";
+});
+$("btn-partager-inconnues").addEventListener("click", async () => {
+  const texte = texteInconnues();
+  if (navigator.share) await navigator.share({ title: "Combinaisons inconnues Alchimiste", text: texte }).catch(() => {});
+  else { await navigator.clipboard.writeText(texte).catch(() => {}); $("message").textContent = "Liste copiée."; }
+});
+function afficherEnvoi() {
+  $("btn-envoi").textContent = `Envoi des inconnues : ${envoiActive() ? "oui" : "non"}`;
+  $("btn-envoi").setAttribute("aria-pressed", String(envoiActive()));
+}
+$("btn-envoi").addEventListener("click", () => {
+  localStorage.setItem(CLE_ENVOI, envoiActive() ? "0" : "1");
+  afficherEnvoi();
+});
+afficherEnvoi();

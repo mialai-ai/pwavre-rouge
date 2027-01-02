@@ -49,6 +49,18 @@
       <input type="file" id="fichier-pack" accept=".json,application/json" hidden>
       <button class="btn gris" id="btn-reinitialiser" type="button">Réinitialiser</button>
     </div>
+    <div class="actions">
+      <button class="btn gris" id="btn-inconnues" type="button">Combinaisons inconnues essayées</button>
+      <button class="btn gris" id="btn-envoi" type="button" aria-pressed="true">Envoi des inconnues : oui</button>
+    </div>
+    <div id="panneau-inconnues" hidden>
+      <p class="message">Combinaisons essayées sans résultat sur cet appareil, à rajouter au pack :</p>
+      <textarea id="liste-inconnues" readonly rows="6" aria-label="Liste des combinaisons inconnues"></textarea>
+      <div class="actions">
+        <button class="btn gris" id="btn-copier-inconnues" type="button">Copier la liste</button>
+        <button class="btn gris" id="btn-partager-inconnues" type="button">Partager la liste</button>
+      </div>
+    </div>
     <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le jeu</button>
     <!-- Début contenu descriptif (référencement, lisible sans JavaScript) -->
     <section class="seo" aria-label="Présentation">
