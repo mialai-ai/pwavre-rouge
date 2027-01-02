@@ -18,9 +18,8 @@ aucune explication avant ou après.
   ordre est la même combinaison : ne le répète pas.
 - Noms en français, courts, au singulier. Identifiants en minuscules sans
   accents ni espaces, avec des tirets si besoin.
-- Chaque élément a une illustration SVG simple et reconnaissable en petit :
-  formes pleines, 2 à 4 couleurs, viewBox="0 0 64 64", aucun texte, aucun
-  script, aucun lien externe, aucune image externe. Plus un emoji de secours.
+- Chaque élément a un emoji qui le représente au mieux. Pas d'illustration
+  SVG pour le moment, on les ajoutera après.
 
 ## Format exact
 
@@ -28,10 +27,10 @@ aucune explication avant ou après.
   "nom": "Nom du pack",
   "depart": ["eau", "feu", "terre", "air"],
   "elements": [
-    {"id": "eau", "nom": "Eau", "emoji": "💧", "svg": "<svg viewBox=\"0 0 64 64\">...</svg>"},
-    {"id": "feu", "nom": "Feu", "emoji": "🔥", "svg": "<svg viewBox=\"0 0 64 64\">...</svg>"},
-    {"id": "terre", "nom": "Terre", "emoji": "🌍", "svg": "<svg viewBox=\"0 0 64 64\">...</svg>"},
-    {"id": "air", "nom": "Air", "emoji": "💨", "svg": "<svg viewBox=\"0 0 64 64\">...</svg>"}
+    {"id": "eau", "nom": "Eau", "emoji": "💧"},
+    {"id": "feu", "nom": "Feu", "emoji": "🔥"},
+    {"id": "terre", "nom": "Terre", "emoji": "🌍"},
+    {"id": "air", "nom": "Air", "emoji": "💨"}
   ],
   "combinaisons": {
     "eau+feu": "vapeur"
@@ -45,6 +44,6 @@ aucune explication avant ou après.
 3. En partant des quatre de départ et en appliquant les combinaisons, tout
    le pack est atteignable, sans boucle obligatoire.
 4. Aucun doublon d'identifiant, aucun couple répété dans l'autre ordre.
-5. Les SVG sont valides, autonomes, lisibles en 40 pixels.
+5. Chaque élément a un emoji, aucun champ svg.
 
 Écris maintenant le pack complet.
