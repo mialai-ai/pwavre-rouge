@@ -9,7 +9,7 @@ const CLE_INCONNUES = "pwavre-alchimiste-inconnues";
 const CLE_ENVOI = "pwavre-alchimiste-envoi-inconnues";
 // Point de collecte des combinaisons inconnues (voir
 // docs/endpoint-combinaisons/). Vide = aucun envoi, journal local seulement.
-const POINT_COLLECTE = "";
+const POINT_COLLECTE = "https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/";
 let pack = null, decouverts = new Set(), choix = [];
 
 function visuel(element) {
