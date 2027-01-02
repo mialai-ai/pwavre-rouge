@@ -11,6 +11,9 @@ const CLE_ENVOI = "pwavre-alchimiste-envoi-inconnues";
 // docs/endpoint-combinaisons/). Vide = aucun envoi, journal local seulement.
 const POINT_COLLECTE = "https://pwavre-rouge-combinaisons.miai-ia-dev.workers.dev/";
 let pack = null, decouverts = new Set(), choix = [];
+// Tri de la collection : ordre d'apparition (découverte) par défaut,
+// alphabétique au choix, mémorisé.
+let triAlphabetique = localStorage.getItem("pwavre-alchimiste-tri") === "alpha";
 
 function visuel(element) {
   if (element.svg) {
@@ -32,8 +35,8 @@ function afficher() {
   const requete = $("recherche").value.trim().toLowerCase();
   const liste = [...decouverts]
     .map((id) => pack.elements.get(id)).filter(Boolean)
-    .filter((e) => !requete || e.nom.toLowerCase().includes(requete))
-    .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+    .filter((e) => !requete || e.nom.toLowerCase().includes(requete));
+  if (triAlphabetique) liste.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
   $("elements").innerHTML = liste.map((e) =>
     `<button type="button" class="element ${choix.includes(e.id) ? "choisi" : ""}" data-element="${e.id}">${visuel(e)}<span>${echapperHtml(e.nom)}</span></button>`).join("");
   document.querySelectorAll("[data-element]").forEach((b) =>
@@ -89,6 +92,15 @@ function charger(brut, texteBrut) {
   return true;
 }
 $("recherche").addEventListener("input", afficher);
+function afficherTri() {
+  $("btn-tri").textContent = triAlphabetique ? "Tri : alphabétique" : "Tri : ordre d'apparition";
+}
+$("btn-tri").addEventListener("click", () => {
+  triAlphabetique = !triAlphabetique;
+  localStorage.setItem("pwavre-alchimiste-tri", triAlphabetique ? "alpha" : "apparition");
+  afficherTri(); afficher();
+});
+afficherTri();
 $("btn-importer").addEventListener("click", () => $("fichier-pack").click());
 $("fichier-pack").addEventListener("change", async (e) => {
   const fichier = e.target.files[0];
