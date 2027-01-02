@@ -103,6 +103,27 @@ def badge(base, symbole):
                   fill=ROUGE + (255,))
         d.line([cx, cy - 48 * u, cx, cy + 34 * u], fill=CREME + (255,),
                width=max(3, int(8 * u)))
+    elif symbole == "sudoku":
+        # Grille 3x3 avec un chiffre.
+        d.rectangle([cx - 58 * u, cy - 58 * u, cx + 58 * u, cy + 58 * u],
+                    outline=ENCRE + (255,), width=max(3, int(9 * u)))
+        for dlt in (-20, 20):
+            d.line([cx + dlt * u, cy - 58 * u, cx + dlt * u, cy + 58 * u],
+                   fill=ENCRE + (255,), width=max(2, int(5 * u)))
+            d.line([cx - 58 * u, cy + dlt * u, cx + 58 * u, cy + dlt * u],
+                   fill=ENCRE + (255,), width=max(2, int(5 * u)))
+        police = ImageFont.truetype(POLICE, int(72 * u))
+        d.text((cx, cy - 2 * u), "9", font=police, fill=ROUGE + (255,), anchor="mm")
+    elif symbole == "fiole":
+        # Fiole d'alchimiste : col, panse ronde, liquide rouge.
+        d.rectangle([cx - 14 * u, cy - 62 * u, cx + 14 * u, cy - 18 * u],
+                    outline=ENCRE + (255,), width=max(3, int(8 * u)))
+        d.ellipse([cx - 52 * u, cy - 30 * u, cx + 52 * u, cy + 62 * u],
+                  outline=ENCRE + (255,), width=max(3, int(8 * u)))
+        d.pieslice([cx - 44 * u, cy - 22 * u, cx + 44 * u, cy + 54 * u],
+                   start=20, end=160, fill=ROUGE + (255,))
+        d.ellipse([cx - 18 * u, cy + 18 * u, cx - 4 * u, cy + 32 * u], fill=CREME + (255,))
+        d.ellipse([cx + 10 * u, cy + 30 * u, cx + 20 * u, cy + 40 * u], fill=CREME + (255,))
     elif symbole == "horloge":
         d.ellipse([cx - 62 * u, cy - 62 * u, cx + 62 * u, cy + 62 * u],
                   outline=ENCRE + (255,), width=max(3, int(13 * u)))
@@ -117,6 +138,8 @@ APPLIS = {
     "mots-infiltres": "?",
     "double-agent": "oeil",
     "histoires": "livre",
+    "sudoku": "sudoku",
+    "alchimiste": "fiole",
     "compteur-points": "+",
     "des-tirage": "de",
     "minuteur-tour": "horloge",

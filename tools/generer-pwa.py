@@ -37,6 +37,20 @@ APPLIS = [
         "fichiers": ["index.html", "app.js", "logique-histoire.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png", "histoires/demo.mi.md", "histoires/histoire2.mi.md", "histoires/histoire3.mi.md", "histoires/histoire4.mi.md"],
     },
     {
+        "slug": "sudoku",
+        "nom": "Sudoku",
+        "nom_court": "Sudoku",
+        "description": "Sudoku gratuit : grilles à solution unique, quatre difficultés, notes et indices, hors connexion.",
+        "fichiers": ["index.html", "app.js", "logique-sudoku.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
+    },
+    {
+        "slug": "alchimiste",
+        "nom": "Alchimiste",
+        "nom_court": "Alchimiste",
+        "description": "Jeu d'alchimie : combiner les éléments pour en découvrir de nouveaux, packs importables, hors connexion.",
+        "fichiers": ["index.html", "app.js", "logique-alchimiste.js", "styles.css", "icon-192.png", "icon-512.png", "logo.png"],
+    },
+    {
         "slug": "compteur-points",
         "nom": "Compteur de points",
         "nom_court": "Points",

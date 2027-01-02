@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Alchimiste — combiner les éléments, jeu de découverte gratuit</title>
+  <meta name="description" content="Jeu d'alchimie gratuit : combinez eau, feu, terre et air pour découvrir de nouveaux éléments. Packs importables, sans compte ni publicité, hors connexion.">
+  <link rel="canonical" href="https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pwavre Rouge">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Alchimiste — combiner les éléments, jeu gratuit">
+  <meta property="og:description" content="Combinez les éléments pour en découvrir de nouveaux. Gratuit, sans compte, hors connexion, packs importables.">
+  <meta property="og:url" content="https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/">
+  <meta property="og:image" content="https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/icon-512.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Alchimiste","url":"https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/","description":"Jeu d'alchimie gratuit : combiner les éléments pour en découvrir de nouveaux, hors connexion.","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/icon-512.png"}</script>
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./logo.png" alt="">
+    <h1>Alchimiste
+      <span class="sous-titre">Jeu · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+  <main class="contenu">
+    <div class="atelier">
+      <div class="emplacement" id="emplacement-a">?</div>
+      <span class="plus">+</span>
+      <div class="emplacement" id="emplacement-b">?</div>
+      <span class="plus">=</span>
+      <div class="emplacement resultat" id="resultat">…</div>
+    </div>
+    <p class="message" id="message" aria-live="polite">Touchez deux éléments pour les combiner.</p>
+    <div class="barre-outils">
+      <input type="search" id="recherche" placeholder="Chercher un élément…" aria-label="Chercher un élément">
+      <span class="progression" id="progression"></span>
+    </div>
+    <div class="elements" id="elements"></div>
+    <div class="actions">
+      <button class="btn gris" id="btn-importer" type="button">Importer un pack</button>
+      <input type="file" id="fichier-pack" accept=".json,application/json" hidden>
+      <button class="btn gris" id="btn-reinitialiser" type="button">Réinitialiser</button>
+    </div>
+    <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le jeu</button>
+    <!-- Début contenu descriptif (référencement, lisible sans JavaScript) -->
+    <section class="seo" aria-label="Présentation">
+      <h2>Combinez les éléments, découvrez-en de nouveaux</h2>
+      <p>Alchimiste est un jeu de découverte : partez de l'eau, du feu, de la terre et de l'air, combinez deux éléments, et voyez ce que leur rencontre crée. Chaque découverte rejoint votre collection et ouvre de nouvelles combinaisons, jusqu'à compléter le pack.</p>
+      <p>Les packs d'éléments et de combinaisons sont importables en JSON, avec leurs illustrations SVG : créez les vôtres ou importez ceux des autres. Gratuit, open source, sans compte et sans publicité, le jeu fonctionne hors connexion et vos découvertes restent sur l'appareil.</p>
+      <h3>Dans la même bibliothèque</h3>
+      <ul>
+        <li><a href="../../">Tous les jeux et compagnons de Pwavre Rouge</a></li>
+        <li><a href="../mots-infiltres/">Mots Infiltrés</a> — jeu de déduction et d'imposteur</li>
+        <li><a href="../double-agent/">Double Agent</a> — espionnage et bluff, 5 à 9 joueurs</li>
+        <li><a href="../sudoku/">Sudoku</a> — grilles à solution unique</li>
+        <li><a href="../compteur-points/">Compteur de points</a> — scores de jeux de société</li>
+        <li><a href="../des-tirage/">Dés et tirage</a> — dés d4 à d100 et tirage au sort</li>
+        <li><a href="../minuteur-tour/">Minuteur de tour</a> — horloge d'échecs et sablier</li>
+      </ul>
+    </section>
+    <!-- Fin contenu descriptif -->
+  </main>
+  <footer class="pied">Alchimiste · Pwavre Rouge <span class="version" data-version></span> · Attention : Code généré par IA</footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

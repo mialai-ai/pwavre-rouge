@@ -9,6 +9,8 @@ sur téléphone. Jeu d'imposteur, jeu d'espionnage, compteur de points, dés en 
 
 - [Mots Infiltrés](https://mialai-ai.github.io/pwavre-rouge/apps/mots-infiltres/) — jeu de déduction et d'imposteur, un seul téléphone
 - [Double Agent](https://mialai-ai.github.io/pwavre-rouge/apps/double-agent/) — espionnage et bluff, 5 à 9 joueurs
+- [Sudoku](https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/) — grilles à solution unique, quatre difficultés
+- [Alchimiste](https://mialai-ai.github.io/pwavre-rouge/apps/alchimiste/) — combiner les éléments, packs importables
 - [Compteur de points](https://mialai-ai.github.io/pwavre-rouge/apps/compteur-points/) — scores et classement de vos parties
 - [Dés et tirage](https://mialai-ai.github.io/pwavre-rouge/apps/des-tirage/) — dés d4 à d100, pile ou face, tirage au sort
 - [Minuteur de tour](https://mialai-ai.github.io/pwavre-rouge/apps/minuteur-tour/) — horloge d'échecs et sablier de tour
@@ -23,8 +25,8 @@ rouge — un moulin à poivre comme logo —, et chaque jeu ou compagnon s'insta
 
 ## État actuel
 
-Version `0.6.1` : portail catalogue cherchable (filtres Jeux / Compagnons) et
-cinq applications installables, chacune hors connexion :
+Version `0.7.0` : portail catalogue cherchable (filtres Jeux / Compagnons) et
+sept applications installables, chacune hors connexion :
 
 - **Mots Infiltrés** (jeu) : reprise du jeu social d'origine de Miai
   (https://github.com/Miala-python/motsinfiltres). Civils au même mot secret,
@@ -42,6 +44,11 @@ cinq applications installables, chacune hors connexion :
 - **Histoires** (jeu, hors catalogue depuis le 2027-01-02 à la demande de
   Miai) : code conservé dans `apps/histoires/`, page en `noindex`, plus
   référencée ni listée. Moteur StoryMi de MialaProg repris et amélioré.
+- **Sudoku** (jeu) : grilles générées à solution unique vérifiée, quatre
+  difficultés, notes, indices, minuteur, partie sauvegardée.
+- **Alchimiste** (jeu) : combiner les éléments pour en découvrir de nouveaux,
+  packs JSON importables avec SVG ; aucun contenu généré, prompt DeepSeek
+  dans `docs/PROMPT-DEEPSEEK-ALCHIMISTE.md`.
 - **Compteur de points** (compagnon) : scores pour n'importe quel jeu,
   joueurs ajoutables, manches archivées, classement en direct et objectif
   de points optionnel.

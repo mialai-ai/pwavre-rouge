@@ -18,6 +18,24 @@
     "motsCles": "espion agent double virus service déduction bluff vote secret"
   },
   {
+    "slug": "sudoku",
+    "nom": "Sudoku",
+    "type": "jeu",
+    "description": "Grilles générées à solution unique, quatre difficultés, notes, indices et minuteur.",
+    "joueurs": "1 joueur",
+    "duree": "5 à 30 min",
+    "motsCles": "sudoku grille chiffres logique puzzle"
+  },
+  {
+    "slug": "alchimiste",
+    "nom": "Alchimiste",
+    "type": "jeu",
+    "description": "Combinez eau, feu, terre et air pour découvrir de nouveaux éléments. Packs importables.",
+    "joueurs": "1 joueur",
+    "duree": "à votre rythme",
+    "motsCles": "alchimie éléments combinaison découverte little alchemy"
+  },
+  {
     "description": "Scores de partie pour n'importe quel jeu : joueurs, manches, classement en direct et objectif à atteindre.",
     "duree": "toute la partie",
     "joueurs": "2 joueurs et plus",

@@ -1,0 +1,29 @@
+.barre-outils{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.barre-outils select{flex:1;min-width:0;padding:10px;border:2px solid var(--bord);border-radius:12px;background:var(--carte);color:var(--texte);font:inherit;font-weight:700}
+.barre-outils .btn{width:auto;margin-top:0;padding:10px 12px;white-space:nowrap}
+.infos-partie{font-weight:800;color:var(--texte-doux);white-space:nowrap;font-variant-numeric:tabular-nums}
+.grille-sudoku{
+  display:grid;grid-template-columns:repeat(9,minmax(0,1fr));
+  width:min(94vw,430px);margin:0 auto;border:3px solid var(--texte);
+  border-radius:6px;overflow:hidden;background:var(--carte);
+}
+.case{
+  aspect-ratio:1;border:1px solid var(--bord);background:transparent;
+  color:var(--rouge);font:inherit;font-size:1.25rem;font-weight:800;
+  display:grid;place-items:center;cursor:pointer;padding:0;position:relative;
+}
+.case.donnee{color:var(--texte)}
+.case.selectionnee{background:var(--rouge-clair)}
+.case.meme-valeur{background:var(--carte-2,var(--rouge-clair));opacity:.85}
+.case.conflit{color:#fff;background:#dc2626}
+.case .notes{font-size:.52rem;line-height:1.15;color:var(--texte-doux);font-weight:700;letter-spacing:.08em;padding:2px}
+.case:nth-child(3n){border-right:3px solid var(--texte)}
+.case:nth-child(9n){border-right:none}
+.case:nth-child(n+19):nth-child(-n+27),.case:nth-child(n+46):nth-child(-n+54){border-bottom:3px solid var(--texte)}
+.message{text-align:center;font-weight:800;color:var(--rouge);min-height:1.3em;margin:8px 0 4px}
+.pave{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;width:min(94vw,430px);margin:6px auto}
+.pave button{padding:12px 0;border-radius:12px;border:2px solid var(--bord);background:var(--carte);color:var(--texte);font:inherit;font-size:1.15rem;font-weight:800;cursor:pointer}
+.pave button:active{background:var(--rouge);color:#fff}
+.actions{display:flex;gap:8px;width:min(94vw,430px);margin:8px auto 0}
+.actions .btn{flex:1;margin-top:0}
+.actions .btn[aria-pressed="true"]{background:var(--rouge);color:#fff;border-color:var(--rouge)}

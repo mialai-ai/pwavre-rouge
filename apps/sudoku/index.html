@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sudoku gratuit en ligne — grilles à solution unique, hors connexion</title>
+  <meta name="description" content="Sudoku gratuit en ligne : grilles générées à solution unique, quatre difficultés, notes, indices et minuteur. Sans compte ni publicité, hors connexion.">
+  <link rel="canonical" href="https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pwavre Rouge">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Sudoku gratuit en ligne — Pwavre Rouge">
+  <meta property="og:description" content="Grilles de sudoku à solution unique, quatre difficultés, notes et indices. Gratuit, sans compte, hors connexion.">
+  <meta property="og:url" content="https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/">
+  <meta property="og:image" content="https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/icon-512.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Sudoku","url":"https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/","description":"Sudoku gratuit en ligne, grilles à solution unique, hors connexion.","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://mialai-ai.github.io/pwavre-rouge/apps/sudoku/icon-512.png"}</script>
+  <meta name="theme-color" content="#fff8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="btn-icone" href="../../" aria-label="Retour à la bibliothèque">←</a>
+    <img class="logo" src="./logo.png" alt="">
+    <h1>Sudoku
+      <span class="sous-titre">Jeu · Pwavre Rouge</span>
+    </h1>
+    <button class="btn-icone" id="btn-theme" type="button" aria-label="Changer de thème">☾</button>
+  </header>
+  <main class="contenu">
+    <div class="barre-outils">
+      <select id="difficulte" aria-label="Difficulté">
+        <option value="facile">Facile</option>
+        <option value="moyen" selected>Moyen</option>
+        <option value="difficile">Difficile</option>
+        <option value="expert">Expert</option>
+      </select>
+      <span class="infos-partie"><span id="chrono">0:00</span> · <span id="erreurs">0 erreur</span></span>
+      <button class="btn gris" id="btn-nouvelle" type="button">Nouvelle grille</button>
+    </div>
+    <div class="grille-sudoku" id="grille" role="grid" aria-label="Grille de sudoku"></div>
+    <p class="message" id="message" aria-live="polite"></p>
+    <div class="pave" id="pave"></div>
+    <div class="actions">
+      <button class="btn gris" id="btn-notes" type="button" aria-pressed="false">Notes</button>
+      <button class="btn gris" id="btn-effacer" type="button">Effacer</button>
+      <button class="btn gris" id="btn-indice" type="button">Indice</button>
+    </div>
+    <button class="btn secondaire" id="btn-installer" type="button" hidden>Installer le jeu</button>
+    <!-- Début contenu descriptif (référencement, lisible sans JavaScript) -->
+    <section class="seo" aria-label="Présentation">
+      <h2>Un sudoku gratuit, généré sur votre appareil</h2>
+      <p>Chaque grille est générée localement avec une <strong>solution unique</strong> vérifiée : facile, moyen, difficile ou expert. Mode notes pour les candidats, indice quand vous bloquez, conflits signalés en rouge, minuteur et compteur d'erreurs. La partie en cours est sauvegardée et reprise à la réouverture.</p>
+      <p>Gratuit, open source, sans compte et sans publicité, le jeu fonctionne hors connexion une fois installé, sur téléphone comme sur ordinateur.</p>
+      <h3>Dans la même bibliothèque</h3>
+      <ul>
+        <li><a href="../../">Tous les jeux et compagnons de Pwavre Rouge</a></li>
+        <li><a href="../mots-infiltres/">Mots Infiltrés</a> — jeu de déduction et d'imposteur</li>
+        <li><a href="../double-agent/">Double Agent</a> — espionnage et bluff, 5 à 9 joueurs</li>
+        <li><a href="../alchimiste/">Alchimiste</a> — combiner les éléments pour en découvrir de nouveaux</li>
+        <li><a href="../compteur-points/">Compteur de points</a> — scores de jeux de société</li>
+        <li><a href="../des-tirage/">Dés et tirage</a> — dés d4 à d100 et tirage au sort</li>
+        <li><a href="../minuteur-tour/">Minuteur de tour</a> — horloge d'échecs et sablier</li>
+      </ul>
+    </section>
+    <!-- Fin contenu descriptif -->
+  </main>
+  <footer class="pied">Sudoku · Pwavre Rouge <span class="version" data-version></span> · Attention : Code généré par IA</footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
